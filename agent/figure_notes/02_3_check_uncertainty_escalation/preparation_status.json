@@ -1,0 +1,16 @@
+{
+  "state": "preparation_diagnostics_only",
+  "exports": [
+    "01_calibration_validation",
+    "00_shape_design",
+    "02_chronology_magnitude_acceptance",
+    "03_chronology_layers",
+    "04_fixed_input_examples",
+    "05_pair_mismatch"
+  ],
+  "causal_results_imported": true,
+  "causal_fits_started": false,
+  "paper_result_figures_generated": false,
+  "imported_main_cases": 999,
+  "figure_directory": "figures/02_3_check_uncertainty_escalation"
+}

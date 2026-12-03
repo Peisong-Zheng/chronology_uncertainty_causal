@@ -19,8 +19,8 @@ import subprocess
 import sys
 
 
-EXPERIMENT = "04_1_check_tbk_excitation.py"  # 12 accurate-age TBK inputs and three ParCorr controls.
-FOLLOWUP_EXPERIMENTS = []  # Existing main-study outputs remain unchanged.
+EXPERIMENT = "02_check_causal_pipeline.py"  # New matched-shape main experiment; resumes committed cases.
+FOLLOWUP_EXPERIMENTS = []  # Escalation is a separate explicit launch after main-result review.
 NUMERICAL_THREADS = 1                     # Per-process BLAS/OpenMP threads; workers are set in the experiment.
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,7 +76,10 @@ def stop_child(process):
 
 def run_experiment(experiment=None):
     """Launch one script; calls without an argument still use EXPERIMENT."""
-    script = (ROOT / (EXPERIMENT if experiment is None else experiment)).resolve()
+    selected = EXPERIMENT if experiment is None else experiment
+    if selected is None:
+        raise ValueError("No experiment selected. Set EXPERIMENT to an active script before launching.")
+    script = (ROOT / selected).resolve()
     if not script.is_file() or script.suffix != ".py" or script.parent not in [ROOT, ROOT / "agent"]:
         raise ValueError("Each experiment must name a Python script in the project root or agent/.")
     if NUMERICAL_THREADS != 1:
@@ -130,6 +133,9 @@ def run_experiment(experiment=None):
 
 
 def main():
+    if EXPERIMENT is None:
+        print("No experiment selected; set EXPERIMENT before starting a run.")
+        return 0
     experiments = [EXPERIMENT, *FOLLOWUP_EXPERIMENTS]
     keep_awake = False
     try:

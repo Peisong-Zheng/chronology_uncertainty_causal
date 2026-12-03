@@ -1,0 +1,289 @@
+process,method,family,history,x_to_y,y_to_x,unresolved,failed,correct_graph
+independent,CCM,Accurate,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,Accurate,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,Accurate,2,0.0,0.0,0.0,0.0,1.0
+independent,CCM,C-C,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,C-C,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,C-C,2,0.0,0.0,0.0,0.0,1.0
+independent,CCM,C-J,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,C-J,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,C-J,2,0.0,0.0,0.0,0.0,1.0
+independent,CCM,E-E,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,E-E,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,E-E,2,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J aligned,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J aligned,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J aligned,2,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J separated,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J separated,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J separated,2,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J-C,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J-C,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,J-C,2,0.0,0.0,0.0,0.0,1.0
+independent,CCM,L-L,0,0.0,0.0,0.0,0.0,1.0
+independent,CCM,L-L,1,0.0,0.0,0.0,0.0,1.0
+independent,CCM,L-L,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,Accurate,0,0.0,0.0,0.0,0.0,1.0
+independent,GC,Accurate,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,Accurate,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,C-C,0,0.0,0.1,0.0,0.0,0.9
+independent,GC,C-C,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,C-C,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,C-J,0,0.0,0.05,0.0,0.0,0.95
+independent,GC,C-J,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,C-J,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,E-E,0,0.0,0.0,0.0,0.0,1.0
+independent,GC,E-E,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,E-E,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,J aligned,0,0.0,0.0,0.0,0.0,1.0
+independent,GC,J aligned,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,J aligned,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,J separated,0,0.0,0.0,0.0,0.0,1.0
+independent,GC,J separated,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,J separated,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,J-C,0,0.0,0.0,0.0,0.0,1.0
+independent,GC,J-C,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,J-C,2,0.0,0.0,0.0,0.0,1.0
+independent,GC,L-L,0,0.0,0.0,0.0,0.0,1.0
+independent,GC,L-L,1,0.0,0.0,0.0,0.0,1.0
+independent,GC,L-L,2,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,Accurate,0,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,Accurate,1,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,Accurate,2,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,C-C,0,0.1,0.0,0.0,0.0,0.9
+independent,LKIF,C-C,1,0.2,0.0,0.0,0.0,0.8
+independent,LKIF,C-C,2,0.1,0.1,0.0,0.0,0.8
+independent,LKIF,C-J,0,0.05,0.05,0.0,0.0,0.9
+independent,LKIF,C-J,1,0.1,0.05,0.0,0.0,0.85
+independent,LKIF,C-J,2,0.15,0.2,0.0,0.0,0.65
+independent,LKIF,E-E,0,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,E-E,1,0.1,0.0,0.0,0.0,0.9
+independent,LKIF,E-E,2,0.2,0.1,0.0,0.0,0.8
+independent,LKIF,J aligned,0,0.15,0.0,0.0,0.0,0.85
+independent,LKIF,J aligned,1,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,J aligned,2,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,J separated,0,0.1,0.0,0.0,0.0,0.9
+independent,LKIF,J separated,1,0.0,0.05,0.0,0.0,0.95
+independent,LKIF,J separated,2,0.05,0.05,0.0,0.0,0.9
+independent,LKIF,J-C,0,0.0,0.05,0.0,0.0,0.95
+independent,LKIF,J-C,1,0.2,0.05,0.0,0.0,0.75
+independent,LKIF,J-C,2,0.0,0.1,0.0,0.0,0.9
+independent,LKIF,L-L,0,0.0,0.0,0.0,0.0,1.0
+independent,LKIF,L-L,1,0.1,0.0,0.0,0.0,0.9
+independent,LKIF,L-L,2,0.1,0.2,0.0,0.0,0.8
+independent,PCMCI+,Accurate,0,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,Accurate,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,Accurate,2,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,C-C,0,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,C-C,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,C-C,2,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,C-J,0,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,C-J,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,C-J,2,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,E-E,0,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,E-E,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,E-E,2,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J aligned,0,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J aligned,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J aligned,2,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J separated,0,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J separated,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J separated,2,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J-C,0,0.0,0.0,0.05,0.0,0.95
+independent,PCMCI+,J-C,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,J-C,2,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,L-L,0,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,L-L,1,0.0,0.0,0.0,0.0,1.0
+independent,PCMCI+,L-L,2,0.0,0.0,0.0,0.0,1.0
+linear,CCM,Accurate,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,Accurate,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,Accurate,2,1.0,0.0,0.0,0.0,1.0
+linear,CCM,C-C,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,C-C,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,C-C,2,1.0,0.0,0.0,0.0,1.0
+linear,CCM,C-J,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,C-J,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,C-J,2,1.0,0.0,0.0,0.0,1.0
+linear,CCM,E-E,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,E-E,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,E-E,2,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J aligned,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J aligned,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J aligned,2,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J separated,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J separated,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J separated,2,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J-C,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J-C,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,J-C,2,1.0,0.0,0.0,0.0,1.0
+linear,CCM,L-L,0,1.0,0.0,0.0,0.0,1.0
+linear,CCM,L-L,1,1.0,0.0,0.0,0.0,1.0
+linear,CCM,L-L,2,1.0,0.0,0.0,0.0,1.0
+linear,GC,Accurate,0,1.0,0.0,0.0,0.0,1.0
+linear,GC,Accurate,1,1.0,0.0,0.0,0.0,1.0
+linear,GC,Accurate,2,1.0,0.0,0.0,0.0,1.0
+linear,GC,C-C,0,1.0,0.8,0.0,0.0,0.2
+linear,GC,C-C,1,1.0,0.5,0.0,0.0,0.5
+linear,GC,C-C,2,1.0,0.0,0.0,0.0,1.0
+linear,GC,C-J,0,1.0,0.85,0.0,0.0,0.15
+linear,GC,C-J,1,1.0,0.45,0.0,0.0,0.55
+linear,GC,C-J,2,1.0,0.15,0.0,0.0,0.85
+linear,GC,E-E,0,1.0,0.3,0.0,0.0,0.7
+linear,GC,E-E,1,1.0,0.0,0.0,0.0,1.0
+linear,GC,E-E,2,1.0,0.0,0.0,0.0,1.0
+linear,GC,J aligned,0,1.0,0.0,0.0,0.0,1.0
+linear,GC,J aligned,1,1.0,0.0,0.0,0.0,1.0
+linear,GC,J aligned,2,1.0,0.0,0.0,0.0,1.0
+linear,GC,J separated,0,1.0,0.0,0.0,0.0,1.0
+linear,GC,J separated,1,1.0,0.0,0.0,0.0,1.0
+linear,GC,J separated,2,1.0,0.0,0.0,0.0,1.0
+linear,GC,J-C,0,1.0,0.0,0.0,0.0,1.0
+linear,GC,J-C,1,1.0,0.0,0.0,0.0,1.0
+linear,GC,J-C,2,1.0,0.0,0.0,0.0,1.0
+linear,GC,L-L,0,1.0,0.8,0.0,0.0,0.2
+linear,GC,L-L,1,1.0,0.1,0.0,0.0,0.9
+linear,GC,L-L,2,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,Accurate,0,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,Accurate,1,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,Accurate,2,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,C-C,0,1.0,0.1,0.0,0.0,0.9
+linear,LKIF,C-C,1,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,C-C,2,0.9,0.0,0.0,0.0,0.9
+linear,LKIF,C-J,0,1.0,0.2,0.0,0.0,0.8
+linear,LKIF,C-J,1,0.95,0.05,0.0,0.0,0.9
+linear,LKIF,C-J,2,0.85,0.2,0.0,0.0,0.75
+linear,LKIF,E-E,0,1.0,0.1,0.0,0.0,0.9
+linear,LKIF,E-E,1,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,E-E,2,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,J aligned,0,1.0,0.1,0.0,0.0,0.9
+linear,LKIF,J aligned,1,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,J aligned,2,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,J separated,0,1.0,0.15,0.0,0.0,0.85
+linear,LKIF,J separated,1,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,J separated,2,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,J-C,0,1.0,0.25,0.0,0.0,0.75
+linear,LKIF,J-C,1,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,J-C,2,0.9,0.1,0.0,0.0,0.85
+linear,LKIF,L-L,0,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,L-L,1,1.0,0.0,0.0,0.0,1.0
+linear,LKIF,L-L,2,1.0,0.0,0.0,0.0,1.0
+linear,PCMCI+,Accurate,0,1.0,0.0,0.0,0.0,1.0
+linear,PCMCI+,Accurate,1,1.0,0.0,0.0,0.0,1.0
+linear,PCMCI+,Accurate,2,1.0,0.0,0.0,0.0,1.0
+linear,PCMCI+,C-C,0,1.0,0.6,0.4,0.0,0.0
+linear,PCMCI+,C-C,1,1.0,0.5,0.2,0.0,0.3
+linear,PCMCI+,C-C,2,1.0,0.1,0.2,0.0,0.7
+linear,PCMCI+,C-J,0,1.0,0.55,0.35,0.0,0.1
+linear,PCMCI+,C-J,1,0.85,0.55,0.05,0.0,0.35
+linear,PCMCI+,C-J,2,0.85,0.3,0.1,0.0,0.5
+linear,PCMCI+,E-E,0,1.0,0.7,0.2,0.0,0.1
+linear,PCMCI+,E-E,1,1.0,0.5,0.1,0.0,0.4
+linear,PCMCI+,E-E,2,0.9,0.1,0.0,0.0,0.9
+linear,PCMCI+,J aligned,0,1.0,0.0,0.05,0.0,0.95
+linear,PCMCI+,J aligned,1,1.0,0.0,0.0,0.0,1.0
+linear,PCMCI+,J aligned,2,1.0,0.0,0.0,0.0,1.0
+linear,PCMCI+,J separated,0,1.0,0.2,0.1,0.0,0.7
+linear,PCMCI+,J separated,1,0.85,0.1,0.1,0.0,0.8
+linear,PCMCI+,J separated,2,1.0,0.0,0.0,0.0,1.0
+linear,PCMCI+,J-C,0,0.95,0.45,0.45,0.0,0.1
+linear,PCMCI+,J-C,1,0.8,0.1,0.7,0.0,0.2
+linear,PCMCI+,J-C,2,0.85,0.0,0.25,0.0,0.7
+linear,PCMCI+,L-L,0,1.0,0.7,0.2,0.0,0.1
+linear,PCMCI+,L-L,1,1.0,0.7,0.0,0.0,0.3
+linear,PCMCI+,L-L,2,1.0,0.0,0.2,0.0,0.8
+nonlinear,CCM,Accurate,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,Accurate,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,Accurate,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,C-C,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,C-C,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,C-C,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,C-J,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,C-J,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,C-J,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,E-E,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,E-E,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,E-E,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J aligned,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J aligned,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J aligned,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J separated,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J separated,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J separated,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J-C,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J-C,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,J-C,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,L-L,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,L-L,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,CCM,L-L,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,Accurate,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,Accurate,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,Accurate,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,C-C,0,1.0,0.8,0.0,0.0,0.2
+nonlinear,GC,C-C,1,1.0,0.1,0.0,0.0,0.9
+nonlinear,GC,C-C,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,C-J,0,1.0,0.65,0.0,0.0,0.35
+nonlinear,GC,C-J,1,1.0,0.3,0.0,0.0,0.7
+nonlinear,GC,C-J,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,E-E,0,1.0,0.1,0.0,0.0,0.9
+nonlinear,GC,E-E,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,E-E,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J aligned,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J aligned,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J aligned,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J separated,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J separated,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J separated,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J-C,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J-C,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,J-C,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,GC,L-L,0,1.0,0.3,0.0,0.0,0.7
+nonlinear,GC,L-L,1,1.0,0.1,0.0,0.0,0.9
+nonlinear,GC,L-L,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,Accurate,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,Accurate,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,Accurate,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,C-C,0,1.0,0.1,0.0,0.0,0.9
+nonlinear,LKIF,C-C,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,C-C,2,0.9,0.0,0.0,0.0,0.9
+nonlinear,LKIF,C-J,0,1.0,0.2,0.0,0.0,0.8
+nonlinear,LKIF,C-J,1,0.95,0.05,0.0,0.0,0.9
+nonlinear,LKIF,C-J,2,0.85,0.15,0.0,0.0,0.75
+nonlinear,LKIF,E-E,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,E-E,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,E-E,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,J aligned,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,J aligned,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,J aligned,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,J separated,0,1.0,0.05,0.0,0.0,0.95
+nonlinear,LKIF,J separated,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,J separated,2,1.0,0.1,0.0,0.0,0.9
+nonlinear,LKIF,J-C,0,1.0,0.2,0.0,0.0,0.8
+nonlinear,LKIF,J-C,1,1.0,0.05,0.0,0.0,0.95
+nonlinear,LKIF,J-C,2,0.95,0.05,0.0,0.0,0.9
+nonlinear,LKIF,L-L,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,L-L,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,LKIF,L-L,2,1.0,0.1,0.0,0.0,0.9
+nonlinear,PCMCI+,Accurate,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,PCMCI+,Accurate,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,PCMCI+,Accurate,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,PCMCI+,C-C,0,0.7,0.7,0.1,0.0,0.2
+nonlinear,PCMCI+,C-C,1,0.9,0.3,0.2,0.0,0.4
+nonlinear,PCMCI+,C-C,2,1.0,0.4,0.1,0.0,0.5
+nonlinear,PCMCI+,C-J,0,0.75,0.2,0.2,0.0,0.55
+nonlinear,PCMCI+,C-J,1,0.85,0.25,0.2,0.0,0.55
+nonlinear,PCMCI+,C-J,2,0.75,0.3,0.05,0.0,0.5
+nonlinear,PCMCI+,E-E,0,1.0,0.3,0.3,0.0,0.4
+nonlinear,PCMCI+,E-E,1,0.7,0.5,0.1,0.0,0.4
+nonlinear,PCMCI+,E-E,2,0.9,0.0,0.1,0.0,0.9
+nonlinear,PCMCI+,J aligned,0,1.0,0.0,0.0,0.0,1.0
+nonlinear,PCMCI+,J aligned,1,1.0,0.0,0.0,0.0,1.0
+nonlinear,PCMCI+,J aligned,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,PCMCI+,J separated,0,1.0,0.0,0.05,0.0,0.95
+nonlinear,PCMCI+,J separated,1,0.8,0.05,0.05,0.0,0.75
+nonlinear,PCMCI+,J separated,2,1.0,0.0,0.0,0.0,1.0
+nonlinear,PCMCI+,J-C,0,0.5,0.45,0.25,0.0,0.25
+nonlinear,PCMCI+,J-C,1,0.65,0.0,0.2,0.0,0.6
+nonlinear,PCMCI+,J-C,2,0.9,0.0,0.2,0.0,0.8
+nonlinear,PCMCI+,L-L,0,0.8,0.6,0.1,0.0,0.3
+nonlinear,PCMCI+,L-L,1,0.9,0.6,0.1,0.0,0.3
+nonlinear,PCMCI+,L-L,2,0.8,0.0,0.3,0.0,0.6

@@ -24,7 +24,8 @@ __pycache__/
 /figures/02_6_check_ccm_library_length/
 /figures/02_7_check_ccm_neighbor_reuse/
 /figures/02_8_check_memory_sensitivity/
-!/figures/README.md
+/figures/02_check_causal_pipeline/
+/figures/02_3_check_uncertainty_escalation/
 
 # Local credentials and editor metadata are not project inputs.
 .env

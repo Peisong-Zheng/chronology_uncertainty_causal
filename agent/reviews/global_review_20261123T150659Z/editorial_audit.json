@@ -1,0 +1,857 @@
+{
+  "scope": "Post-review read-only checks of existing outputs. No causal fitting.",
+  "frozen_reviewers": {
+    "reviewer_1_design.md": "77513f808196b924c679a9bf61af3d136fbcb7d843710290f07a3b1358fab6a6",
+    "reviewer_2_methods.md": "14f4a753f0a542b43ad5885d862dc4f2fc42d63267d4bcb57d5973a04994b8c6",
+    "reviewer_3_contribution.md": "42ab688fd1a130f0fa6d53c39c9d78ed6a904063760c4d175ac6b34db3919986"
+  },
+  "source_packet": {
+    "files": 43,
+    "packet_and_live_hashes_match": true
+  },
+  "branch_rows": {
+    "02_check_causal_pipeline": {
+      "rows": 3840,
+      "all_status_ok": true,
+      "p_values_in_bounds": true
+    },
+    "02_3_check_uncertainty_escalation": {
+      "rows": 15360,
+      "all_status_ok": true,
+      "p_values_in_bounds": true
+    },
+    "02_8_check_memory_sensitivity": {
+      "rows": 3456,
+      "all_status_ok": true,
+      "p_values_in_bounds": true
+    },
+    "03_check_common_driver": {
+      "rows": 4992,
+      "all_status_ok": true,
+      "p_values_in_bounds": true
+    },
+    "03_1_check_process_chronology_cross": {
+      "rows": 4992,
+      "all_status_ok": true,
+      "p_values_in_bounds": true
+    },
+    "03_2_check_driver_error_models": {
+      "rows": 19032,
+      "all_status_ok": true,
+      "p_values_in_bounds": true
+    }
+  },
+  "03_2_state_and_cell_reconstruction": {
+    "cases": 732,
+    "state_rows": 5124,
+    "cells": 588,
+    "exact": true,
+    "note": "Unresolved evidence may coexist with retained arrows; counts are not added as disjoint categories."
+  },
+  "03_2_conditional_counts": [
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "C",
+      "correct_xy": 18,
+      "forward": 0,
+      "reverse": 12,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "L",
+      "correct_xy": 28,
+      "forward": 0,
+      "reverse": 2,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "C",
+      "correct_xy": 29,
+      "forward": 0,
+      "reverse": 1,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "C",
+      "correct_xy": 4,
+      "forward": 5,
+      "reverse": 5,
+      "unresolved": 16
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "E",
+      "correct_xy": 29,
+      "forward": 0,
+      "reverse": 1,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "L",
+      "correct_xy": 24,
+      "forward": 2,
+      "reverse": 2,
+      "unresolved": 2
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h0_common_driver",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "C",
+      "correct_xy": 28,
+      "forward": 30,
+      "reverse": 2,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 1,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 2,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "GC",
+      "realization_id": 3,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "C",
+      "correct_xy": 28,
+      "forward": 28,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "E",
+      "correct_xy": 0,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "J",
+      "correct_xy": 0,
+      "forward": 0,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 1,
+      "age_type": "L",
+      "correct_xy": 1,
+      "forward": 1,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 2,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "C",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "LKIF",
+      "realization_id": 3,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "C",
+      "correct_xy": 25,
+      "forward": 30,
+      "reverse": 2,
+      "unresolved": 3
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "E",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "J",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 1,
+      "age_type": "L",
+      "correct_xy": 30,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 0
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "C",
+      "correct_xy": 18,
+      "forward": 30,
+      "reverse": 2,
+      "unresolved": 10
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "E",
+      "correct_xy": 13,
+      "forward": 30,
+      "reverse": 1,
+      "unresolved": 16
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "J",
+      "correct_xy": 14,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 16
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 2,
+      "age_type": "L",
+      "correct_xy": 20,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 10
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "C",
+      "correct_xy": 17,
+      "forward": 30,
+      "reverse": 3,
+      "unresolved": 10
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "E",
+      "correct_xy": 21,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 9
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "J",
+      "correct_xy": 29,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 1
+    },
+    {
+      "structure": "h1_direct",
+      "method": "PCMCI+",
+      "realization_id": 3,
+      "age_type": "L",
+      "correct_xy": 22,
+      "forward": 30,
+      "reverse": 0,
+      "unresolved": 8
+    }
+  ],
+  "high_support_wrong_arrow": {
+    "requested": 10,
+    "reverse": 9,
+    "scope": "GC, common driver only, realization 1, Z scheme 2, C type"
+  },
+  "03_2_realized_Z_RMS_medians_years": {
+    "C": 52.50523692327424,
+    "E": 22.51960419577142,
+    "J": 6.174664788485668,
+    "L": 29.905689084321516
+  },
+  "03_2_acceptance_columns": [
+    "age_type",
+    "age_scheme_id",
+    "chronology_seed",
+    "record",
+    "condition",
+    "age_seed",
+    "ensemble_seed",
+    "proposal_rms_years",
+    "observed_rms_years",
+    "effective_member_sd_years",
+    "analysis_old_kyr",
+    "analysis_young_kyr",
+    "effective_sd_definition",
+    "requested_members",
+    "accepted_members",
+    "attempted_draws",
+    "order_rejected",
+    "acceptance_rate",
+    "complete",
+    "status",
+    "age_order_violations",
+    "min_age_spacing_kyr",
+    "source_c_verified",
+    "proposal_peak_sd_years"
+  ],
+  "paired_scores": {
+    "all_changes_exact": true,
+    "rows": 10080,
+    "expected_pairwise_zero_changes": 5760
+  },
+  "memory_raw_ccm": {
+    "coupled_uncertain_inputs": 240,
+    "both_raw_directions_significant": 240
+  },
+  "03_conditional_GC_joint_whiteness": [
+    {
+      "condition": "all_uncertain",
+      "n": 60,
+      "rejected_at_005": 60,
+      "median_p": 1.378354016831585e-52,
+      "stable": 60
+    },
+    {
+      "condition": "irregular_accurate",
+      "n": 6,
+      "rejected_at_005": 0,
+      "median_p": 0.5639393035137807,
+      "stable": 6
+    },
+    {
+      "condition": "original_uniform",
+      "n": 6,
+      "rejected_at_005": 0,
+      "median_p": 0.7562444878960395,
+      "stable": 6
+    },
+    {
+      "condition": "xy_only",
+      "n": 60,
+      "rejected_at_005": 60,
+      "median_p": 8.76276519267846e-32,
+      "stable": 60
+    },
+    {
+      "condition": "z_only",
+      "n": 60,
+      "rejected_at_005": 60,
+      "median_p": 9.97073576373699e-13,
+      "stable": 60
+    }
+  ],
+  "diagnostic_interpretation": "These are descriptive joint-residual diagnostics, not a proof that each X-Y p value is wrong. Dependent cases are not independent replications, and fits are not deleted or changed."
+}

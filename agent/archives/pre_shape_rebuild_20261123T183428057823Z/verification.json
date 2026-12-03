@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "source_snapshot": "D:\\VScode\\chronology_uncertainty_causal\\data\\archives\\pre_shape_rebuild_20261123T183428057823Z",
+  "created_utc": "2026-11-23T19:08:29.993217+00:00",
+  "files": 66,
+  "bytes": 1403841,
+  "all_sha256_size_mtime_match_frozen_manifest": true,
+  "all_sources_copied_from_frozen_snapshot": true,
+  "no_selected_files_git_ignored": true,
+  "manifest_sha256": "1b9ddf11d252463216e083d906c1b9dcdba1ebe81016d6f2daeb708b883b3413"
+}

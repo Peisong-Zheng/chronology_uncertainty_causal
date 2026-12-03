@@ -1,5 +1,14 @@
 # Research direction and TBK model discussion
 
+## Current scope, 23 November 2026
+
+The current scope is explained in [research_scope_and_questions.md](research_scope_and_questions.md). Scientific questions determine experiment design, and design determines code changes. The user selected comparable-magnitude chronology-error shape as a main-study priority and rejected confining it to a small supplement to the existing unequal-magnitude settings. The ten-member pilots permit redesign, including redefined levels and J geometry. The proposed questions concern temporal concentration of uncertainty and joint availability of reliable intervals. Exact settings remain under discussion. Universal method rankings, population-wide error rates and safe chronology thresholds are not project goals.
+
+The accepted [saved GC residual inspection](diagnostics/gc_residuals_20261123/README.md) is complete, and CCM-LS is the accepted reporting name. The separate mistimed-Z mechanism/coefficient decomposition remains deferred. No new chronology generation or causal fit is started by this discussion.
+
+TBK/04 is archived at the user's request. See [the archive index](archives/04_tbk_20261123T1706395006455Z/README.md) for preserved source, figures, generated evidence and restoration instructions. The discussion below is historical; its original active-workspace paths refer to the preserved archive mapping. A pre-archive copy of this note is retained in the archive context. No further TBK work or new 02/03 experiment is started by this scope revision.
+
+
 Discussion record initiated 10 November 2026; implementation status updated 11 November 2026. This file preserves the research-architecture discussion and distinguishes earlier proposals from accepted decisions. It does not replace the completed 02/03 experiments.
 
 Current specification: [04 TBK chronology plan](04_tbk_chronology_plan.md). The user accepted graded uncertainty in both endpoint records, archival and near-verbatim model extraction, separate chronology preparation, an inspection notebook and a root experiment. The subsequent duration decision retains 30 kyr after 9 kyr startup, with 20-year observations and the common 29-1 kyr analysis grid. Model migration and complete native-output preflight have passed. The 123-input pilot started on 11 November 2026; its current completion state and scientific findings are recorded in [04 results](04_tbk_chronology_results.md). Earlier planning-only statements below refer to their historical discussion stage.

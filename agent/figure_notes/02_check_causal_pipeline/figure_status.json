@@ -1,0 +1,17 @@
+{
+  "03_chronology_layers": "complete",
+  "04_fixed_input_examples": "complete",
+  "01_calibration_validation": "complete",
+  "00_shape_design": "complete",
+  "02_chronology_magnitude_acceptance": "complete",
+  "05_pair_mismatch": "complete",
+  "10_ccm_lag_profiles": "complete",
+  "06_shape_outcomes": "complete",
+  "11_paired_arrangements": "complete",
+  "07_all_pair_states": "complete",
+  "08_native_score_changes": "complete",
+  "09_ccm_stages": "complete",
+  "12_x_to_y_contrasts": "complete",
+  "13_y_to_x_contrasts": "complete",
+  "14_unresolved_contrasts": "complete"
+}

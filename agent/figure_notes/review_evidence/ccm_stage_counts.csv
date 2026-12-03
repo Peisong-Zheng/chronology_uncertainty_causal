@@ -1,0 +1,8 @@
+process,source,raw_edge_detected,edge_detected,lag_status,0
+independent,x,False,False,compatible,2
+independent,x,False,False,unresolved,328
+independent,y,False,False,unresolved,330
+linear,x,True,True,compatible,330
+linear,y,True,False,incompatible,330
+nonlinear,x,True,True,compatible,330
+nonlinear,y,True,False,incompatible,330

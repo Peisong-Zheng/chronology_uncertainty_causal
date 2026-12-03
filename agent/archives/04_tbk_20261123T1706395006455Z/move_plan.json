@@ -1,0 +1,152 @@
+﻿[
+    {
+        "original":  "04_0_inspect_tbk_records.ipynb",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/04_0_inspect_tbk_records.ipynb",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "04_check_tbk_chronology.py",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/04_check_tbk_chronology.py",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "04_1_check_tbk_excitation.py",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/04_1_check_tbk_excitation.py",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "toolbox/tbk_model.py",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/toolbox/tbk_model.py",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "toolbox/tbk_observation.py",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/toolbox/tbk_observation.py",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/verify_tbk_migration.py",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/verify_tbk_migration.py",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/verify_tbk_chronology.py",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/verify_tbk_chronology.py",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/verify_tbk_excitation.py",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/verify_tbk_excitation.py",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/04_tbk_chronology_plan.md",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/04_tbk_chronology_plan.md",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/04_tbk_chronology_results.md",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/04_tbk_chronology_results.md",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/04_1_tbk_excitation_plan.md",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/04_1_tbk_excitation_plan.md",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/04_1_tbk_excitation_results.md",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/04_1_tbk_excitation_results.md",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/04_1_interpretation_and_next_steps.md",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/04_1_interpretation_and_next_steps.md",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/figure_review/09_tbk_chronology.md",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/figure_review/09_tbk_chronology.md",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "agent/figure_review/10_tbk_excitation.md",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/agent/figure_review/10_tbk_excitation.md",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "figures/04_0_inspect_tbk_records",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/figures/04_0_inspect_tbk_records",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "figures/04_check_tbk_chronology",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/figures/04_check_tbk_chronology",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "figures/04_1_check_tbk_excitation",
+        "destination":  "agent/archives/04_tbk_20261123T1706395006455Z/files/figures/04_1_check_tbk_excitation",
+        "category":  "source_docs_figures"
+    },
+    {
+        "original":  "data/processed/04_check_tbk_chronology",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/processed/04_check_tbk_chronology",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/processed/04_1_check_tbk_excitation",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/processed/04_1_check_tbk_excitation",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/logs/04_check_tbk_chronology_20261111T171154_229163Z.log",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/logs/04_check_tbk_chronology_20261111T171154_229163Z.log",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/logs/04_1_check_tbk_excitation_20261113T121731_359971Z.log",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/logs/04_1_check_tbk_excitation_20261113T121731_359971Z.log",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/logs/tbk_chronology_20261111T171153343045Z",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/logs/tbk_chronology_20261111T171153343045Z",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/logs/tbk_excitation_20261113T121730984237Z",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/logs/tbk_excitation_20261113T121730984237Z",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/benchmarks/tbk_migration_checks",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/benchmarks/tbk_migration_checks",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/benchmarks/tbk_chronology_checks",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/benchmarks/tbk_chronology_checks",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "data/benchmarks/tbk_excitation_checks",
+        "destination":  "data/archives/04_tbk_20261123T1706395006455Z/files/data/benchmarks/tbk_excitation_checks",
+        "category":  "generated_evidence"
+    },
+    {
+        "original":  "Note/04_tbk_figure_guide.md",
+        "destination":  "Note/archives/04_tbk_20261123T1706395006455Z/04_tbk_figure_guide.md",
+        "category":  "local_chinese_notes"
+    },
+    {
+        "original":  "Note/04_1_tbk_excitation_reading.md",
+        "destination":  "Note/archives/04_tbk_20261123T1706395006455Z/04_1_tbk_excitation_reading.md",
+        "category":  "local_chinese_notes"
+    },
+    {
+        "original":  "Note/04_TBK_baseline_diagnostics.md",
+        "destination":  "Note/archives/04_tbk_20261123T1706395006455Z/04_TBK_baseline_diagnostics.md",
+        "category":  "local_chinese_notes"
+    }
+]

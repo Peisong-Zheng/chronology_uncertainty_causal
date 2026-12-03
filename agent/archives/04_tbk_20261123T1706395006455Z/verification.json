@@ -1,0 +1,17 @@
+﻿{
+    "archive_utc":  "20261123T1706395006455Z",
+    "moved_roots":  30,
+    "moved_files":  1566,
+    "moved_bytes":  227232779,
+    "source_docs_figure_files":  41,
+    "generated_evidence_files":  1522,
+    "chinese_note_files":  3,
+    "all_moved_hashes_sizes_and_modification_times_match":  true,
+    "preserved_02_03_file_metadata_count":  36657,
+    "preserved_scientific_source_hash_count":  18,
+    "context_copies":  17,
+    "no_causal_fits_or_input_generation":  true,
+    "source_archive":  "agent/archives/04_tbk_20261123T1706395006455Z",
+    "generated_archive":  "data/archives/04_tbk_20261123T1706395006455Z",
+    "local_notes_archive":  "Note/archives/04_tbk_20261123T1706395006455Z"
+}

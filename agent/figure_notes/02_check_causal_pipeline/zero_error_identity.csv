@@ -1,0 +1,7 @@
+history,process,record,same_length,exact_values,maximum_absolute_difference
+0,linear,x,True,True,0.0
+0,linear,y,True,True,0.0
+0,nonlinear,x,True,True,0.0
+0,nonlinear,y,True,True,0.0
+0,independent,x,True,True,0.0
+0,independent,y,True,True,0.0

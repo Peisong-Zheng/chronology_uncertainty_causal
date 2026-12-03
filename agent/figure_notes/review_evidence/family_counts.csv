@@ -1,0 +1,99 @@
+,,,x_to_y,x_to_y,y_to_x,y_to_x,unresolved,unresolved,failed,failed,correct_graph,correct_graph
+,,,sum,count,sum,count,sum,count,sum,count,sum,count
+process,method,family,,,,,,,,,,
+independent,CCM,Accurate,0,3,0,3,0,3,0,3,3,3
+independent,CCM,C-C,0,30,0,30,0,30,0,30,30,30
+independent,CCM,C-J,0,60,0,60,0,60,0,60,60,60
+independent,CCM,E-E,0,30,0,30,0,30,0,30,30,30
+independent,CCM,J aligned,0,60,0,60,0,60,0,60,60,60
+independent,CCM,J separated,0,60,0,60,0,60,0,60,60,60
+independent,CCM,J-C,0,60,0,60,0,60,0,60,60,60
+independent,CCM,L-L,0,30,0,30,0,30,0,30,30,30
+independent,GC,Accurate,0,3,0,3,0,3,0,3,3,3
+independent,GC,C-C,0,30,1,30,0,30,0,30,29,30
+independent,GC,C-J,0,60,1,60,0,60,0,60,59,60
+independent,GC,E-E,0,30,0,30,0,30,0,30,30,30
+independent,GC,J aligned,0,60,0,60,0,60,0,60,60,60
+independent,GC,J separated,0,60,0,60,0,60,0,60,60,60
+independent,GC,J-C,0,60,0,60,0,60,0,60,60,60
+independent,GC,L-L,0,30,0,30,0,30,0,30,30,30
+independent,LKIF,Accurate,0,3,0,3,0,3,0,3,3,3
+independent,LKIF,C-C,4,30,1,30,0,30,0,30,25,30
+independent,LKIF,C-J,6,60,6,60,0,60,0,60,48,60
+independent,LKIF,E-E,3,30,1,30,0,30,0,30,27,30
+independent,LKIF,J aligned,3,60,0,60,0,60,0,60,57,60
+independent,LKIF,J separated,3,60,2,60,0,60,0,60,55,60
+independent,LKIF,J-C,4,60,4,60,0,60,0,60,52,60
+independent,LKIF,L-L,2,30,2,30,0,30,0,30,27,30
+independent,PCMCI+,Accurate,0,3,0,3,0,3,0,3,3,3
+independent,PCMCI+,C-C,0,30,0,30,0,30,0,30,30,30
+independent,PCMCI+,C-J,0,60,0,60,0,60,0,60,60,60
+independent,PCMCI+,E-E,0,30,0,30,0,30,0,30,30,30
+independent,PCMCI+,J aligned,0,60,0,60,0,60,0,60,60,60
+independent,PCMCI+,J separated,0,60,0,60,0,60,0,60,60,60
+independent,PCMCI+,J-C,0,60,0,60,1,60,0,60,59,60
+independent,PCMCI+,L-L,0,30,0,30,0,30,0,30,30,30
+linear,CCM,Accurate,3,3,0,3,0,3,0,3,3,3
+linear,CCM,C-C,30,30,0,30,0,30,0,30,30,30
+linear,CCM,C-J,60,60,0,60,0,60,0,60,60,60
+linear,CCM,E-E,30,30,0,30,0,30,0,30,30,30
+linear,CCM,J aligned,60,60,0,60,0,60,0,60,60,60
+linear,CCM,J separated,60,60,0,60,0,60,0,60,60,60
+linear,CCM,J-C,60,60,0,60,0,60,0,60,60,60
+linear,CCM,L-L,30,30,0,30,0,30,0,30,30,30
+linear,GC,Accurate,3,3,0,3,0,3,0,3,3,3
+linear,GC,C-C,30,30,13,30,0,30,0,30,17,30
+linear,GC,C-J,60,60,29,60,0,60,0,60,31,60
+linear,GC,E-E,30,30,3,30,0,30,0,30,27,30
+linear,GC,J aligned,60,60,0,60,0,60,0,60,60,60
+linear,GC,J separated,60,60,0,60,0,60,0,60,60,60
+linear,GC,J-C,60,60,0,60,0,60,0,60,60,60
+linear,GC,L-L,30,30,9,30,0,30,0,30,21,30
+linear,LKIF,Accurate,3,3,0,3,0,3,0,3,3,3
+linear,LKIF,C-C,29,30,1,30,0,30,0,30,28,30
+linear,LKIF,C-J,56,60,9,60,0,60,0,60,49,60
+linear,LKIF,E-E,30,30,1,30,0,30,0,30,29,30
+linear,LKIF,J aligned,60,60,2,60,0,60,0,60,58,60
+linear,LKIF,J separated,60,60,3,60,0,60,0,60,57,60
+linear,LKIF,J-C,58,60,7,60,0,60,0,60,52,60
+linear,LKIF,L-L,30,30,0,30,0,30,0,30,30,30
+linear,PCMCI+,Accurate,3,3,0,3,0,3,0,3,3,3
+linear,PCMCI+,C-C,30,30,12,30,8,30,0,30,10,30
+linear,PCMCI+,C-J,54,60,28,60,10,60,0,60,19,60
+linear,PCMCI+,E-E,29,30,13,30,3,30,0,30,14,30
+linear,PCMCI+,J aligned,60,60,0,60,1,60,0,60,59,60
+linear,PCMCI+,J separated,57,60,6,60,4,60,0,60,50,60
+linear,PCMCI+,J-C,52,60,11,60,28,60,0,60,20,60
+linear,PCMCI+,L-L,30,30,14,30,4,30,0,30,12,30
+nonlinear,CCM,Accurate,3,3,0,3,0,3,0,3,3,3
+nonlinear,CCM,C-C,30,30,0,30,0,30,0,30,30,30
+nonlinear,CCM,C-J,60,60,0,60,0,60,0,60,60,60
+nonlinear,CCM,E-E,30,30,0,30,0,30,0,30,30,30
+nonlinear,CCM,J aligned,60,60,0,60,0,60,0,60,60,60
+nonlinear,CCM,J separated,60,60,0,60,0,60,0,60,60,60
+nonlinear,CCM,J-C,60,60,0,60,0,60,0,60,60,60
+nonlinear,CCM,L-L,30,30,0,30,0,30,0,30,30,30
+nonlinear,GC,Accurate,3,3,0,3,0,3,0,3,3,3
+nonlinear,GC,C-C,30,30,9,30,0,30,0,30,21,30
+nonlinear,GC,C-J,60,60,19,60,0,60,0,60,41,60
+nonlinear,GC,E-E,30,30,1,30,0,30,0,30,29,30
+nonlinear,GC,J aligned,60,60,0,60,0,60,0,60,60,60
+nonlinear,GC,J separated,60,60,0,60,0,60,0,60,60,60
+nonlinear,GC,J-C,60,60,0,60,0,60,0,60,60,60
+nonlinear,GC,L-L,30,30,4,30,0,30,0,30,26,30
+nonlinear,LKIF,Accurate,3,3,0,3,0,3,0,3,3,3
+nonlinear,LKIF,C-C,29,30,1,30,0,30,0,30,28,30
+nonlinear,LKIF,C-J,56,60,8,60,0,60,0,60,49,60
+nonlinear,LKIF,E-E,30,30,0,30,0,30,0,30,30,30
+nonlinear,LKIF,J aligned,60,60,0,60,0,60,0,60,60,60
+nonlinear,LKIF,J separated,60,60,3,60,0,60,0,60,57,60
+nonlinear,LKIF,J-C,59,60,6,60,0,60,0,60,53,60
+nonlinear,LKIF,L-L,30,30,1,30,0,30,0,30,29,30
+nonlinear,PCMCI+,Accurate,3,3,0,3,0,3,0,3,3,3
+nonlinear,PCMCI+,C-C,26,30,14,30,4,30,0,30,11,30
+nonlinear,PCMCI+,C-J,47,60,15,60,9,60,0,60,32,60
+nonlinear,PCMCI+,E-E,26,30,8,30,5,30,0,30,17,30
+nonlinear,PCMCI+,J aligned,60,60,0,60,0,60,0,60,60,60
+nonlinear,PCMCI+,J separated,56,60,1,60,2,60,0,60,54,60
+nonlinear,PCMCI+,J-C,41,60,9,60,13,60,0,60,33,60
+nonlinear,PCMCI+,L-L,25,30,12,30,5,30,0,30,12,30

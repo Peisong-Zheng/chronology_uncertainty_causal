@@ -1,0 +1,219 @@
+﻿[
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "supplement/00_shape_design",
+        "new_stem":  "00_shape_design",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "checks/00_calibration_validation",
+        "new_stem":  "01_calibration_validation",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "checks/01_chronology_magnitude_acceptance",
+        "new_stem":  "02_chronology_magnitude_acceptance",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "checks/03_chronology_layers",
+        "new_stem":  "03_chronology_layers",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "checks/02_fixed_input_examples",
+        "new_stem":  "04_fixed_input_examples",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "checks/05_pair_mismatch",
+        "new_stem":  "05_pair_mismatch",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "paper/01_shape_outcomes",
+        "new_stem":  "06_shape_outcomes",
+        "role":  "paper",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "supplement/01_all_pair_states",
+        "new_stem":  "07_all_pair_states",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "supplement/02_native_score_changes",
+        "new_stem":  "08_native_score_changes",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "supplement/03_ccm_stages",
+        "new_stem":  "09_ccm_stages",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "checks/04_ccm_lag_profiles",
+        "new_stem":  "10_ccm_lag_profiles",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "paper/02_paired_arrangements",
+        "new_stem":  "11_paired_arrangements",
+        "role":  "paper",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "supplement/04_x_to_y_contrasts",
+        "new_stem":  "12_x_to_y_contrasts",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "supplement/05_y_to_x_contrasts",
+        "new_stem":  "13_y_to_x_contrasts",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_check_causal_pipeline",
+        "old_key":  "supplement/06_unresolved_contrasts",
+        "new_stem":  "14_unresolved_contrasts",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/00_shape_design",
+        "new_stem":  "00_shape_design",
+        "role":  "supplement",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "checks/00_calibration_validation",
+        "new_stem":  "01_calibration_validation",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "checks/01_chronology_magnitude_acceptance",
+        "new_stem":  "02_chronology_magnitude_acceptance",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "checks/03_chronology_layers",
+        "new_stem":  "03_chronology_layers",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "checks/02_fixed_input_examples",
+        "new_stem":  "04_fixed_input_examples",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "checks/05_pair_mismatch",
+        "new_stem":  "05_pair_mismatch",
+        "role":  "checks",
+        "state":  "generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "paper/01_recovery_vs_magnitude",
+        "new_stem":  "06_recovery_vs_magnitude",
+        "role":  "paper",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/01_x_to_y_vs_magnitude",
+        "new_stem":  "07_x_to_y_vs_magnitude",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/02_y_to_x_vs_magnitude",
+        "new_stem":  "08_y_to_x_vs_magnitude",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/03_unresolved_vs_magnitude",
+        "new_stem":  "09_unresolved_vs_magnitude",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/04_failed_vs_magnitude",
+        "new_stem":  "10_failed_vs_magnitude",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/05_assignment_recovery",
+        "new_stem":  "11_assignment_recovery",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "paper/02_arrangement_vs_magnitude",
+        "new_stem":  "12_arrangement_vs_magnitude",
+        "role":  "paper",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/06_x_to_y_contrasts",
+        "new_stem":  "13_x_to_y_contrasts",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/07_y_to_x_contrasts",
+        "new_stem":  "14_y_to_x_contrasts",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    },
+    {
+        "script":  "02_3_check_uncertainty_escalation",
+        "old_key":  "supplement/08_unresolved_contrasts",
+        "new_stem":  "15_unresolved_contrasts",
+        "role":  "supplement",
+        "state":  "not_yet_generated"
+    }
+]

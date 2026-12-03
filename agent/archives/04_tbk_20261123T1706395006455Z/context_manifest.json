@@ -1,0 +1,89 @@
+﻿[
+    {
+        "original":  "SYSTEM_DESIGN.md",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/SYSTEM_DESIGN.md",
+        "sha256":  "bed2ce0844924741c55a08a31f5c4e05a4f46b1d3e08de3d4e2803a72a70ecbd"
+    },
+    {
+        "original":  "toolbox/causal.py",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/toolbox/causal.py",
+        "sha256":  "644d7823a33f051645ae3f7fcec6b83772cfda780a1c7f412ffb66fb5f5feb27"
+    },
+    {
+        "original":  "toolbox/observation.py",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/toolbox/observation.py",
+        "sha256":  "68dd2ccc2c274d7cda7945809c2c88d7f0b04bff5e1a9e5c33153688a78f85ae"
+    },
+    {
+        "original":  "toolbox/plotting.py",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/toolbox/plotting.py",
+        "sha256":  "dc7429957d5b4f96e1ed4e475469d48fc77a48c21b91a6db099a62f19be7e424"
+    },
+    {
+        "original":  "toolbox/process.py",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/toolbox/process.py",
+        "sha256":  "62fb4364a6bf57a7e89e3ceb6a651f9e99d625089403518b3792eaba376947e2"
+    },
+    {
+        "original":  "toolbox/evaluation.py",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/toolbox/evaluation.py",
+        "sha256":  "b49ffed1f9cc0fdcae190fcbaa43eb25f5053b932b10c7fb6632b93412d14063"
+    },
+    {
+        "original":  "toolbox/multivariate.py",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/toolbox/multivariate.py",
+        "sha256":  "9178f1a24cc260df06143c445a618e44cbc7178ff52cad458923cae294e78ae3"
+    },
+    {
+        "original":  "agent/README.md",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/README.md",
+        "sha256":  "e2485e3170dcbda5ce13dae4b932d7f9ce55bb9577e0d5f56167fffef9ee66f3"
+    },
+    {
+        "original":  "agent/figure_review/README.md",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/figure_review/README.md",
+        "sha256":  "b5287c940e88a18d94796bb50ed3836e0a56325fa1f17d2c4b04bdc92e1d89cd"
+    },
+    {
+        "original":  "agent/research_direction_and_tbk_notes.md",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/research_direction_and_tbk_notes.md",
+        "sha256":  "616b07af90697f30cd2fd80f46fca5b9901e50fa6d53136d33106984f6d81d9f"
+    },
+    {
+        "original":  "agent/requirements.txt",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/requirements.txt",
+        "sha256":  "350404c8ec055a50060a4db5a1d31d35e86d4e03af23da7f054b94dc024b8e15"
+    },
+    {
+        "original":  "agent/requirements-notebook.txt",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/requirements-notebook.txt",
+        "sha256":  "4617e528ba0f75b678429157aab64afdf86f5602b258191da64ef2c71473483b"
+    },
+    {
+        "original":  "agent/requirements-gpu.txt",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/requirements-gpu.txt",
+        "sha256":  "53c1eb93546a57d4d543f9b89ceaec60933889d9a8ede30c1cc7624ee68f6b35"
+    },
+    {
+        "original":  "agent/requirements-gpdc.txt",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/requirements-gpdc.txt",
+        "sha256":  "cbe8378bc4fffe347ad760d61e96dac0cd92372b23bfa8be9fb8c494a4c3881c"
+    },
+    {
+        "original":  ".gitignore",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/.gitignore",
+        "sha256":  "31b0824624945e393748a655436a8bec975de026f78cb754531f1f6be2a323d1"
+    },
+    {
+        "original":  "AGENTS.md",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/AGENTS.md",
+        "sha256":  "b4c8f1f2e55bc68db67683b1fac90c703287e1b47c57bf3e0ccd4d696bf9f4f3",
+        "note":  "Copied before parent edited the active shared file."
+    },
+    {
+        "original":  "agent/run_experiment.py",
+        "archive":  "agent/archives/04_tbk_20261123T1706395006455Z/context/agent/run_experiment.py",
+        "sha256":  "6e8f5df2a73693fa3f41607e1bdb9ba384665ba17370f9d6eb2c99a1817420ee",
+        "note":  "Copied before parent edited the active shared file."
+    }
+]

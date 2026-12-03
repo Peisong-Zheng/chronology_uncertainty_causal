@@ -1,0 +1,33 @@
+# Agent workspace and machine-specific Python environments.
+/tmp/
+/.venv/
+/.venv-gpu/
+/.venv-gpdc/
+/venv/
+
+# Local Chinese reading notes; keep this directory out of version control.
+/Note/
+
+# Python and notebook caches.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Windows generates authoritative inputs/results locally from the checked-in code.
+# Keep generated member arrays, native scans, caches, logs and Mac archives local.
+/data/*
+!/data/README.md
+# /figures/*
+/figures/02_5_compare_gpdc_backends/
+/figures/02_6_check_ccm_library_length/
+/figures/02_7_check_ccm_neighbor_reuse/
+/figures/02_8_check_memory_sensitivity/
+!/figures/README.md
+
+# Local credentials and editor metadata are not project inputs.
+.env
+.env.*
+!.env.example
+.vscode/

@@ -1,0 +1,219 @@
+{
+  "drawing_calls_unchanged": true,
+  "scientific_tables_unchanged": true,
+  "scientific_table_count": 14,
+  "figure_pairs": 21,
+  "all_plot_pixels_identical": true,
+  "figures": [
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "supplement/00_shape_design",
+      "flat": "00_shape_design",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "checks/00_calibration_validation",
+      "flat": "01_calibration_validation",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "checks/01_chronology_magnitude_acceptance",
+      "flat": "02_chronology_magnitude_acceptance",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "checks/03_chronology_layers",
+      "flat": "03_chronology_layers",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "checks/02_fixed_input_examples",
+      "flat": "04_fixed_input_examples",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "checks/05_pair_mismatch",
+      "flat": "05_pair_mismatch",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "paper/01_shape_outcomes",
+      "flat": "06_shape_outcomes",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "supplement/01_all_pair_states",
+      "flat": "07_all_pair_states",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "supplement/02_native_score_changes",
+      "flat": "08_native_score_changes",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "supplement/03_ccm_stages",
+      "flat": "09_ccm_stages",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "checks/04_ccm_lag_profiles",
+      "flat": "10_ccm_lag_profiles",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "paper/02_paired_arrangements",
+      "flat": "11_paired_arrangements",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "supplement/04_x_to_y_contrasts",
+      "flat": "12_x_to_y_contrasts",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "supplement/05_y_to_x_contrasts",
+      "flat": "13_y_to_x_contrasts",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_check_causal_pipeline",
+      "previous": "supplement/06_unresolved_contrasts",
+      "flat": "14_unresolved_contrasts",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_3_check_uncertainty_escalation",
+      "previous": "supplement/00_shape_design",
+      "flat": "00_shape_design",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_3_check_uncertainty_escalation",
+      "previous": "checks/00_calibration_validation",
+      "flat": "01_calibration_validation",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_3_check_uncertainty_escalation",
+      "previous": "checks/01_chronology_magnitude_acceptance",
+      "flat": "02_chronology_magnitude_acceptance",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_3_check_uncertainty_escalation",
+      "previous": "checks/03_chronology_layers",
+      "flat": "03_chronology_layers",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_3_check_uncertainty_escalation",
+      "previous": "checks/02_fixed_input_examples",
+      "flat": "04_fixed_input_examples",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    },
+    {
+      "script": "02_3_check_uncertainty_escalation",
+      "previous": "checks/05_pair_mismatch",
+      "flat": "05_pair_mismatch",
+      "pdf_pages": 1,
+      "same_plot_dimensions": true,
+      "plot_pixels_identical": true,
+      "different_color_channels": 0,
+      "png_caption_matches": true
+    }
+  ]
+}

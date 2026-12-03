@@ -18,7 +18,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from toolbox.plotting import add_panel_labels
+from toolbox.plotting import add_panel_labels, save_figure
 
 
 def plotting_cell(notebook, index, namespace):
@@ -33,7 +33,8 @@ def plotting_cell(notebook, index, namespace):
 
 def base_namespace():
     return {"Path": Path, "np": np, "pd": pd, "plt": plt,
-            "display": lambda value: None, "add_panel_labels": add_panel_labels}
+            "display": lambda value: None, "add_panel_labels": add_panel_labels,
+            "save_figure": save_figure, "export_figure": save_figure}
 
 
 def main():
