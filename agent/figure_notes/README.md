@@ -1,51 +1,18 @@
-# Figure files, roles and interpretation
+# Reading the chronology figures
 
-The image directories contain only numbered PDF/PNG pairs, one directory per script. The physical order follows the experiment workflow; paper, supplement and check roles are retained only in these notes.
+The [single-stage figure guide](../02_one_step_figures.md) explains how to read each figure. The [results](../02_one_step_results.md) give the counts across the main comparison and the two sensitivity experiments. Each active figure folder has one corresponding caption catalogue and numerical sidecars in this directory.
 
-- [Detailed figure-by-figure interpretation](figure_by_figure_interpretation.md): observations, limitations, research implications and readability notes for every generated figure.
-- [Numbering and role inventory](figure_inventory.json): old identifiers, new filenames and ungenerated future figures.
-- [Main captions](02_check_causal_pipeline/captions.md) and [magnitude-study captions](02_3_check_uncertainty_escalation/captions.md).
-- Each script-named notes directory also holds export status, diagnostic CSV files and prior review records; these are optional presentation outputs, not inputs to causal estimation.
+| Single-stage entry point | Figures | Contents |
+|---|---:|---|
+| [02 main captions](02_check_causal_pipeline/captions.md) | 00–10 | Model equations, shapes of uncertainty, timing checks and exact recovery. Figures 08–10 trace the workflow from independent simulations to repeated age draws within one simulation. |
+| [02_3 magnitude captions](02_3_check_uncertainty_escalation/captions.md) | 00–03 at preparation, 04–06 after fitting | Five matching X/Y shape pairs at 10, 20, 40 and 80 years RMS per record. The initial figures show the proposed and realized errors, example age shifts and fit coverage. |
+| [02_3_1 Granger order sensitivity](02_3_1_check_granger_order_sensitivity/captions.md) | 00–02 | Exact recovery and the two directional scores under constant uncertainty, false reverse arrows across all shapes, and paired one-lag versus two-lag recovery in all three systems. |
+| [02_9 placement captions](02_9_check_jitter_overlap/captions.md) | 00–02 | Jitter occurs at matching or different ages in X and Y. |
+| [02_10 assignment captions](02_10_check_jitter_assignment/captions.md) | 00–03 | Jitter is assigned to X or Y, while the other record receives constant uncertainty. |
+| [02 diagnostics captions](02_diagnose_causal_evidence/captions.md) | 00–03 | Recovery by run, changes in native method scores, CCM timing decisions and fixed lag examples on the main cases. |
+| [03 common-driver captions](03_check_common_driver/captions.md) | 00–03 | The known systems, the four dating assignments, the effect of including Z, and the sources of incomplete X–Y recovery. |
+| [03_1 driver-shape captions](03_1_check_driver_uncertainty_shape/captions.md) | 00–01 | The four Z uncertainty shapes at matched RMS and their effects on the X–Y decision. |
 
-The main study has 15 generated figures. The magnitude study currently has six preparation figures; its ten additional result figures are defined but not generated because 2970 new fits remain pending.
+The [single-stage magnitude guide](../02_3_one_step_magnitude.md) covers the 1,809 prepared inputs and their current fit availability. The [two-stage interpretation](figure_by_figure_interpretation.md) documents the earlier `matched_shapes/` study.
 
-## 02_check_causal_pipeline
-
-| File stem | Purpose in the workflow | Manuscript role | State |
-|---|---|---|---|
-| [00_shape_design](../../figures/02_check_causal_pipeline/00_shape_design.pdf) | shape design | supplement | generated |
-| [01_calibration_validation](../../figures/02_check_causal_pipeline/01_calibration_validation.pdf) | calibration validation | checks | generated |
-| [02_chronology_magnitude_acceptance](../../figures/02_check_causal_pipeline/02_chronology_magnitude_acceptance.pdf) | chronology magnitude acceptance | checks | generated |
-| [03_chronology_layers](../../figures/02_check_causal_pipeline/03_chronology_layers.pdf) | chronology layers | checks | generated |
-| [04_fixed_input_examples](../../figures/02_check_causal_pipeline/04_fixed_input_examples.pdf) | fixed input examples | checks | generated |
-| [05_pair_mismatch](../../figures/02_check_causal_pipeline/05_pair_mismatch.pdf) | pair mismatch | checks | generated |
-| [06_shape_outcomes](../../figures/02_check_causal_pipeline/06_shape_outcomes.pdf) | shape outcomes | paper | generated |
-| [07_all_pair_states](../../figures/02_check_causal_pipeline/07_all_pair_states.pdf) | all pair states | supplement | generated |
-| [08_native_score_changes](../../figures/02_check_causal_pipeline/08_native_score_changes.pdf) | native score changes | supplement | generated |
-| [09_ccm_stages](../../figures/02_check_causal_pipeline/09_ccm_stages.pdf) | ccm stages | supplement | generated |
-| [10_ccm_lag_profiles](../../figures/02_check_causal_pipeline/10_ccm_lag_profiles.pdf) | ccm lag profiles | checks | generated |
-| [11_paired_arrangements](../../figures/02_check_causal_pipeline/11_paired_arrangements.pdf) | paired arrangements | paper | generated |
-| [12_x_to_y_contrasts](../../figures/02_check_causal_pipeline/12_x_to_y_contrasts.pdf) | x to y contrasts | supplement | generated |
-| [13_y_to_x_contrasts](../../figures/02_check_causal_pipeline/13_y_to_x_contrasts.pdf) | y to x contrasts | supplement | generated |
-| [14_unresolved_contrasts](../../figures/02_check_causal_pipeline/14_unresolved_contrasts.pdf) | unresolved contrasts | supplement | generated |
-
-## 02_3_check_uncertainty_escalation
-
-| File stem | Purpose in the workflow | Manuscript role | State |
-|---|---|---|---|
-| [00_shape_design](../../figures/02_3_check_uncertainty_escalation/00_shape_design.pdf) | shape design | supplement | generated |
-| [01_calibration_validation](../../figures/02_3_check_uncertainty_escalation/01_calibration_validation.pdf) | calibration validation | checks | generated |
-| [02_chronology_magnitude_acceptance](../../figures/02_3_check_uncertainty_escalation/02_chronology_magnitude_acceptance.pdf) | chronology magnitude acceptance | checks | generated |
-| [03_chronology_layers](../../figures/02_3_check_uncertainty_escalation/03_chronology_layers.pdf) | chronology layers | checks | generated |
-| [04_fixed_input_examples](../../figures/02_3_check_uncertainty_escalation/04_fixed_input_examples.pdf) | fixed input examples | checks | generated |
-| [05_pair_mismatch](../../figures/02_3_check_uncertainty_escalation/05_pair_mismatch.pdf) | pair mismatch | checks | generated |
-| `06_recovery_vs_magnitude` | recovery vs magnitude | paper | not yet generated |
-| `07_x_to_y_vs_magnitude` | x to y vs magnitude | supplement | not yet generated |
-| `08_y_to_x_vs_magnitude` | y to x vs magnitude | supplement | not yet generated |
-| `09_unresolved_vs_magnitude` | unresolved vs magnitude | supplement | not yet generated |
-| `10_failed_vs_magnitude` | failed vs magnitude | supplement | not yet generated |
-| `11_assignment_recovery` | assignment recovery | supplement | not yet generated |
-| `12_arrangement_vs_magnitude` | arrangement vs magnitude | paper | not yet generated |
-| `13_x_to_y_contrasts` | x to y contrasts | supplement | not yet generated |
-| `14_y_to_x_contrasts` | y to x contrasts | supplement | not yet generated |
-| `15_unresolved_contrasts` | unresolved contrasts | supplement | not yet generated |
+[Archived two-stage main figures and notes](../../data/archives/two_step_main_before_one_step_20261203T195541644867Z/README.md)

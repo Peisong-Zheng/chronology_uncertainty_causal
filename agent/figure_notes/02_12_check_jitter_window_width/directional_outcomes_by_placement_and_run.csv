@@ -1,0 +1,289 @@
+process,method,condition,placement,history,n_requested,n_correct_graph,n_x_to_y,n_y_to_x,n_unresolved,n_failed,n_usable_x_to_y,n_usable_y_to_x
+independent,CCM,CC,,0,10,10,0,0,0,0,10,10
+independent,CCM,CC,,1,10,10,0,0,0,0,10,10
+independent,CCM,CC,,2,10,10,0,0,0,0,10,10
+independent,CCM,J 1.4,JA,0,10,10,0,0,0,0,10,10
+independent,CCM,J 1.4,JA,1,10,10,0,0,0,0,10,10
+independent,CCM,J 1.4,JA,2,10,10,0,0,0,0,10,10
+independent,CCM,J 1.4,JB,0,10,10,0,0,0,0,10,10
+independent,CCM,J 1.4,JB,1,10,10,0,0,0,0,10,10
+independent,CCM,J 1.4,JB,2,10,10,0,0,0,0,10,10
+independent,CCM,J 2.8,JA,0,10,10,0,0,0,0,10,10
+independent,CCM,J 2.8,JA,1,10,10,0,0,0,0,10,10
+independent,CCM,J 2.8,JA,2,10,10,0,0,0,0,10,10
+independent,CCM,J 2.8,JB,0,10,10,0,0,0,0,10,10
+independent,CCM,J 2.8,JB,1,10,10,0,0,0,0,10,10
+independent,CCM,J 2.8,JB,2,10,10,0,0,0,0,10,10
+independent,CCM,J 4.2,JA,0,10,10,0,0,0,0,10,10
+independent,CCM,J 4.2,JA,1,10,10,0,0,0,0,10,10
+independent,CCM,J 4.2,JA,2,10,10,0,0,0,0,10,10
+independent,CCM,J 4.2,JB,0,10,10,0,0,0,0,10,10
+independent,CCM,J 4.2,JB,1,10,10,0,0,0,0,10,10
+independent,CCM,J 4.2,JB,2,10,10,0,0,0,0,10,10
+independent,CCM,accurate,,0,1,1,0,0,0,0,1,1
+independent,CCM,accurate,,1,1,1,0,0,0,0,1,1
+independent,CCM,accurate,,2,1,1,0,0,0,0,1,1
+independent,GC,CC,,0,10,8,0,2,0,0,10,10
+independent,GC,CC,,1,10,9,1,0,0,0,10,10
+independent,GC,CC,,2,10,9,0,1,0,0,10,10
+independent,GC,J 1.4,JA,0,10,10,0,0,0,0,10,10
+independent,GC,J 1.4,JA,1,10,10,0,0,0,0,10,10
+independent,GC,J 1.4,JA,2,10,10,0,0,0,0,10,10
+independent,GC,J 1.4,JB,0,10,10,0,0,0,0,10,10
+independent,GC,J 1.4,JB,1,10,10,0,0,0,0,10,10
+independent,GC,J 1.4,JB,2,10,10,0,0,0,0,10,10
+independent,GC,J 2.8,JA,0,10,10,0,0,0,0,10,10
+independent,GC,J 2.8,JA,1,10,10,0,0,0,0,10,10
+independent,GC,J 2.8,JA,2,10,10,0,0,0,0,10,10
+independent,GC,J 2.8,JB,0,10,10,0,0,0,0,10,10
+independent,GC,J 2.8,JB,1,10,10,0,0,0,0,10,10
+independent,GC,J 2.8,JB,2,10,10,0,0,0,0,10,10
+independent,GC,J 4.2,JA,0,10,10,0,0,0,0,10,10
+independent,GC,J 4.2,JA,1,10,10,0,0,0,0,10,10
+independent,GC,J 4.2,JA,2,10,10,0,0,0,0,10,10
+independent,GC,J 4.2,JB,0,10,10,0,0,0,0,10,10
+independent,GC,J 4.2,JB,1,10,10,0,0,0,0,10,10
+independent,GC,J 4.2,JB,2,10,10,0,0,0,0,10,10
+independent,GC,accurate,,0,1,1,0,0,0,0,1,1
+independent,GC,accurate,,1,1,1,0,0,0,0,1,1
+independent,GC,accurate,,2,1,1,0,0,0,0,1,1
+independent,LKIF,CC,,0,10,10,0,0,0,0,10,10
+independent,LKIF,CC,,1,10,10,0,0,0,0,10,10
+independent,LKIF,CC,,2,10,7,3,0,0,0,10,10
+independent,LKIF,J 1.4,JA,0,10,10,0,0,0,0,10,10
+independent,LKIF,J 1.4,JA,1,10,10,0,0,0,0,10,10
+independent,LKIF,J 1.4,JA,2,10,10,0,0,0,0,10,10
+independent,LKIF,J 1.4,JB,0,10,6,4,0,0,0,10,10
+independent,LKIF,J 1.4,JB,1,10,10,0,0,0,0,10,10
+independent,LKIF,J 1.4,JB,2,10,10,0,0,0,0,10,10
+independent,LKIF,J 2.8,JA,0,10,8,2,0,0,0,10,10
+independent,LKIF,J 2.8,JA,1,10,10,0,0,0,0,10,10
+independent,LKIF,J 2.8,JA,2,10,10,0,0,0,0,10,10
+independent,LKIF,J 2.8,JB,0,10,10,0,0,0,0,10,10
+independent,LKIF,J 2.8,JB,1,10,10,0,0,0,0,10,10
+independent,LKIF,J 2.8,JB,2,10,10,0,0,0,0,10,10
+independent,LKIF,J 4.2,JA,0,10,8,2,1,0,0,10,10
+independent,LKIF,J 4.2,JA,1,10,10,0,0,0,0,10,10
+independent,LKIF,J 4.2,JA,2,10,10,0,0,0,0,10,10
+independent,LKIF,J 4.2,JB,0,10,9,1,0,0,0,10,10
+independent,LKIF,J 4.2,JB,1,10,9,0,1,0,0,10,10
+independent,LKIF,J 4.2,JB,2,10,10,0,0,0,0,10,10
+independent,LKIF,accurate,,0,1,1,0,0,0,0,1,1
+independent,LKIF,accurate,,1,1,1,0,0,0,0,1,1
+independent,LKIF,accurate,,2,1,1,0,0,0,0,1,1
+independent,PCMCI+,CC,,0,10,9,0,1,0,0,10,10
+independent,PCMCI+,CC,,1,10,10,0,0,0,0,10,10
+independent,PCMCI+,CC,,2,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 1.4,JA,0,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 1.4,JA,1,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 1.4,JA,2,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 1.4,JB,0,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 1.4,JB,1,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 1.4,JB,2,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 2.8,JA,0,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 2.8,JA,1,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 2.8,JA,2,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 2.8,JB,0,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 2.8,JB,1,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 2.8,JB,2,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 4.2,JA,0,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 4.2,JA,1,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 4.2,JA,2,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 4.2,JB,0,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 4.2,JB,1,10,10,0,0,0,0,10,10
+independent,PCMCI+,J 4.2,JB,2,10,10,0,0,0,0,10,10
+independent,PCMCI+,accurate,,0,1,1,0,0,0,0,1,1
+independent,PCMCI+,accurate,,1,1,1,0,0,0,0,1,1
+independent,PCMCI+,accurate,,2,1,1,0,0,0,0,1,1
+linear,CCM,CC,,0,10,10,10,0,0,0,10,10
+linear,CCM,CC,,1,10,10,10,0,0,0,10,10
+linear,CCM,CC,,2,10,10,10,0,0,0,10,10
+linear,CCM,J 1.4,JA,0,10,10,10,0,0,0,10,10
+linear,CCM,J 1.4,JA,1,10,10,10,0,0,0,10,10
+linear,CCM,J 1.4,JA,2,10,10,10,0,0,0,10,10
+linear,CCM,J 1.4,JB,0,10,10,10,0,0,0,10,10
+linear,CCM,J 1.4,JB,1,10,10,10,0,0,0,10,10
+linear,CCM,J 1.4,JB,2,10,10,10,0,0,0,10,10
+linear,CCM,J 2.8,JA,0,10,10,10,0,0,0,10,10
+linear,CCM,J 2.8,JA,1,10,10,10,0,0,0,10,10
+linear,CCM,J 2.8,JA,2,10,10,10,0,0,0,10,10
+linear,CCM,J 2.8,JB,0,10,10,10,0,0,0,10,10
+linear,CCM,J 2.8,JB,1,10,10,10,0,0,0,10,10
+linear,CCM,J 2.8,JB,2,10,10,10,0,0,0,10,10
+linear,CCM,J 4.2,JA,0,10,10,10,0,0,0,10,10
+linear,CCM,J 4.2,JA,1,10,10,10,0,0,0,10,10
+linear,CCM,J 4.2,JA,2,10,10,10,0,0,0,10,10
+linear,CCM,J 4.2,JB,0,10,10,10,0,0,0,10,10
+linear,CCM,J 4.2,JB,1,10,10,10,0,0,0,10,10
+linear,CCM,J 4.2,JB,2,10,10,10,0,0,0,10,10
+linear,CCM,accurate,,0,1,1,1,0,0,0,1,1
+linear,CCM,accurate,,1,1,1,1,0,0,0,1,1
+linear,CCM,accurate,,2,1,1,1,0,0,0,1,1
+linear,GC,CC,,0,10,0,10,10,0,0,10,10
+linear,GC,CC,,1,10,9,10,1,0,0,10,10
+linear,GC,CC,,2,10,10,10,0,0,0,10,10
+linear,GC,J 1.4,JA,0,10,10,10,0,0,0,10,10
+linear,GC,J 1.4,JA,1,10,10,10,0,0,0,10,10
+linear,GC,J 1.4,JA,2,10,10,10,0,0,0,10,10
+linear,GC,J 1.4,JB,0,10,10,10,0,0,0,10,10
+linear,GC,J 1.4,JB,1,10,10,10,0,0,0,10,10
+linear,GC,J 1.4,JB,2,10,10,10,0,0,0,10,10
+linear,GC,J 2.8,JA,0,10,10,10,0,0,0,10,10
+linear,GC,J 2.8,JA,1,10,10,10,0,0,0,10,10
+linear,GC,J 2.8,JA,2,10,10,10,0,0,0,10,10
+linear,GC,J 2.8,JB,0,10,10,10,0,0,0,10,10
+linear,GC,J 2.8,JB,1,10,10,10,0,0,0,10,10
+linear,GC,J 2.8,JB,2,10,10,10,0,0,0,10,10
+linear,GC,J 4.2,JA,0,10,10,10,0,0,0,10,10
+linear,GC,J 4.2,JA,1,10,10,10,0,0,0,10,10
+linear,GC,J 4.2,JA,2,10,10,10,0,0,0,10,10
+linear,GC,J 4.2,JB,0,10,10,10,0,0,0,10,10
+linear,GC,J 4.2,JB,1,10,10,10,0,0,0,10,10
+linear,GC,J 4.2,JB,2,10,10,10,0,0,0,10,10
+linear,GC,accurate,,0,1,1,1,0,0,0,1,1
+linear,GC,accurate,,1,1,1,1,0,0,0,1,1
+linear,GC,accurate,,2,1,1,1,0,0,0,1,1
+linear,LKIF,CC,,0,10,8,10,2,0,0,10,10
+linear,LKIF,CC,,1,10,7,8,1,0,0,10,10
+linear,LKIF,CC,,2,10,8,8,0,0,0,10,10
+linear,LKIF,J 1.4,JA,0,10,10,10,0,0,0,10,10
+linear,LKIF,J 1.4,JA,1,10,10,10,0,0,0,10,10
+linear,LKIF,J 1.4,JA,2,10,10,10,0,0,0,10,10
+linear,LKIF,J 1.4,JB,0,10,10,10,0,0,0,10,10
+linear,LKIF,J 1.4,JB,1,10,10,10,0,0,0,10,10
+linear,LKIF,J 1.4,JB,2,10,10,10,0,0,0,10,10
+linear,LKIF,J 2.8,JA,0,10,10,10,0,0,0,10,10
+linear,LKIF,J 2.8,JA,1,10,10,10,0,0,0,10,10
+linear,LKIF,J 2.8,JA,2,10,10,10,0,0,0,10,10
+linear,LKIF,J 2.8,JB,0,10,8,10,2,0,0,10,10
+linear,LKIF,J 2.8,JB,1,10,10,10,0,0,0,10,10
+linear,LKIF,J 2.8,JB,2,10,10,10,0,0,0,10,10
+linear,LKIF,J 4.2,JA,0,10,9,10,1,0,0,10,10
+linear,LKIF,J 4.2,JA,1,10,10,10,0,0,0,10,10
+linear,LKIF,J 4.2,JA,2,10,10,10,0,0,0,10,10
+linear,LKIF,J 4.2,JB,0,10,9,10,1,0,0,10,10
+linear,LKIF,J 4.2,JB,1,10,9,10,1,0,0,10,10
+linear,LKIF,J 4.2,JB,2,10,10,10,0,0,0,10,10
+linear,LKIF,accurate,,0,1,1,1,0,0,0,1,1
+linear,LKIF,accurate,,1,1,1,1,0,0,0,1,1
+linear,LKIF,accurate,,2,1,1,1,0,0,0,1,1
+linear,PCMCI+,CC,,0,10,0,10,6,4,0,10,10
+linear,PCMCI+,CC,,1,10,1,10,3,6,0,10,10
+linear,PCMCI+,CC,,2,10,7,10,0,3,0,10,10
+linear,PCMCI+,J 1.4,JA,0,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 1.4,JA,1,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 1.4,JA,2,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 1.4,JB,0,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 1.4,JB,1,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 1.4,JB,2,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 2.8,JA,0,10,9,10,1,0,0,10,10
+linear,PCMCI+,J 2.8,JA,1,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 2.8,JA,2,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 2.8,JB,0,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 2.8,JB,1,10,9,10,1,0,0,10,10
+linear,PCMCI+,J 2.8,JB,2,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 4.2,JA,0,10,7,10,1,2,0,10,10
+linear,PCMCI+,J 4.2,JA,1,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 4.2,JA,2,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 4.2,JB,0,10,10,10,0,0,0,10,10
+linear,PCMCI+,J 4.2,JB,1,10,8,10,1,1,0,10,10
+linear,PCMCI+,J 4.2,JB,2,10,10,10,0,0,0,10,10
+linear,PCMCI+,accurate,,0,1,1,1,0,0,0,1,1
+linear,PCMCI+,accurate,,1,1,1,1,0,0,0,1,1
+linear,PCMCI+,accurate,,2,1,1,1,0,0,0,1,1
+nonlinear,CCM,CC,,0,10,10,10,0,0,0,10,10
+nonlinear,CCM,CC,,1,10,10,10,0,0,0,10,10
+nonlinear,CCM,CC,,2,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 1.4,JA,0,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 1.4,JA,1,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 1.4,JA,2,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 1.4,JB,0,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 1.4,JB,1,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 1.4,JB,2,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 2.8,JA,0,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 2.8,JA,1,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 2.8,JA,2,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 2.8,JB,0,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 2.8,JB,1,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 2.8,JB,2,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 4.2,JA,0,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 4.2,JA,1,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 4.2,JA,2,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 4.2,JB,0,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 4.2,JB,1,10,10,10,0,0,0,10,10
+nonlinear,CCM,J 4.2,JB,2,10,10,10,0,0,0,10,10
+nonlinear,CCM,accurate,,0,1,1,1,0,0,0,1,1
+nonlinear,CCM,accurate,,1,1,1,1,0,0,0,1,1
+nonlinear,CCM,accurate,,2,1,1,1,0,0,0,1,1
+nonlinear,GC,CC,,0,10,1,10,9,0,0,10,10
+nonlinear,GC,CC,,1,10,9,10,1,0,0,10,10
+nonlinear,GC,CC,,2,10,10,10,0,0,0,10,10
+nonlinear,GC,J 1.4,JA,0,10,10,10,0,0,0,10,10
+nonlinear,GC,J 1.4,JA,1,10,10,10,0,0,0,10,10
+nonlinear,GC,J 1.4,JA,2,10,10,10,0,0,0,10,10
+nonlinear,GC,J 1.4,JB,0,10,10,10,0,0,0,10,10
+nonlinear,GC,J 1.4,JB,1,10,10,10,0,0,0,10,10
+nonlinear,GC,J 1.4,JB,2,10,10,10,0,0,0,10,10
+nonlinear,GC,J 2.8,JA,0,10,10,10,0,0,0,10,10
+nonlinear,GC,J 2.8,JA,1,10,10,10,0,0,0,10,10
+nonlinear,GC,J 2.8,JA,2,10,10,10,0,0,0,10,10
+nonlinear,GC,J 2.8,JB,0,10,10,10,0,0,0,10,10
+nonlinear,GC,J 2.8,JB,1,10,10,10,0,0,0,10,10
+nonlinear,GC,J 2.8,JB,2,10,10,10,0,0,0,10,10
+nonlinear,GC,J 4.2,JA,0,10,10,10,0,0,0,10,10
+nonlinear,GC,J 4.2,JA,1,10,10,10,0,0,0,10,10
+nonlinear,GC,J 4.2,JA,2,10,10,10,0,0,0,10,10
+nonlinear,GC,J 4.2,JB,0,10,10,10,0,0,0,10,10
+nonlinear,GC,J 4.2,JB,1,10,10,10,0,0,0,10,10
+nonlinear,GC,J 4.2,JB,2,10,10,10,0,0,0,10,10
+nonlinear,GC,accurate,,0,1,1,1,0,0,0,1,1
+nonlinear,GC,accurate,,1,1,1,1,0,0,0,1,1
+nonlinear,GC,accurate,,2,1,1,1,0,0,0,1,1
+nonlinear,LKIF,CC,,0,10,9,10,1,0,0,10,10
+nonlinear,LKIF,CC,,1,10,5,7,2,0,0,10,10
+nonlinear,LKIF,CC,,2,10,8,8,0,0,0,10,10
+nonlinear,LKIF,J 1.4,JA,0,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 1.4,JA,1,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 1.4,JA,2,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 1.4,JB,0,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 1.4,JB,1,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 1.4,JB,2,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 2.8,JA,0,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 2.8,JA,1,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 2.8,JA,2,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 2.8,JB,0,10,9,10,1,0,0,10,10
+nonlinear,LKIF,J 2.8,JB,1,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 2.8,JB,2,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 4.2,JA,0,10,9,10,1,0,0,10,10
+nonlinear,LKIF,J 4.2,JA,1,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 4.2,JA,2,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 4.2,JB,0,10,10,10,0,0,0,10,10
+nonlinear,LKIF,J 4.2,JB,1,10,9,10,1,0,0,10,10
+nonlinear,LKIF,J 4.2,JB,2,10,10,10,0,0,0,10,10
+nonlinear,LKIF,accurate,,0,1,1,1,0,0,0,1,1
+nonlinear,LKIF,accurate,,1,1,1,1,0,0,0,1,1
+nonlinear,LKIF,accurate,,2,1,1,1,0,0,0,1,1
+nonlinear,PCMCI+,CC,,0,10,2,4,4,4,0,10,10
+nonlinear,PCMCI+,CC,,1,10,2,9,3,5,0,10,10
+nonlinear,PCMCI+,CC,,2,10,4,7,1,4,0,10,10
+nonlinear,PCMCI+,J 1.4,JA,0,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 1.4,JA,1,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 1.4,JA,2,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 1.4,JB,0,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 1.4,JB,1,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 1.4,JB,2,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 2.8,JA,0,10,9,10,0,1,0,10,10
+nonlinear,PCMCI+,J 2.8,JA,1,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 2.8,JA,2,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 2.8,JB,0,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 2.8,JB,1,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 2.8,JB,2,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 4.2,JA,0,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 4.2,JA,1,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 4.2,JA,2,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 4.2,JB,0,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 4.2,JB,1,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,J 4.2,JB,2,10,10,10,0,0,0,10,10
+nonlinear,PCMCI+,accurate,,0,1,1,1,0,0,0,1,1
+nonlinear,PCMCI+,accurate,,1,1,1,1,0,0,0,1,1
+nonlinear,PCMCI+,accurate,,2,1,1,1,0,0,0,1,1

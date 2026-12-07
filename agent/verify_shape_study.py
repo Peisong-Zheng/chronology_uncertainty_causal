@@ -11,7 +11,6 @@ import ast
 from concurrent.futures import ProcessPoolExecutor
 import copy
 import gzip
-import importlib.util
 import json
 import multiprocessing
 import os
@@ -49,10 +48,8 @@ EXPECTED_PAIRS = {
 
 
 def load_config():
-    spec = importlib.util.spec_from_file_location("shape_settings_for_verification", ROOT / "02_check_causal_pipeline.py")
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module.SCIENCE
+    from toolbox.two_step_settings import SCIENCE
+    return SCIENCE
 
 
 def read_csv(path, **kwargs):

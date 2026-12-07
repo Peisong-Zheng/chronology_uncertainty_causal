@@ -1,0 +1,6 @@
+{
+  "00_pcmciplus_recovery_by_run_constant_vs_jitter": "complete",
+  "01_directional_scores_redated_minus_accurate": "complete",
+  "02_ccm_detections_before_and_after_lag_check": "complete",
+  "03_ccm_reconstruction_skill_across_time_shifts": "complete"
+}

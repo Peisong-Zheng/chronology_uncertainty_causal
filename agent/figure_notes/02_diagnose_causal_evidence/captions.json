@@ -1,0 +1,30 @@
+{
+  "00_pcmciplus_recovery_by_run_constant_vs_jitter": {
+    "title": "Each line compares PCMCI+ recovery under constant uncertainty and localized jitter for the same simulated X and Y.",
+    "caption": "Each line compares PCMCI+ recovery under constant uncertainty and localized jitter for the same simulated X and Y. A run generates a new pair of simulated X and Y signals from the same equations with new background fluctuations. Each line follows one such pair through both dating conditions. At left, the percentage uses its C/C draws. At right, the percentage pools its JA/JA and JB/JB draws. Each draw changes the dates assigned to both records while keeping their original observations. Exact recovery requires only X → Y for the coupled systems or no arrows for the independent system, with both directions usable and resolved. Small horizontal offsets separate overlapping points. The comparison uses 3 independent runs of each system and 10 chronology draws per run and X/Y shape pair. Each perturbed record has a 20-year RMS age-error target.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "00_pcmciplus_recovery_by_run_constant_vs_jitter.pdf",
+    "png": "00_pcmciplus_recovery_by_run_constant_vs_jitter.png"
+  },
+  "01_directional_scores_redated_minus_accurate": {
+    "title": "Re-dating can weaken or strengthen a method’s score for either causal direction.",
+    "caption": "Re-dating can weaken or strengthen a method’s score for either causal direction. Both records receive constant uncertainty (C/C) or jitter at matching placements (JA/JA and JB/JB pooled), each at 20 years RMS per record. For each direction, subtract the accurate-date score from the score for the same simulated signals after re-dating. A point left of zero means the score fell and a point right of zero means it rose. The dot or square marks the median and the horizontal line spans the middle half of finite, usable changes, including scores from tests without a detection. Scores use each method’s own units. CCM shows reconstruction correlation at zero shift, before the lag check. Main Figure 07 counts exact graph recoveries. Here a score can change even when the reported arrow stays the same. The accompanying table lists all four shapes and the usable counts. The comparison uses 3 independent runs of each system and 10 chronology draws per run and X/Y shape pair.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "01_directional_scores_redated_minus_accurate.pdf",
+    "png": "01_directional_scores_redated_minus_accurate.png"
+  },
+  "02_ccm_detections_before_and_after_lag_check": {
+    "title": "The timing check determines which initial CCM detections persist with accurate dates and with re-dated records.",
+    "caption": "The timing check determines which initial CCM detections persist with accurate dates and with re-dated records. The two headings above each panel refer to the dates used for X and Y. Under each heading the two columns test X → Y and Y → X separately. Each denominator counts all requested tests of that direction in that system. Accurate dates contribute one pair per run. Re-dated records pool C/C, L/L, E/E, JA/JA and JB/JB. Read down a column. The first row counts detections at zero shift against cut-and-swap surrogates. The next five rows allocate every requested test to one final outcome. An initial detection can pass the lag check, fail its timing requirement or have unresolved timing. The separate table gives the counts for each X/Y shape pair. The comparison uses 3 independent runs of each system and 10 chronology draws per run and X/Y shape pair. Each perturbed record has a 20-year RMS age-error target.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "02_ccm_detections_before_and_after_lag_check.pdf",
+    "png": "02_ccm_detections_before_and_after_lag_check.png"
+  },
+  "03_ccm_reconstruction_skill_across_time_shifts": {
+    "title": "Each row shows how CCM reconstructs X and Y across time shifts under one dating condition.",
+    "caption": "Each row shows how CCM reconstructs X and Y across time shifts under one dating condition. Columns show the three simulated systems. All rows use run 1. The top row uses accurate dates. The other rows use draw 1 at a target RMS age error of 20 years per record. C/C applies constant uncertainty to X and Y. JA/JA and JB/JB place jitter in the same three intervals in both records, using placement A or B. The two records draw their date shifts independently. The blue solid curve tests X → Y by reconstructing X from Y. The orange dashed curve tests Y → X by reconstructing Y from X. Each value is the mean reconstruction correlation across paired CCM reference libraries at that shift. Circles and squares mark the highest plotted mean on each curve. Left of the dotted zero line, the reconstructed variable is shifted earlier. The final CCM decision also uses the zero-shift surrogate test and the peak shifts of individual libraries (Figure 02). The peak shift can differ from the 20-year physical delay specified in the coupled systems.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "03_ccm_reconstruction_skill_across_time_shifts.pdf",
+    "png": "03_ccm_reconstruction_skill_across_time_shifts.png"
+  }
+}

@@ -1,219 +1,193 @@
-﻿[
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "supplement/00_shape_design",
-        "new_stem":  "00_shape_design",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "checks/00_calibration_validation",
-        "new_stem":  "01_calibration_validation",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "checks/01_chronology_magnitude_acceptance",
-        "new_stem":  "02_chronology_magnitude_acceptance",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "checks/03_chronology_layers",
-        "new_stem":  "03_chronology_layers",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "checks/02_fixed_input_examples",
-        "new_stem":  "04_fixed_input_examples",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "checks/05_pair_mismatch",
-        "new_stem":  "05_pair_mismatch",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "paper/01_shape_outcomes",
-        "new_stem":  "06_shape_outcomes",
-        "role":  "paper",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "supplement/01_all_pair_states",
-        "new_stem":  "07_all_pair_states",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "supplement/02_native_score_changes",
-        "new_stem":  "08_native_score_changes",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "supplement/03_ccm_stages",
-        "new_stem":  "09_ccm_stages",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "checks/04_ccm_lag_profiles",
-        "new_stem":  "10_ccm_lag_profiles",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "paper/02_paired_arrangements",
-        "new_stem":  "11_paired_arrangements",
-        "role":  "paper",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "supplement/04_x_to_y_contrasts",
-        "new_stem":  "12_x_to_y_contrasts",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "supplement/05_y_to_x_contrasts",
-        "new_stem":  "13_y_to_x_contrasts",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_check_causal_pipeline",
-        "old_key":  "supplement/06_unresolved_contrasts",
-        "new_stem":  "14_unresolved_contrasts",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/00_shape_design",
-        "new_stem":  "00_shape_design",
-        "role":  "supplement",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "checks/00_calibration_validation",
-        "new_stem":  "01_calibration_validation",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "checks/01_chronology_magnitude_acceptance",
-        "new_stem":  "02_chronology_magnitude_acceptance",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "checks/03_chronology_layers",
-        "new_stem":  "03_chronology_layers",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "checks/02_fixed_input_examples",
-        "new_stem":  "04_fixed_input_examples",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "checks/05_pair_mismatch",
-        "new_stem":  "05_pair_mismatch",
-        "role":  "checks",
-        "state":  "generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "paper/01_recovery_vs_magnitude",
-        "new_stem":  "06_recovery_vs_magnitude",
-        "role":  "paper",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/01_x_to_y_vs_magnitude",
-        "new_stem":  "07_x_to_y_vs_magnitude",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/02_y_to_x_vs_magnitude",
-        "new_stem":  "08_y_to_x_vs_magnitude",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/03_unresolved_vs_magnitude",
-        "new_stem":  "09_unresolved_vs_magnitude",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/04_failed_vs_magnitude",
-        "new_stem":  "10_failed_vs_magnitude",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/05_assignment_recovery",
-        "new_stem":  "11_assignment_recovery",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "paper/02_arrangement_vs_magnitude",
-        "new_stem":  "12_arrangement_vs_magnitude",
-        "role":  "paper",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/06_x_to_y_contrasts",
-        "new_stem":  "13_x_to_y_contrasts",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/07_y_to_x_contrasts",
-        "new_stem":  "14_y_to_x_contrasts",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    },
-    {
-        "script":  "02_3_check_uncertainty_escalation",
-        "old_key":  "supplement/08_unresolved_contrasts",
-        "new_stem":  "15_unresolved_contrasts",
-        "role":  "supplement",
-        "state":  "not_yet_generated"
-    }
+[
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "00_where_dating_error_falls",
+    "question": "Where the errors fall",
+    "pdf": "figures/02_check_causal_pipeline/00_where_dating_error_falls.pdf",
+    "png": "figures/02_check_causal_pipeline/00_where_dating_error_falls.png",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "01_which_records_are_paired",
+    "question": "How the two records are paired",
+    "pdf": "figures/02_check_causal_pipeline/01_which_records_are_paired.pdf",
+    "png": "figures/02_check_causal_pipeline/01_which_records_are_paired.png",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "02_are_shapes_matched",
+    "question": "Whether the targets were matched",
+    "pdf": "figures/02_check_causal_pipeline/02_are_shapes_matched.pdf",
+    "png": "figures/02_check_causal_pipeline/02_are_shapes_matched.png",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "03_direct_age_offsets",
+    "question": "How a direct age assignment moves the observations",
+    "pdf": "figures/02_check_causal_pipeline/03_direct_age_offsets.pdf",
+    "png": "figures/02_check_causal_pipeline/03_direct_age_offsets.png",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "04_what_redating_does_to_a_record",
+    "question": "What reaches the causal method",
+    "pdf": "figures/02_check_causal_pipeline/04_what_redating_does_to_a_record.pdf",
+    "png": "figures/02_check_causal_pipeline/04_what_redating_does_to_a_record.png",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "05_how_far_records_drift_apart",
+    "question": "How often the X/Y age difference exceeds the planted delay",
+    "pdf": "figures/02_check_causal_pipeline/05_how_far_records_drift_apart.pdf",
+    "png": "figures/02_check_causal_pipeline/05_how_far_records_drift_apart.png",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "06_shape_recovery",
+    "question": "Does the distribution of uncertainty affect recovery?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/06_shape_recovery.pdf",
+    "png": "figures/02_check_causal_pipeline/06_shape_recovery.png"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "07_window_overlap",
+    "question": "Does it help for uncertain intervals to coincide?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/07_window_overlap.pdf",
+    "png": "figures/02_check_causal_pipeline/07_window_overlap.png"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "08_record_assignment",
+    "question": "Does it matter which record carries localized errors?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/08_record_assignment.pdf",
+    "png": "figures/02_check_causal_pipeline/08_record_assignment.png"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "09_direction_diagnosis",
+    "question": "Did the method lose the cause, add a reverse arrow, or leave a link unresolved?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/09_direction_diagnosis.pdf",
+    "png": "figures/02_check_causal_pipeline/09_direction_diagnosis.png"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "10_history_variation",
+    "question": "Does the pattern repeat in the three climate histories?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/10_history_variation.pdf",
+    "png": "figures/02_check_causal_pipeline/10_history_variation.png"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "11_native_score_changes",
+    "question": "What changes in the evidence within a method?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/11_native_score_changes.pdf",
+    "png": "figures/02_check_causal_pipeline/11_native_score_changes.png"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "12_ccm_decision_stages",
+    "question": "What does the CCM timing check change?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/12_ccm_decision_stages.pdf",
+    "png": "figures/02_check_causal_pipeline/12_ccm_decision_stages.png"
+  },
+  {
+    "script": "02_check_causal_pipeline",
+    "stem": "13_ccm_lag_profiles",
+    "question": "Why does the timing screen distinguish the two directions in this example?",
+    "state": "available",
+    "science_directory": "data/processed/02_check_causal_pipeline/one_step_shapes",
+    "pdf": "figures/02_check_causal_pipeline/13_ccm_lag_profiles.pdf",
+    "png": "figures/02_check_causal_pipeline/13_ccm_lag_profiles.png"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "00_how_error_is_increased",
+    "question": "What changes when a target increases?",
+    "pdf": "figures/02_3_check_uncertainty_escalation/00_how_error_is_increased.pdf",
+    "png": "figures/02_3_check_uncertainty_escalation/00_how_error_is_increased.png",
+    "state": "available"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "01_are_the_four_targets_met",
+    "question": "Were the four levels actually delivered?",
+    "pdf": "figures/02_3_check_uncertainty_escalation/01_are_the_four_targets_met.pdf",
+    "png": "figures/02_3_check_uncertainty_escalation/01_are_the_four_targets_met.png",
+    "state": "available"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "02_one_record_at_four_error_levels",
+    "question": "What happens to the same signal at four levels?",
+    "pdf": "figures/02_3_check_uncertainty_escalation/02_one_record_at_four_error_levels.pdf",
+    "png": "figures/02_3_check_uncertainty_escalation/02_one_record_at_four_error_levels.png",
+    "state": "available"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "03_relative_timing_across_levels",
+    "question": "How far apart can records with the same target be?",
+    "pdf": "figures/02_3_check_uncertainty_escalation/03_relative_timing_across_levels.pdf",
+    "png": "figures/02_3_check_uncertainty_escalation/03_relative_timing_across_levels.png",
+    "state": "available"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "04_which_levels_have_results",
+    "question": "Which levels have causal evidence?",
+    "pdf": "figures/02_3_check_uncertainty_escalation/04_which_levels_have_results.pdf",
+    "png": "figures/02_3_check_uncertainty_escalation/04_which_levels_have_results.png",
+    "state": "available"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "05_linear_shape_response",
+    "state": "awaiting complete causal fits"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "06_nonlinear_shape_response",
+    "state": "awaiting complete causal fits"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "07_independent_shape_response",
+    "state": "awaiting complete causal fits"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "08_overlap_across_levels",
+    "state": "awaiting complete causal fits"
+  },
+  {
+    "script": "02_3_check_uncertainty_escalation",
+    "stem": "09_assignment_across_levels",
+    "state": "awaiting complete causal fits"
+  }
 ]

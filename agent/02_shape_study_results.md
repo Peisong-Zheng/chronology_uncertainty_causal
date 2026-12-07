@@ -1,4 +1,6 @@
-# Bivariate chronology shape study: level-2 pilot results
+# Historical two-stage bivariate pilot results
+
+These results describe the November two-stage chronologies. Main figures and notes below link to their December snapshot. The current [one-stage study](02_one_step_plan.md) has a separate data directory.
 
 Status: 23 November 2026. All **999 main inputs** are complete. The four-level
 experiment has **3969 prepared inputs**, including 999 imported main results;
@@ -80,8 +82,8 @@ Preserving long accurately aligned intervals is a plausible explanation for
 J's advantage. The contrast establishes a shape response, not that mechanism
 in isolation. LKIF remains near complete coupled recovery but produces some
 independent-system false arrows. CCM-LS is at complete recovery here. See
-[Figure 06](../figures/02_check_causal_pipeline/06_shape_outcomes.png)
-and the [complete condition matrix](../figures/02_check_causal_pipeline/07_all_pair_states.png).
+[Figure 06](../data/archives/two_step_main_before_one_step_20261203T195541644867Z/figures/02_check_causal_pipeline/06_shape_recovery.png)
+and the [full per-condition counts](../data/archives/two_step_main_before_one_step_20261203T195541644867Z/agent/figure_notes/02_check_causal_pipeline/all_pair_outcome_counts.csv).
 
 ## 2. Overlap of reliable intervals
 
@@ -149,8 +151,8 @@ C-J produces more reverse arrows; J-C produces more unresolved PCMCI+ evidence.
 Opposing block effects also prevent interpreting near-zero mean recovery
 contrasts as insensitivity. X/Y differ in memory and signal composition, so this
 is not a universal comparison of dating a cause versus an effect. See the
-[paired contrasts](../figures/02_check_causal_pipeline/11_paired_arrangements.png)
-and Figures 12-14 for directional components.
+[reverse-arrow comparison](../data/archives/two_step_main_before_one_step_20261203T195541644867Z/figures/02_check_causal_pipeline/08_record_assignment.png)
+and [directional and unresolved outcomes](../data/archives/two_step_main_before_one_step_20261203T195541644867Z/figures/02_check_causal_pipeline/09_direction_diagnosis.png).
 
 ## CCM stages, unresolved evidence and calibration
 
@@ -193,16 +195,17 @@ finite-pilot imbalance. C-J has lower relative RMS than J-C (25.748 versus
 26.551 years) despite worse GC recovery. The GC contrast therefore does not
 follow a simple larger-relative-RMS/worse-recovery ordering. All 120 packages
 across four levels supplied ten members, with minimum
-acceptance 76.92%. See [calibration](../figures/02_check_causal_pipeline/01_calibration_validation.png)
-and [pair diagnostics](../figures/02_check_causal_pipeline/05_pair_mismatch.png).
+acceptance 76.92%. See [calibration](../data/archives/two_step_main_before_one_step_20261203T195541644867Z/figures/02_check_causal_pipeline/02_are_shapes_matched.png)
+and [pair diagnostics](../data/archives/two_step_main_before_one_step_20261203T195541644867Z/figures/02_check_causal_pipeline/05_how_far_records_drift_apart.png).
 
 ## Completion and next comparison
 
 The main fit took 2930.27 seconds (48.84 minutes) with 32 workers; minimum sampled
 available memory was 2.49 GiB. The [artifact audit](../data/benchmarks/shape_study_checks/20261123/report_full.json)
 passed 999 committed cases, 3996 native archives and exact reconstruction of
-all inputs. All 15 PNG/PDF pairs were reviewed; see the
-[caption catalogue](figure_notes/02_check_causal_pipeline/captions.md).
+all inputs. The [November snapshot](../data/archives/shape_figures_before_reader_revision_20261203T174337790259Z/README.md)
+preserves the 15 figure pairs reviewed with that run. The [December reading guide](../data/archives/two_step_main_before_one_step_20261203T195541644867Z/agent/figure_notes/figure_by_figure_interpretation.md)
+maps the same saved evidence onto the current figures.
 
 The [escalation import](../data/logs/shape_main_20261123T1856296034159Z/escalation_import_report.json)
 verified 6993 byte-identical files for 999 main cases. All 3969 inputs are

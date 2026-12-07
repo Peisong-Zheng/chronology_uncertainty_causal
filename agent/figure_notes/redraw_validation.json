@@ -1,219 +1,151 @@
 {
-  "drawing_calls_unchanged": true,
-  "scientific_tables_unchanged": true,
-  "scientific_table_count": 14,
-  "figure_pairs": 21,
-  "all_plot_pixels_identical": true,
-  "figures": [
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "supplement/00_shape_design",
-      "flat": "00_shape_design",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
+  "scope": "Historical two-stage main and magnitude figure redraw, before the single-stage main revision.",
+  "historical_snapshot": "data/archives/two_step_main_before_one_step_20261203T195541644867Z/agent/figure_notes/redraw_validation.json",
+  "current_single_stage_audits": "data/benchmarks/one_step_shape_checks/",
+  "review_date": "2026-12-03",
+  "state": "passed",
+  "published_outputs": {
+    "root_scripts_verified_with_figures_only": 2,
+    "pngs_identical_to_independent_redraw": 19,
+    "pdfs_identical_after_rasterization": 19,
+    "scientific_files_verified_by_path_size_and_mtime": 18122,
+    "top_level_scientific_files_also_verified_by_sha256": true
+  },
+  "complete_outcomes": {
+    "source_method_cases": 3996,
+    "case_method_history_cells_checked": 432,
+    "fields": [
+      "x_to_y",
+      "y_to_x",
+      "unresolved",
+      "failed",
+      "correct_graph",
+      "requested"
+    ]
+  },
+  "causal_examples": {
+    "linear": {
+      "pcmci_exact_constant": [
+        10,
+        30
+      ],
+      "pcmci_exact_aligned": [
+        59,
+        60
+      ],
+      "pcmci_exact_separate": [
+        50,
+        60
+      ],
+      "granger_y_to_x_local_on_y": [
+        29,
+        60
+      ],
+      "granger_y_to_x_local_on_x": [
+        0,
+        60
+      ]
     },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "checks/00_calibration_validation",
-      "flat": "01_calibration_validation",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
+    "nonlinear": {
+      "pcmci_exact_constant": [
+        11,
+        30
+      ],
+      "pcmci_exact_aligned": [
+        60,
+        60
+      ],
+      "pcmci_exact_separate": [
+        54,
+        60
+      ],
+      "granger_y_to_x_local_on_y": [
+        19,
+        60
+      ],
+      "granger_y_to_x_local_on_x": [
+        0,
+        60
+      ]
     },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "checks/01_chronology_magnitude_acceptance",
-      "flat": "02_chronology_magnitude_acceptance",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "checks/03_chronology_layers",
-      "flat": "03_chronology_layers",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "checks/02_fixed_input_examples",
-      "flat": "04_fixed_input_examples",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "checks/05_pair_mismatch",
-      "flat": "05_pair_mismatch",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "paper/01_shape_outcomes",
-      "flat": "06_shape_outcomes",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "supplement/01_all_pair_states",
-      "flat": "07_all_pair_states",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "supplement/02_native_score_changes",
-      "flat": "08_native_score_changes",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "supplement/03_ccm_stages",
-      "flat": "09_ccm_stages",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "checks/04_ccm_lag_profiles",
-      "flat": "10_ccm_lag_profiles",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "paper/02_paired_arrangements",
-      "flat": "11_paired_arrangements",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "supplement/04_x_to_y_contrasts",
-      "flat": "12_x_to_y_contrasts",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "supplement/05_y_to_x_contrasts",
-      "flat": "13_y_to_x_contrasts",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_check_causal_pipeline",
-      "previous": "supplement/06_unresolved_contrasts",
-      "flat": "14_unresolved_contrasts",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_3_check_uncertainty_escalation",
-      "previous": "supplement/00_shape_design",
-      "flat": "00_shape_design",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_3_check_uncertainty_escalation",
-      "previous": "checks/00_calibration_validation",
-      "flat": "01_calibration_validation",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_3_check_uncertainty_escalation",
-      "previous": "checks/01_chronology_magnitude_acceptance",
-      "flat": "02_chronology_magnitude_acceptance",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_3_check_uncertainty_escalation",
-      "previous": "checks/03_chronology_layers",
-      "flat": "03_chronology_layers",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_3_check_uncertainty_escalation",
-      "previous": "checks/02_fixed_input_examples",
-      "flat": "04_fixed_input_examples",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
-    },
-    {
-      "script": "02_3_check_uncertainty_escalation",
-      "previous": "checks/05_pair_mismatch",
-      "flat": "05_pair_mismatch",
-      "pdf_pages": 1,
-      "same_plot_dimensions": true,
-      "plot_pixels_identical": true,
-      "different_color_channels": 0,
-      "png_caption_matches": true
+    "independent": {
+      "pcmci_exact_constant": [
+        30,
+        30
+      ],
+      "pcmci_exact_aligned": [
+        60,
+        60
+      ],
+      "pcmci_exact_separate": [
+        60,
+        60
+      ],
+      "granger_y_to_x_local_on_y": [
+        1,
+        60
+      ],
+      "granger_y_to_x_local_on_x": [
+        0,
+        60
+      ]
     }
-  ]
+  },
+  "native_score_quartile_cells": 168,
+  "ccm_stage_direction_cells": 72,
+  "dating_sources": {
+    "02_check_causal_pipeline": {
+      "calibration_and_actual_rms_cells": 5,
+      "age_mismatch_history_pair_cells": 33,
+      "zero_error_value_check_rows": 18
+    },
+    "02_3_check_uncertainty_escalation": {
+      "calibration_and_actual_rms_cells": 20,
+      "age_mismatch_history_pair_cells": 132,
+      "zero_error_value_check_rows": 18
+    }
+  },
+  "magnitude_coverage_by_level": [
+    {
+      "target_rms_years": 0.0,
+      "requested": 9,
+      "prepared": 9,
+      "committed": 9,
+      "imported": 9,
+      "pending": 0
+    },
+    {
+      "target_rms_years": 10.0,
+      "requested": 990,
+      "prepared": 990,
+      "committed": 0,
+      "imported": 0,
+      "pending": 990
+    },
+    {
+      "target_rms_years": 20.0,
+      "requested": 990,
+      "prepared": 990,
+      "committed": 990,
+      "imported": 990,
+      "pending": 0
+    },
+    {
+      "target_rms_years": 40.0,
+      "requested": 990,
+      "prepared": 990,
+      "committed": 0,
+      "imported": 0,
+      "pending": 990
+    },
+    {
+      "target_rms_years": 80.0,
+      "requested": 990,
+      "prepared": 990,
+      "committed": 0,
+      "imported": 0,
+      "pending": 990
+    }
+  ],
+  "magnitude_causal_curves_exported": false
 }

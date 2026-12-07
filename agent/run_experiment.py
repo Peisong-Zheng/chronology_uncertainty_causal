@@ -1,7 +1,8 @@
 r"""Launch experiments sequentially with single-thread libraries and saved logs.
 
 Windows (from the project root): .venv\Scripts\python.exe agent\run_experiment.py
-Edit EXPERIMENT below and the scientific settings in that experiment first.
+Pass a script name on the command line to run that experiment alone, or
+edit EXPERIMENT below and the scientific settings in that experiment.
 Optional FOLLOWUP_EXPERIMENTS run in order after the preceding script succeeds.
 Each script has its own log; a nonzero exit stops the remaining sequence.
 The launcher stays in the foreground; keep its terminal open until it finishes.
@@ -10,6 +11,7 @@ On Windows it temporarily prevents automatic system sleep while it runs.
 Display sleep remains allowed, and no persistent power settings are changed.
 """
 
+import argparse
 import ctypes
 from datetime import datetime, timezone
 from pathlib import Path
@@ -132,11 +134,11 @@ def run_experiment(experiment=None):
     return return_code
 
 
-def main():
-    if EXPERIMENT is None:
+def main(experiment=None):
+    if experiment is None and EXPERIMENT is None:
         print("No experiment selected; set EXPERIMENT before starting a run.")
         return 0
-    experiments = [EXPERIMENT, *FOLLOWUP_EXPERIMENTS]
+    experiments = [experiment] if experiment is not None else [EXPERIMENT, *FOLLOWUP_EXPERIMENTS]
     keep_awake = False
     try:
         keep_awake = set_windows_system_awake(True)
@@ -157,4 +159,6 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("experiment", nargs="?", help="Run only this root or agent Python script.")
+    raise SystemExit(main(parser.parse_args().experiment))

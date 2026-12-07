@@ -1,5 +1,8 @@
 # Publication figures and caption catalogue
 
+Historical catalogue of the earlier experiments. For the active single-stage 02 run `02_check_causal_pipeline.py --figures-only` and consult its [figure guide](../02_one_step_figures.md).
+
+
 Updated 23 November 2026. At the user's explicit request, all existing 02/03 figures now use a publication presentation. Ordinary result panels omit explanatory overlays, numerical bar annotations, overall titles and footers. The subsequent readability revision restores numeric heatmap cell labels, with their meaning and units stated in each caption. Axes, units, category labels, concise panel titles, legends and lowercase panel letters remain. Mechanism diagrams retain the text needed to define their variables and links. Dense panel arrangements are preserved; the 02_8 CCM lag profiles have taller curve panels and compact diagnostic strips without changing any plotted data or limits.
 
 The PDF is a vector, plot-only export. The PNG contains the same plot with its reviewed English caption underneath. No caption is embedded in the PDF page. This export policy applies only to 02/03. The subsequent user-requested [TBK/04 archive](../archives/04_tbk_20261123T1706395006455Z/README.md) preserves all 04 sources, captions and figures unchanged outside the active figure folders. The archived [chronology captions](../archives/04_tbk_20261123T1706395006455Z/files/agent/figure_review/09_tbk_chronology.md) and [excitation captions](../archives/04_tbk_20261123T1706395006455Z/files/agent/figure_review/10_tbk_excitation.md) remain available.

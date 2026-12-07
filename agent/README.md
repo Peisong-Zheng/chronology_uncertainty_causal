@@ -1,25 +1,22 @@
 # Project support tools
 
-Current work: the authorized [bivariate shape study](02_shape_study_plan.md)
-uses two new root entry points, matched-error levels and 11 conditions. The
-complete earlier project and all old numbered scripts/notebooks are preserved
-through [ARCHIVE_INDEX.md](../ARCHIVE_INDEX.md). Historical support instructions
-below refer to their matching archived sources; do not run an old helper against
-the new main script unless its compatibility has been checked. New scientific
-code runs independently of archived scripts and temporary agent files.
+The [single-stage experiment plan](02_one_step_plan.md) and [figure guide](02_one_step_figures.md) cover the main comparison at 20 years RMS. The [02_3 magnitude guide](02_3_one_step_magnitude.md) describes the same five matching X/Y shape pairs at 10, 20, 40 and 80 years RMS per record. Of its 1,809 prepared inputs, 459 match existing single-stage 02 inputs and 1,350 require new causal fits. Use `verify_one_step_study.py` for the fixed-level pilot and `verify_one_step_magnitude.py` for the magnitude study. The [historical two-stage results](02_shape_study_results.md) refer to the preserved `matched_shapes/` datasets.
 
-The main 999-input shape pilot is complete; the magnitude branch has 3969
-prepared inputs, 999 exact imports and 2970 fits pending. Current figure files
-are flat and numbered under `figures/<script_stem>/`. See the
-[figure notes and role inventory](figure_notes/README.md) and
-[detailed interpretation of all 21 figures](figure_notes/figure_by_figure_interpretation.md).
-Captions, export status and diagnostic sidecars are kept with these notes.
+To start or resume the single-stage magnitude fits from the project root:
+
+```powershell
+./.venv/Scripts/python.exe agent/run_experiment.py 02_3_check_uncertainty_escalation.py
+```
 
 This directory contains maintained, versioned support code and pinned dependencies. Temporary agent work belongs in `tmp/`. Active scientific scripts and notebooks remain at the project root. Completed branches removed from the active study have an explicit archive index.
 
 The user archived the TBK/04 branch on 23 November 2026. Its [archive index](archives/04_tbk_20261123T1706395006455Z/README.md) provides preserved source code, plans, results, captions, figures, local generated evidence and restoration instructions. The [research-direction discussion record](research_direction_and_tbk_notes.md) remains a shared project-history document. The active research focuses on 02/03.
 
-The [scope and research design record](research_scope_and_questions.md) explains the question-first redesign: chronology-error shape at comparable overall magnitude is a main-study priority, and existing pilot code does not dictate the questions. It also inventories the previous 02/03 scripts, retains the literature review and defines the accepted CCM-LS reporting name. The [saved conditional-GC residual inspection](diagnostics/gc_residuals_20261123/README.md) is complete; the separate mistimed-Z mechanism decomposition is deferred. The historical tool and branch instructions below predate the completed matched-magnitude pilot.
+The [scope and research design record](research_scope_and_questions.md) explains why the main study compares the shape of uncertainty at comparable overall age error. It also inventories the previous 02/03 scripts, retains the literature review and defines the accepted CCM-LS reporting name. The [saved conditional-GC residual inspection](diagnostics/gc_residuals_20261123/README.md) is complete. The mistimed-Z mechanism decomposition is deferred.
+
+## Historical tools and execution records
+
+The instructions and run counts below describe earlier versions of 02 and 02_3.
 
 - `redraw_figures.py`: redraw all 45 existing 02/03 figures from saved results through four plot-only component scripts, without running estimators.
 - `run_experiment.py`: launch the root scientific scripts sequentially with one numerical thread per worker and a separate log for each script.

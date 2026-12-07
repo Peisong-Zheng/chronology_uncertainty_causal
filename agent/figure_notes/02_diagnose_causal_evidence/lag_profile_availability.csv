@@ -1,0 +1,13 @@
+case_id,available
+h0_linear_accurate,True
+h0_linear_l2_CC_m00,True
+h0_linear_l2_JAJA_m00,True
+h0_linear_l2_JBJB_m00,True
+h0_nonlinear_accurate,True
+h0_nonlinear_l2_CC_m00,True
+h0_nonlinear_l2_JAJA_m00,True
+h0_nonlinear_l2_JBJB_m00,True
+h0_independent_accurate,True
+h0_independent_l2_CC_m00,True
+h0_independent_l2_JAJA_m00,True
+h0_independent_l2_JBJB_m00,True

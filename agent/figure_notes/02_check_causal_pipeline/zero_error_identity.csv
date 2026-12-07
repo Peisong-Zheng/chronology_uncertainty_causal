@@ -5,3 +5,15 @@ history,process,record,same_length,exact_values,maximum_absolute_difference
 0,nonlinear,y,True,True,0.0
 0,independent,x,True,True,0.0
 0,independent,y,True,True,0.0
+1,linear,x,True,True,0.0
+1,linear,y,True,True,0.0
+1,nonlinear,x,True,True,0.0
+1,nonlinear,y,True,True,0.0
+1,independent,x,True,True,0.0
+1,independent,y,True,True,0.0
+2,linear,x,True,True,0.0
+2,linear,y,True,True,0.0
+2,nonlinear,x,True,True,0.0
+2,nonlinear,y,True,True,0.0
+2,independent,x,True,True,0.0
+2,independent,y,True,True,0.0

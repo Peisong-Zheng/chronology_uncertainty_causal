@@ -1,0 +1,389 @@
+% Internal review file. The archive and editorial README document text provenance.
+\documentclass[npg,manuscript]{copernicus}
+\begin{document}
+\title{How the shape of age uncertainty affects causal inference from simulated paleoclimate records}
+% Authors enter verified names, institutional affiliations and correspondence here.
+% \Author[1][email]{Given name}{Surname}
+% \affil[1]{Institution, City, Country}
+\Author{}{}
+\runningtitle{Age uncertainty and causal inference}
+\runningauthor{Internal working draft}
+\received{}
+\pubdiscuss{}
+\revised{}
+\accepted{}
+\published{}
+\firstpage{1}
+\maketitle
+
+\begin{center}
+\small\textbf{Internal working draft for author review.}\\
+Scientific prose and interpretations carried over from an AI-generated draft.\\
+Author-written submission text and declarations are pending.
+\end{center}
+
+\begin{abstract}
+The relative timing of two paleoclimate records helps distinguish a driver from a response. We compare four causal methods on simulated records with known interactions. For the main comparison, we hold the root-mean-square age error per record near 20 years, equal to the imposed causal delay, and redistribute uncertainty across the record. The two records differ in age by more than the delay over 49\% of their duration under constant uncertainty and about 16\% when uncertainty is concentrated in the same three intervals. In a linear one-way system, the conditional independence method PCMCI+ detected the true influence on all 30 re-datings under constant uncertainty, yet resolved it as the only influence in just eight. It recovered the exact relationship in 58 of 60 re-datings with localized uncertainty. In a system with a common driver, PCMCI+ retained the genuine direct influence on all 30 re-datings of the driver under constant uncertainty, but resolved it as the only influence in just 18. These contrasts across three independent runs show how the distribution of age uncertainty can change the interpretation of an inferred link even when its detection persists.
+\end{abstract}
+
+\introduction
+
+During the last glacial period, abrupt warming in Greenland preceded the onset of cooling in Antarctica by about two centuries on average. Resolving that interval required synchronizing ice cores from the two hemispheres. Its duration provided evidence for the time taken to transmit a climate signal through the ocean \citep{wais2015}. Relative timing also enters analyses that infer a direction of influence from fluctuations throughout a record. For example, \citet{vanNes2015} used lagged cross mapping to investigate feedbacks between Antarctic temperature and atmospheric greenhouse gases over glacial cycles. In such analyses, a change in the age assigned to one record changes which observations are treated as occurring before, during, or after a change in the other. The proxy measurements themselves can remain exactly the same.
+
+Age ensembles provide a practical way to trace the consequences of this uncertainty. Repeating a correlation, regression, or spectral analysis over plausible chronologies shows how much an estimate depends on the dates assigned to the observations \citep{mckay2021}. In simulations with known coupling, \citet{rehfeld2014} showed that increasing age uncertainty can make the true lag difficult to distinguish from other lags using measures of similarity. Directional evidence can also change. In a system with one-way coupling, \citet{smirnov2017} shifted the dates of half of the driver record. When that shift approached the relaxation time of the processes, the two directions gave nearly equal Granger evidence under their criterion. In an application to Alpine flood layers, \citet{pena2026} examined which inferred links to climate drivers persisted when they perturbed the ages of the layers. This type of robustness check measures agreement across plausible dates. In a simulation the imposed direction is known, so one can also ask how often agreement is accompanied by the correct physical interpretation.
+
+An average age error gives an incomplete description of the timing information available to a causal analysis. For example, a missed annual band in a coral shifts every age subsequently inferred by counting from that band. The uncertainty therefore depends in part on how many layers separate a sample from a dated horizon \citep{comboul2014}. Consider two pairs of records with the same root-mean-square (RMS) age error per record. In one pair, dates throughout the record are moderately uncertain. In the other, most intervals are dated accurately and a few have much larger uncertainty. If the highly uncertain intervals coincide in both records, substantial stretches may still retain their relative timing. If the intervals fall at different ages, fewer stretches may be well dated in both. Even two records with the same uncertainty at each age can have different relative timing because their errors can have opposite signs. We call the variation in the size of the possible age error along a record its \emph{shape of uncertainty}. Comparing shapes at the same overall magnitude makes it possible to ask whether concentrating uncertainty in part of a record changes the evidence for a causal direction.
+
+Dating also matters when two records respond to a common driver. Suppose that a forcing $Z$ affects both $X$ and $Y$. Even if $X$ has no direct effect on $Y$, changes in $X$ can then carry information about subsequent changes in $Y$. Including $Z$ in the analysis can help distinguish this shared response from a direct influence. In experiments with simulated climate tipping elements, \citet{lohmann2026} found that including a common forcing was important for identifying interactions and that their detection depended on the sampling interval relative to the interaction delay. A proxy for the forcing introduces a further question. If its dates are uncertain, the value of $Z$ used to account for a change in $Y$ may come from a different part of the forcing history. The inferred relation between $X$ and $Y$ could therefore change even when both of their chronologies are accurate.
+
+Here we use idealized climate records with prescribed interactions to address these two questions. First, we compare the recovery of a one-way influence, and of its absence, when dating errors are spread across the record, grow toward its older end, or are concentrated in short intervals. We match the RMS age error per record across shapes and vary its magnitude relative to the imposed delay. We also vary the placement of localized uncertainty and which record receives it. Second, we compare two systems in which $Z$ drives both records. Only one also contains a direct influence of $X$ on $Y$. Re-dating $Z$ while holding $X$ and $Y$ fixed isolates the contribution of the driver's chronology to that distinction. In both experiments, analysis of the same records on their accurate dates establishes which directions each method could resolve before the dates changed.
+
+\section{Methods and experimental design}
+\subsection{Generating records with a known causal direction}
+\label{sec:model}
+We generate three bivariate systems observed every 20 years. In the first, a fluctuation in $X$ contributes linearly to $Y$ one sample later. In the second, the contribution has the same delay but saturates as $X$ becomes large in either direction. In the third, $X$ and $Y$ fluctuate independently. In all three, each variable retains part of its preceding value and receives a new Gaussian innovation at every step. The unforced memory times of $X$ and $Y$ are 500 and 200 years, respectively. We fix the equilibrium gain at four in both coupled systems and normalize the input to the response to the same theoretical variance. This design separates the duration of memory within a record from the physical delay between records. Appendix~\ref{sec:si-process} gives the normalization and simulation settings.
+
+For the bivariate systems, let \(T_X,T_Y\) be the intrinsic memory times, \(\phi_i=\exp(-\Delta/T_i)\), and \(S_i\) the stationary standard deviation of variable \(i\) in the absence of coupling. Here \(\Delta=20\) years and \(\ell=1\) at baseline. With independent standard Gaussian draws \(e_{X,t},e_{Y,t}\), the generator is
+\begin{align}
+X_t &= \phi_X X_{t-1}+S_X\sqrt{1-\phi_X^2}\,e_{X,t},\label{eq:bi-x}\\
+Y_t &= \phi_Y Y_{t-1}+(1-\phi_Y)K\,g(X_{t-\ell})+S_Y\sqrt{1-\phi_Y^2}\,e_{Y,t} .\label{eq:bi-y}
+\end{align}
+The linear system uses \(g(x)=x/S_X\). The nonlinear system uses the normalized saturating function given in Appendix~\ref{sec:si-process}. The coupled systems use \(K=4\) and the independent system uses \(K=0\). Figure~\ref{fig:systems}a--f shows how these choices change the response of $Y$ to a sustained input from $X$.
+
+We then generate two linear systems in which $Z$ drives both $X$ and $Y$ with a one-step delay. One system also contains $X\rightarrow Y$ at the same delay. Comparing these systems tests whether an analysis can separate a direct effect from a response to shared forcing (Fig.~\ref{fig:systems}g,h). The two systems use the same innovations, so their $Z$ and $X$ records are identical within a run (Fig.~\ref{fig:systems}i,j). In each system we generate three independent runs, each with a fresh sequence of innovations. Each run supplies a 30,000-year record. All analyses use the same interior interval from 29 to 1\,kyr BP, comprising 1,401 samples, with margins for re-dating.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.78\textheight,keepaspectratio]{figures/f01.pdf}
+\caption{The experiments start from five systems with known causal links. Panels (a--c) show the three bivariate systems. Holding $X$ constant makes the long-run mean of $Y$ rise linearly (d), saturate (e), or remain zero (f). Lowercase $z=X/S_X$ expresses the held input in standard deviations. In the equations beneath the curves, $a_i=\phi_i$, $L=\ell$, and $u_t,v_t$ denote the full innovation terms in Eqs.~(\ref{eq:bi-x}) and (\ref{eq:bi-y}). Panels (g,h) introduce a third record, $Z$, that drives both $X$ and $Y$. Only (h) also has a direct $X\rightarrow Y$ link. Each cross-variable arrow spans 20 years. Panels (i,j) show the accurately dated records from 17 to 13\,kyr BP for these two systems, on the same scale. Using the same innovations gives identical $Z$ and $X$ trajectories and isolates the effect of the extra link on $Y$.}
+\label{fig:systems}
+\end{figure}
+
+\subsection{Changing the dates and holding the climate values fixed}
+We first analyze each run on its accurate dates. To generate an alternative chronology, we draw a smooth random displacement of each native age directly from the known chronology. The local standard deviation follows the prescribed shape of uncertainty (Fig.~\ref{fig:exposure}a--d). The constant shape assigns equal uncertainty at all ages. The linear and exponential shapes assign progressively greater uncertainty toward the older end. The localized shape, denoted J, confines uncertainty to three intervals, each 2,800 years wide. Two placements, JA and JB, put these intervals at different ages. All four shapes use a 500-year correlation length for the random displacements. A shape specifies where uncertainty is large. Within those intervals individual samples can be dated too old or too young.
+
+For a record with native ages \(a_i\), we assign one chronology
+\begin{equation}
+a_i^*=a_i+b\,h(a_i)\,\xi_i,\qquad
+\mathrm{Cov}(\xi_i,\xi_j)=\exp\!\left[-\frac{(a_i-a_j)^2}{2(0.5\,\mathrm{kyr})^2}\right],
+\end{equation}
+where \(\xi\) is a zero-mean Gaussian field, \(h\) specifies the shape of uncertainty, and \(b\) has units of kyr.
+
+Before fitting any method, we calibrate the scale of each shape to a common target RMS error per record over the analysis interval. We accept whole chronologies that preserve sample order and cover that interval. Climate values keep their original sample identities and are linearly interpolated onto the common analysis grid using their assigned dates. We draw dates independently for different records and pair the comparisons by reusing the relevant date curves across systems and methods. Ten re-datings of a given run thus preserve one set of climate fluctuations; the three runs change those fluctuations (Fig.~\ref{fig:s-workflow}). Each shape pair yields 30 re-datings per system. Pooling the two matching localized placements yields 60. Rates describe these particular runs and date draws.
+
+The main bivariate comparison matches the target RMS to the 20-year causal delay. We calculate the RMS difference in the dates assigned to $X$ and $Y$ samples of the same true age and the fraction of the analysis interval over which that absolute difference exceeds the delay. Additional comparisons set the target to 10, 40 or 80 years, move localized uncertainty from coincident to separate intervals, or exchange constant and localized uncertainty between the driver and response. In the three-variable comparison we hold the target at 20 years. Under constant uncertainty we re-date $Z$ alone, $X$ and $Y$ together, or all three records. We then keep $X$ and $Y$ on their accurate dates and vary the shape of uncertainty in $Z$. This final contrast holds every value and date in the focal pair fixed.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.55\textheight,keepaspectratio]{figures/f02.pdf}
+\caption{Concentrating age uncertainty in the same intervals of two records preserves their relative timing across a larger part of the record. Panels (a--d) show the prescribed local standard deviation for constant, linear, exponential, and localized shapes, all calibrated to a single-record target of 20 years RMS. The two placements of the three localized intervals are labeled A and B. Panels (e, f) compare the ages given to samples taken from the same true year in $X$ and $Y$. At left, whole-record RMS differences are near the 28.3 years expected for independent errors. At right, the percentage of the record over which their absolute age difference exceeds the imposed 20-year lag varies substantially. Each row summarizes ten paired chronology draws in each of three runs.}
+\label{fig:exposure}
+\end{figure}
+
+\subsection{Scoring the direction of an inferred relationship}
+We examine four approaches whose directional evidence has different meanings \citep{Runge2023}. PCMCI+ tests conditional independence to identify lagged and contemporaneous links \citep{Runge2020}. Liang--Kleeman information flow (LKIF) estimates the contribution of one variable to the entropy rate of another \citep{Liang2016,Liang2021}. Granger causality (GC) asks whether the history of a candidate driver improves prediction of a target, given the other histories in the model \citep{Granger1969}. Our primary GC analysis uses one previous sample, the physical delay of the baseline systems. Convergent cross mapping uses the response's reconstructed state to estimate the putative driver \citep{Sugihara2012}. We use a surrogate test followed by a check that reconstruction is strongest for past driver values across repeated reference libraries \citep{Ye2015,vanNes2015}. We refer to this particular procedure as lag-screened convergent cross mapping (CCM-LS). Appendix~\ref{sec:si-methods} specifies its decision rules and those of the other methods.
+
+For a coupled pair, exact recovery requires $X\rightarrow Y$, exclusion of $Y\rightarrow X$, and a usable, resolved decision for both directions. For a pair with no direct influence, both arrows must be excluded with resolved evidence. A method can retain a lagged forward arrow and also leave contemporaneous direction unresolved. We therefore distinguish retention of the forward arrow, an additional reverse arrow, and unresolved evidence. The denominator includes every requested case. In the common-driver experiment we evaluate the $X$--$Y$ relationship using $X,Y$ alone and then with $Z$ available to the method. We use the three approaches with a native multivariate fit in this comparison. Correctness is scored on the two possible $X$--$Y$ arrows.
+
+\section{Results}
+\subsection{Where the age errors fall changes which directions are recovered}
+
+At a target root-mean-square (RMS) age error of 20 years per record, the five matching X/Y shape pairs produced almost the same overall difference between the ages assigned to X and Y (Fig.~\ref{fig:exposure}). Across the five pairs, single-record RMS age errors ranged from 19.65 to 20.02 years when pooled across the two records and all draws. The corresponding inter-record RMS differences ranged from 27.35 to 28.75 years. Yet the two records disagreed by more than the true 20-year causal lag over 49\% of the interval under constant uncertainty, 35\% under linear uncertainty, and 29\% under exponential uncertainty. Under localized uncertainty, the corresponding fractions were 17\% and 16\% for the two placements. Concentrating the same overall error in three intervals therefore left more of the record aligned to within one causal lag.
+
+All four methods recovered the known relationship on accurate dates in all three runs of each system. Once the records were re-dated, the distinction between detecting the true arrow and recovering it as the only arrow became important (Fig.~\ref{fig:shape}). In the linear system with constant uncertainty, PCMCI+ detected $X\rightarrow Y$ in all 30 re-datings. Only eight yielded $X\rightarrow Y$ alone with the reverse direction resolved. Nine also yielded $Y\rightarrow X$, and 13 had unresolved evidence. With localized uncertainty in matching intervals, exact recovery rose to 58/60 in the linear system and 59/60 in the nonlinear system. These denominators pool ten draws at each of two placements within each of the same three runs. Liang--Kleeman information flow and Granger causality also recovered the coupled systems more often under localized than constant uncertainty. CCM-LS recovered every relationship in this fixed-magnitude comparison, including the empty graph of the independent system.
+
+The independent control shows that re-dating can also introduce an arrow when neither variable drives the other. With constant uncertainty, the empty graph was recovered in 29/30 cases by PCMCI+, 27/30 by LKIF, and 26/30 by one-lag GC. With matching localized uncertainty, the corresponding counts were 60/60, 58/60, and 60/60. Thus the large PCMCI+ loss seen in the coupled system under constant uncertainty had little counterpart in the independent control.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.39\textheight,keepaspectratio]{figures/f03.pdf}
+\caption{At a common age-error magnitude, the shape of uncertainty changes how often a method recovers the simulated relationship. Exact recovery requires $X\rightarrow Y$ alone in the linear and nonlinear systems (a, b) and neither arrow in the independent system (c), with both directions usable and resolved. Each cell gives exact recoveries over all requested cases. Accurate dates contribute one case per independent simulation run. Perturbed dates contribute ten draws per run at 20 years RMS per record. The last row pools the two matching placements of localized uncertainty, giving 60 re-datings of the same three runs.}
+\label{fig:shape}
+\end{figure}
+
+The placement of the uncertain intervals also mattered (Figs.~\ref{fig:s-overlap} and~\ref{fig:s-assignment}). Moving the three localized intervals in one record to different ages from those in the other reduced PCMCI+ exact recovery from 58/60 to 46/60 in the linear system and from 59/60 to 51/60 in the nonlinear system. The two records also played different roles. With constant uncertainty in the driver X and localized uncertainty in the response Y, one-lag Granger causality reported a false reverse arrow in 28/60 linear and 20/60 nonlinear cases. Exchanging the shapes between X and Y removed every reverse detection in both systems. The true forward arrow remained detectable throughout. The linear count of 28 false reverse arrows comprised 19, nine, and zero in the three runs, illustrating how strongly a response to re-dating could depend on the simulated records.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.34\textheight,keepaspectratio]{figures/f04.pdf}
+\caption{Exchanging the shapes assigned to X and Y changes the frequency of a false $Y\rightarrow X$ detection. One record has constant uncertainty and the other has three localized windows, each record with a 20-year RMS target. Blue bars pool C/JA and C/JB, and orange bars pool JA/C and JB/C. A detected reverse arrow counts even when a method also retains $X\rightarrow Y$. Labels give the counts out of 60 re-datings of three simulated pairs per system.}
+\label{fig:s-assignment}
+\end{figure}
+
+\subsection{Larger age errors can weaken evidence in both directions}
+
+Increasing the RMS age error from 10 to 80 years gave different recovery curves for the same linear system (Fig.~\ref{fig:magnitude}). Under constant uncertainty, Liang--Kleeman exact recovery fell from 25/30 to 6/30. Under localized uncertainty it was 59/60 and 60/60 at those same levels.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.415\textheight,keepaspectratio]{figures/f05.pdf}
+\caption{Increasing the RMS age error changes recovery of the linear one-way relationship differently across shapes and methods. The black point gives the three accurate-date results. Each colored point gives the percentage of re-datings that yielded $X\rightarrow Y$ alone, with both directions resolved. Both records carry the indicated shape with independent date draws. At each magnitude, the localized curve combines both matching placements (60 cases) and the other curves have 30 cases each. Horizontal offsets distinguish overlapping markers. Figs.~\ref{fig:s-null} and~\ref{fig:s-nonlinear} show the same comparison for the independent and nonlinear systems.}
+\label{fig:magnitude}
+\end{figure}
+
+One-lag Granger recovery under constant uncertainty increased from 14/30 to 29/30. The median forward Granger score (Fig.~\ref{fig:granger-directions}) nevertheless fell from 0.119 to 0.052. The forward arrow remained detectable in every case, while false reverse detections fell from 16/30 to 1/30. In a follow-up analysis with a two-lag predictive history (Fig.~\ref{fig:s-order}), exact recovery on the identical linear inputs fell from 27/30 at 10 years to 6/30 at 80 years. The apparent improvement with greater dating error thus depended on the predictive history and on how often the reverse test crossed its detection threshold.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.42\textheight,keepaspectratio]{figures/f06.pdf}
+\caption{Under constant uncertainty, adding a reverse arrow costs the one-lag Granger test an exact recovery. The upper panels split the linear and nonlinear cases into graph outcomes for the accurate reference and C/C. Blue gives exact recovery of $X\rightarrow Y$ alone. Orange counts complete cases in which Granger also reported the false $Y\rightarrow X$ arrow. Numbers on the bars count inputs, and each bar totals 100\% of requested inputs. The lower panels show the two directional scores from those fits. Each point is a median and the vertical segment is the middle half of finite scores. The score is the log ratio of the restricted to unrestricted residual sums of squares. The dashed line marks the individual score cutoff of 0.00275 for the one-lag F test at nominal $p=0.05$. Accurate dates have 3 runs per system. Each C/C target contains 30 requested inputs per system.}
+\label{fig:granger-directions}
+\end{figure}
+
+The nonlinear system shows a similar contrast under constant uncertainty. From 10 to 80 years, one-lag GC exact recovery rose from 16/30 to 28/30 while LKIF exact recovery fell from 25/30 to 5/30 (Fig.~\ref{fig:s-nonlinear}). In the GC analysis the forward arrow was detected in all cases at both levels. In the LKIF analysis forward detections fell from 28/30 to 7/30. The same summary statistic therefore captured changes in different directions of evidence.
+
+CCM-LS recovered the correct graphs in all three systems at 10, 20, and 40 years RMS. At 80 years it recovered 148/150 linear, 146/150 nonlinear, and 150/150 independent graphs across the five shape pairs. This high recovery depended on the simulated dynamics. In a separate memory experiment at 20 years RMS with constant uncertainty, shortening the response memory from 200 to 20 years while keeping the driver memory at 500 years reduced linear exact recovery from 30/30 to 2/30. CCM-LS still retained $X\rightarrow Y$ in all 30 cases, but the timing of the reverse reconstruction was unresolved in 28. Even on accurate dates the complete graph was recovered in zero of three runs at this shortest response memory.
+
+\subsection{The dates of a common driver can change the inferred relation between two accurately dated records}
+With accurate dates and a common driver alone, analysis of $X$ and $Y$ by themselves recovered the absence of a direct link in one of three runs for PCMCI+ and in none for LKIF or GC. Including $Z$ recovered the absence in all three runs for all three methods (Fig.~\ref{fig:conditioning}, left). Much of that improvement survived changing the dates of $Z$ alone under constant uncertainty. PCMCI+ correctly excluded both arrows in 29/30 cases. The remaining case had unresolved evidence. LKIF and GC correctly excluded both arrows in all 30. Changing the dates of $X$ and $Y$ together had a different consequence. Even with accurate $Z$, PCMCI+ fully resolved the absence of a direct link in 15/30 and GC in 21/30, while LKIF retained 30/30.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.47\textheight,keepaspectratio]{figures/f07.pdf}
+\caption{Providing a record of a common forcing changes how often the relationship between $X$ and $Y$ is correctly resolved. In both systems $Z$ drives $X$ and $Y$. The left column requires exclusion of both direct arrows. The right column requires $X\rightarrow Y$ alone. Lines connect the analysis of $X,Y$ alone (open circle) to the analysis including $Z$ (filled circle) on the same inputs. Each row identifies the records re-dated with constant uncertainty at 20 years RMS per record. The accurate reference has three cases. Each perturbed row has ten draws for each of the same three runs.}
+\label{fig:conditioning}
+\end{figure}
+
+A different picture emerged when the system also contained a genuine direct influence (Fig.~\ref{fig:conditioning}, right). With $Z$ included, PCMCI+ recovered the one-way relationship on the accurate dates of all three runs. Changing only the dates of $Z$ preserved detection of $X\rightarrow Y$ in every draw. Twelve of the 30 cases also carried unresolved evidence, three of them with an additional reverse arrow. This left 18/30 cases in which the true arrow alone was resolved. On the same inputs, GC recovered the exact relationship in 30/30 cases and LKIF in 22/30. LKIF had already missed the direct effect in one of the three accurately dated runs.
+
+Changing which ages in $Z$ carried the uncertainty separated detection from directional resolution still further (Fig.~\ref{fig:zshape}). With $X$ and $Y$ accurately dated, PCMCI+ retained the genuine $X\rightarrow Y$ arrow 30/30 times under each of the four shapes. Exact recovery ranged from 14/30 for the linear and exponential shapes to 20/30 for the localized shape. LKIF exact recovery ranged from 22/30 under constant uncertainty to 28/30 under localized uncertainty. All six additional recoveries came from the run in which LKIF had missed the arrow on accurate dates. GC recovered the correct relationship on every draw in this comparison. The effect of the driver's chronology thus depended on what was already resolved on accurate dates and on which element of the inferred relationship was examined.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.36\textheight,keepaspectratio]{figures/f08.pdf}
+\caption{Changing only the shape of uncertainty in the common driver can change whether a genuine direct influence is fully resolved. $X$ and $Y$ keep their accurate dates throughout, and all fits include $Z$. Only the right-hand system contains a direct $X\rightarrow Y$ effect. Upper panels count fully correct, resolved decisions about both possible arrows. Lower panels count detection of $X\rightarrow Y$ even when reverse or unresolved evidence is present. Cells report counts over requested cases. Each re-dated row uses ten draws in each of three runs and targets 20 years RMS in $Z$. The localized shape uses placement A.}
+\label{fig:zshape}
+\end{figure}
+
+\section{Discussion}
+\subsection{Where two records retain their relative timing}
+Changing the shape of uncertainty at matched RMS changed the fraction of the records that retained their relative timing. This quantity has a direct physical interpretation. Let $e_X(t)$ and $e_Y(t)$ be dating errors in years, positive toward older ages, and let physical time $t$ increase toward the present. A change at $t$ in $X$ with a response at $t+\tau$ in $Y$ then has an apparent forward delay of $\tau+e_X(t)-e_Y(t+\tau)$. If the records move together by the same constant offset, the inferred separation of those two events is preserved. Independently dated records can instead move in opposite directions. With independent errors of 20 years RMS in both, the RMS difference at the same true age is expected to be about $\sqrt{2}\times20=28$ years. That value is consistent with every shape we examined and reveals little about \emph{when} the mismatch occurs.
+
+The duration for which the same-age discrepancy exceeds one physical lag (Fig.~\ref{fig:exposure}e--f) supplies some of the missing information. It measures exposure to timing errors on a relevant scale. A change and its response are separated in time and their ordering also depends on the sign of the discrepancy, so the exposed fraction cannot be read as the fraction of events whose order reverses. Narrowing the uncertain intervals at fixed RMS made this distinction particularly clear. Errors within those intervals became larger while the fraction of the whole record exposed to a mismatch above 20 years fell (Fig.~\ref{fig:s-width}). The high recovery with localized uncertainty is consistent with information surviving elsewhere in these stationary systems. In an archive where most evidence for a mechanism comes from one abrupt transition, concentrating uncertainty at that transition could have a different consequence. The simulations give a reason to examine the overlap between well-dated intervals and the features that carry the physical interpretation.
+
+\subsection{Why a correct graph may become more frequent as a signal weakens}
+Recovery of a graph depends on two directional decisions. An increase in the proportion of correct graphs can therefore accompany a weakening of predictive information. Under constant uncertainty the forward GC score declined as the age errors grew, yet remained detectable, while evidence for a spurious reverse influence more often fell below threshold. Repeating the analysis with a second past sample changed the recovery curve on the same data (Fig.~\ref{fig:s-order}). Interpolation is one plausible contributor. In a diagnostic using accurate linear records, shifting both series together by half a sample and interpolating back to the analysis grid produced a false reverse GC(1) detection in all three runs. The common shift preserved their relative dates. Adjacent interpolated samples then shared an original observation, changing the information available to a one-lag predictor (Appendix~\ref{sec:si-sensitivities}). This example establishes that interpolation alone can matter in these records. A separate experiment doubling the physical delay to 40 years illustrates why the predictive history should cover the delay under consideration (Fig.~\ref{fig:s-delay} and Table~\ref{tab:s-delay}).
+
+CCM-LS recovered the one-way influence consistently at the baseline memory and coupling settings. Shortening the response memory could leave the forward reconstruction detectable while making the reverse timing hard to resolve (Fig.~\ref{fig:s-memory}). Its accurate-date reference also deteriorated at the shortest memory. An apparent loss under re-dating should therefore be interpreted relative to the accurate-date performance of the \emph{same} dynamical system. In a proxy application the true dates and arrows are unknown. Reporting the evidence for each direction and its sensitivity to a physically plausible range of histories can help readers distinguish disappearance of a forward signal from disappearance of a reverse one.
+
+\subsection{What a third chronology changes}
+A proxy for a common forcing adds its own temporal uncertainty to the interpretation of a link. When $X$ and $Y$ retain their accurate dates, the entire bivariate input is identical on every re-dating of $Z$. Changes in the three-variable decision can therefore be attributed to the chronology assigned to $Z$ and its resampling. A mistimed forcing can align the response with a different part of that forcing history, changing the information available for conditioning. Our design isolates the effect of changing $Z$'s dates on the decision. Quantifying how much shared forcing remains in the residuals would require a separate analysis.
+
+For the two simulated networks the distinction is consequential. Re-dating $Z$ rarely introduced a false direct connection in the system governed by common forcing alone. In the system that also had a direct link, the more frequent consequence for PCMCI+ was ambiguity about exclusivity (Fig.~\ref{fig:s-driver-errors}). An analysis reporting only whether the forward arrow survived would have concluded that its inference was perfectly stable. For an application in which the scientific choice is between one-way forcing and feedback, the latter question is the one that changes the interpretation. Repeating both the pairwise and the conditional analysis across joint chronologies makes this distinction visible.
+
+\subsection{Scope for paleoclimate applications}
+These simulations separate the distribution of age uncertainty from its overall magnitude. They describe regularly sampled stationary processes, strong coupling, and a specified relationship between sampling interval, memory, and propagation delay. The three independent runs permit paired comparisons of the same climate fluctuations under different dates. Additional age draws would refine these within-run comparisons. Additional independently generated records would be needed to estimate how common the observed contrasts are across process realizations. Likewise, the extreme local errors permitted by a narrow window, the fixed correlation length, and independence between record chronologies are consequential choices. Shared age control can correlate displacements in different archives. Proxy smoothing, changes in sampling density, and transitions between climate states can alter which parts of a record carry information.
+
+In a paleoclimate application, a useful first step is to identify the physically plausible delay and the intervals from which evidence for it is drawn. Joint age-model realizations can then show where the relative timing is uncertain on that scale, including the chronology of any shared forcing used in the analysis \citep{mckay2021}. The appropriate uncertainty model should follow the archive and its dating information. Agreement across members measures the sensitivity of a particular inference to those chronologies. It acquires a physical interpretation only in conjunction with the assumed mechanism, the directions that remain plausible, and the performance of the method on comparable systems.
+
+\conclusions
+Two pairs of records can have the same overall age error and preserve very different amounts of timing information. In these simulations, concentrating uncertainty in the same three intervals left much more of each pair aligned within one causal delay and often improved recovery of a one-way influence. The dates of a shared forcing also mattered even when the two target records kept their true dates. A forward link could remain detectable while an additional inferred reverse arrow or an unresolved contemporaneous link changed what could be said about the mechanism. For paleoclimate comparisons, these results favor describing where the records are jointly well dated and which alternative directions remain plausible alongside any summary of overall age error.
+
+\codedataavailability{All records analyzed here were generated from the equations in Sect.~\ref{sec:model} and Appendix~\ref{sec:si-process}. The project contains the simulation and analysis code, assigned chronologies, case-level outputs, and figure sources. A public archive identifier and versioned data and software citations are pending.}
+
+\appendix
+\section{Simulated records and known directions}
+\label{sec:si-process}
+
+The simulations distinguish a physical response time, a sampling interval and a dating error. A subscript \(t\) advances in physical time. The sampling interval is \(\Delta=20\) years. The baseline cross-variable effect takes one step, and the persistence of each variable can extend across many steps. The corresponding age in kyr before 1950 is \(a_t=30-t\Delta/1000\) for retained samples. There are 1,501 retained samples between 30 and 0\,kyr BP, including both endpoints. All analyses use the same 1,401 samples on the 29--1\,kyr BP grid.
+
+The baseline bivariate equations in Sect.~\ref{sec:model} use \(T_X=500\) years, \(T_Y=200\) years, \(S_X=3.20256\), \(S_Y=1.66667\), and \(\ell=1\). For the linear system, \(g(x)=x/S_X\). The nonlinear system uses
+\begin{equation}
+g(x)=\frac{\tanh(2x/S_X)}{\sqrt{\mathrm{E}[\tanh^2(2U)]}},
+\qquad U\sim{\cal N}(0,1).
+\end{equation}
+The denominator, approximately 0.79703, gives the transformed input unit theoretical standard deviation. The function saturates at large positive and negative \(x\), so equally large increments in \(X\) can produce different increments in the forcing of \(Y\). Both coupled systems use \(K=4\). Holding \(X=x\) indefinitely gives equilibrium mean \(Y=K g(x)\). This definition fixes the gain without imposing a common realized variance on the driven records. The independent control uses \(K=0\). The generator initializes \(X\) from its stationary marginal and \(Y\) at zero, and discards 125 warm-up steps in addition to the required lag history.
+
+In the common-driver systems the unforced standard deviation is one for each variable. With \(T_Z=500\) years, \(T_X=T_Y=200\) years and \(\sigma_i=\sqrt{1-\phi_i^2}\), the paired systems follow
+\begin{align}
+Z_t &= \phi_Z Z_{t-1}+\sigma_Z e_{Z,t},\\
+X_t &= \phi_X X_{t-1}+(1-\phi_X)2Z_{t-1}+\sigma_X e_{X,t},\\
+Y_t &= \phi_Y Y_{t-1}+(1-\phi_Y)(2Z_{t-1}+dX_{t-1})+\sigma_Y e_{Y,t}.
+\end{align}
+The \(e_{i,t}\) are independent standard Gaussians. All three series start from zero and use a 250-step warm-up. The two systems use \(d=0\) and \(d=1\) with the same innovations. Their \(X\) and \(Z\) trajectories therefore coincide (Fig.~\ref{fig:systems}i,j). At \(d=0\), common forcing makes \(X\) and \(Y\) potentially predictive of each other although neither has a direct effect on the other.
+
+The reference has one accurate-date decision in each of three independent runs. Ten draws within a run change its dates while holding its climate values fixed (Fig.~\ref{fig:s-workflow}). Pooled comparisons of two placements therefore contain 60 test cases on the same three underlying runs.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.39\textheight,keepaspectratio]{figures/fa01.pdf}
+\caption{Repeated dating of the same records separates variability in the assigned ages from variability among simulated systems. Each of three runs supplies an accurate-date reference in each system. Under each of five X/Y shape pairs, ten draws independently assign a chronology to X and to Y, with a target RMS age error of 20 years per record. All four methods analyze the same regridded values within each case. Exact recovery requires the correct decision in both directions, with both resolved.}
+\label{fig:s-workflow}
+\end{figure}
+
+\section{Where the dates change}
+\label{sec:si-chronology}
+
+Each draw retains the climate value at every native sample. Independent fields supply the dates for different records. Proposals must place all native samples in strictly decreasing age order and cover the full analysis grid. If either condition fails, a new field is drawn over the entire record. The accepted ages are used directly without sorting or recentering. Piecewise linear interpolation in assigned age puts each record onto the common grid. The accurate-date case reproduces the native cropped values exactly. Neither measurement noise nor a preliminary irregular sampling step is applied.
+
+Let \(q=a/(30\,\mathrm{kyr})\). Before normalization, the constant, linear and exponential shapes are \(1\), \(q\), and \((e^{2q}-1)/(e^2-1)\), respectively. For the localized shape, three windows have width \(w=2.8\,\mathrm{kyr}\). Within a window centered at age \(c\), write \(r=2(a-c)/w\). The shape is \(\exp[-r^2/(1-r^2)]\) for \(|r|<1\) and zero outside the three windows. The A centers occur at 5.2, 13.6 and 22.0\,kyr BP. The B centers occur at 8.0, 16.4 and 24.8\,kyr BP. Moving from A to B redistributes the intervals with uncertain dates. Two records with placement A share window locations but receive separately drawn age errors.
+
+We normalize each shape to unit time-weighted root-mean-square (RMS) over 29--1\,kyr BP. If \(w_i\) are normalized trapezoidal weights on this interval, calibration matches the target \(s\) to
+\begin{equation}
+\widehat{s}=1000\sqrt{\frac{1}{M}\sum_{m=1}^{M}\sum_i w_i(a^*_{im}-a_i)^2}\quad\text{years}.
+\end{equation}
+At each target, we use 1,024 accepted calibration draws per placement and adjust \(b\) until the estimated RMS agrees with the target to within 1\%. The two localized placements share an amplitude calibrated on their pooled mean square. Independent production draws then use these amplitudes. Individual age curves retain their natural variation in RMS. Table~\ref{tab:s-calibration} compares the achieved RMS against the truth for one record and against the other record in the pair.
+
+\begin{table}[htbp]
+\centering
+\caption{Realized age errors in the magnitude experiment. Each entry gives the minimum and maximum across the five X/Y settings (C/C, L/L, E/E, JA/JA and JB/JB). The single-record calculation pools 60 error curves per setting, from three runs, two records and ten draws. The inter-record calculation uses the 30 corresponding X/Y differences at the same true ages. Climate system forms share the same assigned dates. All columns are in years.}
+\label{tab:s-calibration}
+\begin{tabular}{rrr}
+\hline
+Target single-record RMS & Realized single-record RMS & Realized inter-record RMS \\
+\hline
+10 & 9.83--10.01 & 13.67--14.37 \\
+20 & 19.65--20.02 & 27.35--28.75 \\
+40 & 39.30--40.03 & 54.69--57.49 \\
+80 & 79.75--80.90 & 110.25--115.43 \\
+\hline
+\end{tabular}
+\end{table}
+
+At a given run and record, shapes and magnitudes reuse the same stream of standardized proposals. The ordering check accepted all production proposals at 10, 20 and 40 years. At 80 years it rejected one proposal for E, 13 for JA and nine for JB across the six record/run combinations for each shape. All requested draws were ultimately obtained. The saved proposal indices identify cases where the same draw number at two settings comes from different accepted proposals.
+
+\section{How a method contributes an arrow}
+\label{sec:si-methods}
+
+All four methods see the same interpolated records in forward time. Each fit yields two directional decisions for \(X,Y\). A completely recovered coupled graph contains \(X\to Y\) alone. The independent and common-driver-only controls require the absence of both direct arrows. Both decisions must be usable and resolved. We retain false reverse arrows and unresolved evidence separately because both can occur on the same input. The denominator includes every requested input.
+
+\subsection{PCMCI+}
+We use PCMCI+ \citep{Runge2020} in Tigramite 5.2.10.1 with its Gaussian-process regression and distance-correlation test (GPDC) \citep{Szekely2007} for all three bivariate system forms and both three-variable systems. The conditioning search and significance threshold use 0.05. The search covers lag zero through five samples (0--100 years). The Gaussian-process optimizer is disabled and the native GPDC reference uses 10,000 null samples. For each ordered variable pair we apply a Holm correction to the six lag-specific \(p\) values \citep{Holm1979}. An arrow requires a native directed link and an adjusted \(p<0.05\) at the same lag. A surviving undirected or conflicting contemporaneous link flags the pair as unresolved, including cases in which a lagged link also survives. In the three-variable fit \(Z\) is available for parent selection and the conditional independence tests.
+
+\subsection{Liang--Kleeman information flow}
+We use the multivariate estimator in LK-Info-Flow 3.1.2 (\href{https://github.com/YinengRong/LKIF/commit/95c088ef8cc5e5dab2c6279158e98338ee51124a}{commit \texttt{95c088e}} in the authors' repository) with a five-step lag model and one-step differencing \citep{Liang2016,Liang2021}. We use the analytical significance estimates returned by the implementation, adjust across its lag indices with Holm's procedure within each direction, and retain a direction if any adjusted \(p<0.05\). The native score is the largest absolute normalized information flow over lag indices. Each lag index belongs to the fitted autoregressive model. The physical propagation time is specified separately in the generator. Including \(Z\) changes the jointly estimated information flows.
+
+\subsection{Granger causality}
+The primary predictor is a linear vector autoregression with a constant and one past sample per variable, fitted with statsmodels 0.14.5 \citep{Granger1969}. For \(X\to Y\), the restricted prediction of \(Y\) includes its own history. The full prediction adds the history of \(X\). With \(Z\) in the model, the histories of \(Y\) and \(Z\) occur in both predictions. On common target rows, the directional score is \(\log(\mathrm{SSR}_{\mathrm{restricted}}/\mathrm{SSR}_{\mathrm{full}})\). We use the target-equation \(F\) test at nominal 0.05 for the source's lag coefficients. Residual autocorrelation is assessed separately. Interpolation and omission of a common driver can change the dynamics seen by this predictor, even when the underlying three-variable generator has exactly one lag.
+
+\subsection{Convergent cross mapping with a lag screen (CCM-LS)}
+For \(X\to Y\), the present and two preceding samples of \(Y\) define a state from which \(X\) is reconstructed \citep{Sugihara2012}. With pyEDM 2.5.7, we use embedding dimension 3, delay one sample into the past, a temporal exclusion radius of ten samples, and library size 300. At zero prediction shift the observed correlation is averaged over ten random libraries. For each of 100 surrogate analyses we circularly shift the embedding series at a random nonzero cut, hold the reconstruction target fixed, and recompute the correlation using ten libraries. The upper-tail \(p\) value is \((1+\#\{\rho_{\rm surrogate}\geq\rho_{\rm observed}\})/101\). We repeat the procedure with the variables exchanged for \(Y\to X\).
+
+For the timing check we reconstruct the candidate cause at 31 shifts from \(-15\) to \(+15\) samples (\(-300\) to \(+300\) years), drawing on lagged cross mapping \citep{Ye2015,vanNes2015}. Negative shifts refer to the past in physical time. All shifts use the same set of admissible embedding and prediction times. Within one repeat, the same 300 reference times, sampled without replacement, serve all shifts. The procedure repeats for 100 reference libraries. The mean skill curve must peak at a unique interior negative shift, and at least 90 of the 100 libraries must have an interior negative peak, to retain an arrow with zero-shift \(p<0.05\). A corresponding stable positive peak excludes the proposed direction. Other peak patterns leave significant zero-shift evidence unresolved. A zero-shift \(p\geq 0.05\) contributes no arrow. The 90-library criterion measures timing consistency conditional on a record. The ten chronology draws per run, ten random libraries at zero shift and 100 libraries used for timing are three separate sampling operations. The common-driver comparison uses the three methods above with joint three-variable fits.
+
+\section{Moving and widening the intervals of uncertainty}
+\label{sec:si-placement}
+
+Matching the single-record RMS still permits large differences in how often two records disagree locally. Under C/C at 20 years RMS, the X--Y age discrepancy at the same true age exceeded 20 years over 49.0\% of the analysis interval, averaged over paired draws. The corresponding fractions were 35.1\% for L/L, 28.8\% for E/E, 16.6\% for JA/JA and 16.2\% for JB/JB. The whole-record RMS of the inter-record discrepancy remained between 27.35 and 28.75 years (Table~\ref{tab:s-calibration}). For independent zero-mean errors of comparable magnitude, the mean squares approximately add, giving a reference value \(\sqrt{2}\times20=28.3\) years.
+
+To change coincidence while preserving the shape assigned to each individual record, we pooled JA/JA and JB/JB, and compared them with JA/JB and JB/JA (Fig.~\ref{fig:s-overlap}). Matching placements leave a larger part of the record accurately aligned in both variables. PCMCI+ recovered the exact graph in 58/60 matching and 46/60 displaced cases in the linear system, and in 59/60 and 51/60 cases in the nonlinear system. The independent-system graph was recovered in 60/60 PCMCI+ cases under either arrangement. A separate comparison gave one record constant and the other localized uncertainty (Fig.~\ref{fig:s-assignment}). GC detected a false reverse arrow in 28/60 linear cases when \(Y\) had the localized shape and in 0/60 when \(X\) had it. The three runs contributed 19, nine and zero reverse detections out of 20 when \(Y\) had localized uncertainty. The pooled comparison thus depends on the particular records generated in each run.
+
+To change the duration of uncertain intervals, we kept three centers fixed, set each window to 1.4, 2.8 or 4.2\,kyr, and recalibrated the amplitude at each width (Fig.~\ref{fig:s-width}). The total exposed fraction was 15\%, 30\% or 45\% of the analysis interval. The inter-record RMS inside the windows fell from 71.0 to 50.5 to 41.3 years, while the fraction of the entire record with a gap above 20 years increased from 9.2\% to 16.4\% to 22.0\%. In the linear system PCMCI+ completely recovered the graph in 60, 58 and 55 of 60 cases, respectively. GC and CCM-LS recovered both coupled graphs in all 60 cases per width. At a fixed whole-record error, narrowing the windows increased the local mismatch and spared a larger fraction of the record.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.29\textheight,keepaspectratio]{figures/fd01.pdf}
+\caption{Coinciding intervals of localized uncertainty leave a larger fraction of the two records accurately dated at the same ages. With JA/JA or JB/JB, both records retain accurate dates over 70\% of the analysis interval. Separating the windows in X and Y (JA/JB or JB/JA) reduces that fraction to 40\%. The blue and orange bars show exact recovery under these two arrangements for the linear (a), nonlinear (b), and independent (c) systems. Each arrangement pools two placements, three independent runs, and ten paired chronology draws per placement and run.}
+\label{fig:s-overlap}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.29\textheight,keepaspectratio]{figures/fd02.pdf}
+\caption{Narrowing the three localized windows concentrates the age difference between records into a smaller part of the interval. Each record has a 20-year RMS target. Panel (a) shows the prescribed standard deviation at each age for placement A. Together the three windows occupy 15\%, 30\%, or 45\% of the analysis interval as their width increases from 1.4 to 2.8 to 4.2 kyr. Panel (b) measures the RMS difference between assigned X and Y ages inside the windows, or across the entire interval under constant uncertainty (C/C). Panel (c) gives the fraction of the entire interval over which the absolute age difference exceeds the 20-year causal lag. Localized results in (b,c) pool both matching placements.}
+\label{fig:s-width}
+\end{figure}
+
+\clearpage
+\section{Predictive history and magnitude responses}
+\label{sec:si-sensitivities}
+
+\subsection{Predictive history and the apparent improvement of Granger recovery}
+
+With constant uncertainty, increasing error from 10 to 80 years lowered the linear system's median forward GC(1) score from 0.1186 to 0.0515. The score remained above the common nominal detection threshold of 0.00275 in all 30 cases at each level. The median reverse score fell from 0.00307 to 0.00028. Thus the rise in exact recovery accompanied a weaker forward score and fewer false reverse arrows. A diagnostic on the accurate linear records shifted both chronologies together and interpolated back to the analysis grid. At a half-sample shift (10 years), each interpolated value averaged two native observations and adjacent values shared one observation. GC(1) then called a reverse arrow in all three runs. At shifts of zero and one full sample (20 years) it called none. Interpolation alone can change the predictive history in these runs.
+
+We next fitted an autoregression with two lags to the same dated series (Fig.~\ref{fig:s-order}). At 10 years RMS under C/C, the linear system gave 14/30 exact decisions at order one and 27/30 at order two. At 80 years the corresponding counts were 29/30 and 6/30. The nonlinear counts changed from 16/30 to 25/30 at 10 years and from 28/30 to 9/30 at 80 years. Figure~\ref{fig:s-nonlinear} shows the four methods' magnitude responses for this system. Both GC orders retained the real forward effect throughout these comparisons. Their different reverse decisions depended on the specified history. The independent control provides a second check (Fig.~\ref{fig:s-null}). Under L/L at 80 years, GC(1) recovered the empty graph in 21/30 cases, whereas the coupled linear system returned the exact forward graph in 30/30. Order-two fits already introduced arrows in two of the three accurately dated independent runs. Across all 450 inputs at 80 years, a residual whiteness test rejected in 335 order-one and 123 order-two fits at nominal 0.05. Residual diagnostics and correct graph recovery therefore measure different properties.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.45\textheight,keepaspectratio]{figures/fe01.pdf}
+\caption{Granger recovery depends on the length of predictive history used in the fitted model. Rows give the linear, nonlinear, and independent systems. Columns give the shape of uncertainty in both records. GC(1) tests the source one time step in the past (20 years) conditional on the corresponding target lag. GC(2) jointly tests source lags of 20 and 40 years conditional on both target lags. Each order is fitted to the same re-dated records and has its own accurate-date reference (Acc.). At each nonzero target there are 30 cases per nonlocalized shape and 60 for the two localized placements combined.}
+\label{fig:s-order}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.34\textheight,keepaspectratio]{figures/fe02.pdf}
+\caption{Recovery of the nonlinear $X\rightarrow Y$ relationship as age errors increase from 10 to 80 years RMS per record. At each point the method must detect $X\rightarrow Y$ alone and resolve both directions. Colors give the shape of uncertainty, and the black symbol gives the accurate-date result across three runs. Each record has independently drawn age errors. The localized curve pools matching placements A and B, giving 60 cases per level compared with 30 for each other shape. The physical delay stays at 20 years throughout.}
+\label{fig:s-nonlinear}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=.34\textheight,keepaspectratio]{figures/fe03.pdf}
+\caption{Recovery of the empty graph in the independent system as the magnitude of the dating error increases. Each panel gives the percentage of requested cases in which a method retained neither cross-variable arrow and resolved both directions. At zero error the black symbol summarizes three accurately dated runs. Each colored point summarizes 30 re-datings for C, L or E, or 60 for J, which pools the two matching localized placements. The records have independent date errors within each pair.}
+\label{fig:s-null}
+\end{figure}
+
+\clearpage
+\section{Physical response delay and intrinsic process memory}
+\label{sec:delay-memory}
+
+\subsection{Physical response delay}
+The fixed 20-year RMS experiment places the nominal dating error at one sampling interval. To distinguish sampling resolution from the physical delay, we simulated a second linear system with \(\ell=2\), retaining the 20-year grid and the same innovations and assigned dates. With constant uncertainty, re-dating placed the response earlier in physical time than the sample that drove it in 24.0\% of linked pairs for a 20-year delay and 7.2\% for a 40-year delay. Under JA/JA the corresponding proportions were 8.2\% and 5.0\%. These are signed reversals between a cause and its delayed response. The earlier 49.0\% C/C statistic counts absolute discrepancies between samples of the same true age.
+
+For the comparison with method histories adapted to the longer delay, the 20-year panel uses the primary one-lag GC and five-lag LKIF decisions. The 40-year panel uses two lags for each of those methods following the lag-order diagnostic (Fig.~\ref{fig:s-delay}). PCMCI+ and CCM-LS retain the same settings at both delays. Each method recovered all three accurate references at each delay. With C/C, exact recovery increased for three methods. With JA/JA their counts were unchanged (Table~\ref{tab:s-delay}). For GC and LKIF the displayed contrast combines a change in physical delay with a change in model order.
+
+\begin{table}[htbp]
+\centering
+\caption{Linear X--Y recovery at two true causal delays. Entries count re-datings that yielded \(X\to Y\) alone with both directions usable and resolved, out of 30 at each combination. Both shapes target 20 years RMS for each record. At a 20-year delay GC and LKIF use one and five lags, respectively. At a 40-year delay both use two lags.}
+\label{tab:s-delay}
+\begin{tabular}{lrrrr}
+\hline
+ & \multicolumn{2}{c}{C/C} & \multicolumn{2}{c}{JA/JA} \\
+Method & 20-year delay & 40-year delay & 20-year delay & 40-year delay \\
+\hline
+PCMCI+ & 8 & 15 & 29 & 29 \\
+LKIF & 23 & 27 & 30 & 30 \\
+GC & 19 & 30 & 30 & 30 \\
+CCM-LS & 30 & 30 & 30 & 30 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Intrinsic memory and CCM-LS}
+
+We shortened \(T_X\) alone, \(T_Y\) alone, or both together to 60\%, 40\%, 20\% and 10\% of their reference values. Including the shared reference gives 13 distinct settings. At every setting we preserved \(K\), the unforced standard deviations and the one-step physical delay, and used the same standardized innovations and assigned ages. Shorter \(T_Y\) increases both the per-step forcing \((1-\phi_Y)K\) and the weight of the most recent input. These changes are part of a response with a faster relaxation at fixed long-run gain.
+
+In the linear C/C cases, shortening \(T_X\) from 500 to 50 years at fixed \(T_Y=200\) years lowered mean zero-shift skill for reconstructing \(X\) from \(Y\) from 0.671 to 0.228. Exact recovery changed from 30/30 to 29/30. Shortening \(T_Y\) from 200 to 20 years at fixed \(T_X=500\) years increased the same skill to 0.859. All 30 forward arrows survived, but 28 reverse tests had unresolved timing, giving 2/30 exact graphs (Fig.~\ref{fig:s-memory}). On accurate dates exact recovery fell from 3/3 to 0/3 along this second comparison. The independent control returned an empty graph in 812/819 inputs across the memory experiment. These controls locate a limitation of the timing decision already present on accurately dated records.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.29\textheight,keepaspectratio]{figures/ff01.pdf}
+\caption{Recovery of a linear $X\rightarrow Y$ link with a physical delay of 20 years (a) or 40 years (b). Both systems use the same 20-year sampling grid, standardized innovations, and assigned dates. Constant uncertainty and localized uncertainty at placement A each have a target RMS age error of 20 years per record. Numbers in parentheses give the fitted orders for Liang--Kleeman information flow (LKIF) and Granger causality (GC). Their orders change between panels, so their contrast reflects both the longer physical delay and the changed model order. Each cell shows the number of complete recoveries divided by the requested cases.}
+\label{fig:s-delay}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.32\textheight,keepaspectratio]{figures/ff02.pdf}
+\caption{Process memory affects both the reconstruction of X from Y and the ability of CCM-LS to exclude the reverse direction in the linear system. Columns change X memory, Y memory, or both. Panels (a--c) show the mean zero-shift correlation between X and its reconstruction from Y, including scores below the surrogate threshold. Panels (d--f) show the fraction of reverse tests with unresolved timing. The rightmost point in each column is the same 500/200-year reference. The plotted chronologies comprise accurate dates, constant uncertainty, and localized uncertainty at placement A, with three runs and ten re-datings per run and shape.}
+\label{fig:s-memory}
+\end{figure}
+
+\clearpage
+\section{Paired comparisons with a common driver}
+\label{sec:si-common}
+
+The first three-variable comparison assigns constant uncertainty at a target of 20 years RMS to Z only, to X and Y only, or to all three. It also includes one accurate reference for each run and system. Adding Z to the estimator compares two analyses of the same target records. Changing Z's assigned ages compares two versions of the conditioning record with X and Y fixed. One such contrast compares accurate dates with a re-dated Z, and the other compares re-dated X/Y with all three re-dated. The X/Y-only method decision is identical within each matched comparison. Differences in the three-variable decision can then be attributed to the changed input dates of Z under the specified analysis.
+
+All 1,116 requested method decisions in the first comparison and all 1,476 in the shape comparison had usable evidence in both directions. These totals count both information sets for each method and include shared inputs. For example, when the direct link was present and X/Y were already re-dated, changing Z's dates moved complete PCMCI+ recovery from 15/30 to 17/30. The individual pairs reveal seven formerly exact decisions that became incomplete and nine formerly incomplete decisions that became exact. An unchanged or small net fraction can therefore hide appreciable changes on individual chronologies. Figure~\ref{fig:s-driver-errors} identifies missed true arrows, detected false arrows and cases with unresolved evidence in each system.
+
+In the second comparison only Z is re-dated. Its realized RMS was 20.31 years for C, 20.57 for L, 20.72 for E and 19.69 for JA. In the direct-effect system, LKIF recovered the entire X--Y relation in 22, 24, 24 and 28 cases out of 30 in that order. The shape dependence arose entirely in the run that had already missed the direct effect on accurate dates. Its corresponding counts were 2, 4, 4 and 8 out of 10. Within each of the other two runs, all ten re-datings retained the link at every shape. Agreement across draws thus describes the stability of that run's decision under the prescribed chronology model. The three independent runs determine the scope for comparing process realizations.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=.36\textheight,keepaspectratio]{figures/fg01.pdf}
+\caption{Wrong, missed and unresolved directions after including Z in the analysis. Only the records named in each row receive constant uncertainty at 20 years RMS per record. In the common-driver-only system (left), either X--Y arrow is false. With the direct link present (right), the first column counts missed $X\rightarrow Y$ links and the second counts false $Y\rightarrow X$ links. The unresolved column can overlap the directional counts because a fit can detect an arrow and also return unresolved evidence. Denominators count the three accurate runs or the thirty re-datings of those runs.}
+\label{fig:s-driver-errors}
+\end{figure}
+
+\noappendix
+
+\authorcontribution{To be completed by the authors.}
+\competinginterests{Declaration pending author confirmation.}
+
+\bibliographystyle{copernicus}
+\bibliography{intro_refs,method_refs}
+\end{document}
+

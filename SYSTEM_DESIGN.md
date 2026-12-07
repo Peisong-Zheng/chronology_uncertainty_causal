@@ -6,7 +6,7 @@ We use a synthetic two-variable system to study how chronology uncertainty affec
 
 The main parameter choices are a 20-year time step, a 500-year intrinsic memory for X, a 200-year intrinsic memory for Y, and a long-run coupling gain of 4. These choices determine the discrete coefficients. In particular, the coefficients 0.904837 and 0.380650 are calculated from the specified memory and gain; they are not two separately chosen tuning parameters.
 
-This specification describes the process generator and the curves in [the model-truth figure](figures/02_check_causal_pipeline/00_model_truth.png). It follows [the generator](toolbox/process.py), the settings and generator calls in [the main experiment](02_check_causal_pipeline.py), and the current saved [baseline parameters](data/processed/02_check_causal_pipeline/baseline_parameters.json). The saved parameter file is a local generated artifact; the source files contain the definitions needed to reproduce the model.
+Main Figure 00 shows the known cross-variable links and the equilibrium mean of Y when X is held fixed. The plotted parameters come from the saved generator metadata for each system. [Model figure](figures/02_check_causal_pipeline/00_model_truth.png) · [Process generator](toolbox/process.py) · [Main study settings](02_check_causal_pipeline.py) · [Linear system parameters](data/processed/02_check_causal_pipeline/shape_comparison/generated/h0_linear_truth.json)
 
 ## 1. Time, units and notation
 
@@ -418,7 +418,7 @@ The independent control retains the same memory coefficients and innovation ampl
 
 The lower panels show the limiting mean of Y after holding X fixed. They are not plots of the noisy generated values, and they are not fitted regressions of observed Y on observed X.
 
-Their horizontal coordinate is z=x/S_X. Their vertical coordinate is K g(x), although the panel titles display g(x). For K=4, the two curves are
+Their horizontal coordinate is $z=x/S_X$. Their vertical coordinate is the equilibrium mean $K\,g(x)$. For K=4, the two curves are
 
 $$
 \boxed{\mu_{Y,\mathrm{lin}}(z)=4z},
@@ -504,7 +504,7 @@ The algebra explains the derived coefficients, but it does not establish that 50
 
 The memory choices make X evolve more slowly than Y's intrinsic relaxation. The gain sets the mean response to a sustained standardized forcing. For example, a held g(x)=1 gives a mean response of 4, compared with an unforced Y background SD of about 1.67. This is a description of the benchmark amplitude, not a calculation of the signal-to-noise ratio of the full coupled record.
 
-The existing [coupling-strength experiment](02_1_check_coupling_strength.py) compares K=1, 2 and 4 using three paired process seeds while fixing the other process settings. It examines how native method scores respond to gain. It does not establish that K=4 is optimal, and it does not test the choice of a 200-year memory. Any use of that comparison must also retain the estimator settings recorded for its saved results.
+The archived coupling-strength experiment compares K=1, 2 and 4 using three paired process seeds while fixing the other process settings. It measures how the native method scores respond to gain at a 200-year Y memory. Interpret these scores with the estimator settings recorded for that experiment. [Coupling-strength script](agent/archives/pre_shape_rebuild_20261123T183428057823Z/source/02_1_check_coupling_strength.py)
 
 K is a parameter of the generating model. CCM correlations, GPDC statistics, information-flow scores and Granger scores have their own definitions; none is required to equal K.
 
@@ -616,20 +616,20 @@ $$
 
 For a given main-experiment replicate, the three process forms reuse the same process seed and innovations. Their X trajectory is therefore identical, and their Y disturbances are paired; the driver transformation or absence of coupling changes the Y response. This comparison holds incidental random variation fixed. The three forms are not three independent realizations of one model.
 
-Irregular observations and chronology ensembles are constructed after generating these processes. They affect the observations or assigned times, rather than changing T_X, T_Y, K, g or the equation delay. Ten chronology members therefore do not represent ten independently generated X/Y histories.
+Main 02 uses every observation on the original 20-year grid. Within each run of a system, ten chronology draws per record and shape setting assign new dates to the same generated X and Y values. Figure 00 describes the underlying process shared by those draws.
 
 ## 13. Connection to the implementation
 
 | Mathematical quantity or operation | Code location or name |
 |---|---|
-| Delta t, T_X, T_Y, K, d | `DT`, `MEMORY_X`, `MEMORY_Y`, `COUPLING_GAIN`, `TRUE_LAG` in the root analysis script |
-| S_X, S_Y | `BACKGROUND_X`, `BACKGROUND_Y` |
-| Derivation of AR coefficients and innovation SDs | Generator preparation in `02_check_causal_pipeline.py` |
+| Delta t, T_X, T_Y, K, d | `dt_kyr`, `memory_x_years`, `memory_y_years`, `coupling_gain`, `true_lag_kyr` in `SCIENCE` in the root analysis script |
+| S_X, S_Y | `background_x`, `background_y` in `SCIENCE` |
+| Derivation of AR coefficients and innovation SDs | `_generate_histories` in `toolbox/one_step_study.py` |
 | Per-step coupling c | `coupling=(1 - ar_y) * gain` passed to `generate_process` |
 | Standardized driver z | `driver = x / driver_std` in `toolbox/process.py` |
 | Nonlinear normalization s_2 | `coupling_transform_std`, calculated with 256 Hermite nodes |
 | Nonlinear transformation | `np.tanh(2 * driver) / coupling_transform_std` |
 | Dynamic update of Y | The loop using `ar_y`, delayed `driver`, `coupling` and `noise_y` |
-| Held-driver mean K g(X) | `plot_process_truth` in `02_check_causal_pipeline.py` |
+| Held-driver mean K g(X) | Main Figure 00 in `toolbox/one_step_model_figure.py` |
 
 The default arguments in the general `generate_process` function are not the settings of the main experiment. The main script passes its derived coefficients explicitly. When describing a saved experiment, use its recorded parameters and the corresponding generator calls rather than assuming the function defaults were used.

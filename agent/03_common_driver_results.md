@@ -2,7 +2,7 @@
 
 **System names (10 November 2026).** The figures use **Common driver only** and **Common driver + direct X to Y**. Tables abbreviate these as **Common only** and **Common + direct**. They are two generating systems, not labels for a statistical null and alternative hypothesis. Historical `h0_common_driver` / `h1_direct` file keys are retained so saved inputs, native results and resume identities remain unchanged.
 
-Completed on 9 November 2026. The calculation is in [03_check_common_driver.py](../03_check_common_driver.py), with the comparison specified in the [experiment plan](03_common_driver_plan.md).
+Completed on 9 November 2026. This historical result uses the [archived two-stage script](../data/archives/pre_shape_rebuild_20261123T183428057823Z/retired_entrypoints/03_check_common_driver.py) and its [original plan](03_common_driver_plan.md). The active single-stage experiments have a [separate design](03_one_step_design.md).
 
 ## Main finding
 

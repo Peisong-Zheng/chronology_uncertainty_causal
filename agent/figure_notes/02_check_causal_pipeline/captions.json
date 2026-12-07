@@ -1,122 +1,79 @@
 {
-  "00_shape_design": {
-    "title": "Chronology-error shapes and J placements",
-    "caption": "Uncertainty-envelope design at level 2. C is constant; L and E increase toward older ages; JA and JB have identical localized peak geometry at different predefined positions. All levels use these fixed geometries, changing only amplitudes. The displayed SD is the proposal envelope, not a hard error bound or the achieved RMS of an individual chronology. Magnitude matching is evaluated separately after the two chronology layers and order/coverage conditions. Aligned envelopes do not imply shared X/Y age-error realizations. Older ages are on the left. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "supplement",
-    "pdf": "00_shape_design.pdf",
-    "png": "00_shape_design.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "00_model_truth": {
+    "title": "X drives Y in the linear and nonlinear systems, while the independent system has no link between X and Y.",
+    "caption": "X drives Y in the linear and nonlinear systems, while the independent system has no link between X and Y. Panels (a–c) show the prescribed links before any ages are perturbed. Each step spans 20 years. The delay L in the coupled systems is 1 step. At each step X retains 96.1% of its previous value and Y retains 90.5%, giving intrinsic memory times of 500 and 200 years. The terms u and v are independent, zero-mean Gaussian disturbances. Panels (d–f) show the long-run mean of Y when X is held at a fixed value. The horizontal axis gives this X value in units of its theoretical standard deviation. The per-step coupling c and Y’s memory determine the long-run gain K. The response rises linearly in (d), levels off at large positive and negative X in (e), and stays at zero in (f).",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "00_model_truth.pdf",
+    "png": "00_model_truth.png"
   },
-  "01_calibration_validation": {
-    "title": "Chronology magnitude calibration and holdout validation",
-    "caption": "Chronology-only magnitude calibration and independent validation, before fitting any causal method. The left panel divides achieved population member-to-truth RMS by the predefined target, after the uncertain-center/member layers and whole-curve order/coverage rejection. Crosses show calibration draws and circles show separate validation draws. JA/JB share an amplitude calibrated jointly, while their validation is shown separately. Error bars are one reported Monte Carlo standard error, not a confidence interval for a causal result. The right panel shows acceptance rates for the same draws. These relatively large calibration ensembles are distinct from the smaller production history/center blocks; individual production members and production package means need not equal the target exactly. No accepted chronology is rescaled, recentered on truth or selected based on causal results. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "checks",
-    "pdf": "01_calibration_validation.pdf",
-    "png": "01_calibration_validation.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "01_where_dating_error_falls": {
+    "title": "The shape of uncertainty describes how the size of the possible age error varies from younger to older samples.",
+    "caption": "The shape of uncertainty describes how the size of the possible age error varies from younger to older samples. The experiment matches the overall calendar-age error of accepted chronologies to a 20-year root-mean-square (RMS) target. Each curve shows the local standard deviation used to draw a smooth age displacement directly from the true chronology. The four panels share a vertical scale and show the constant (C), linear (L), exponential (E) and localized (J) shapes of uncertainty. For J, uncertainty is zero outside three windows. Placements A and B put the same three windows at different ages. Older ages are at left throughout.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "01_where_dating_error_falls.pdf",
+    "png": "01_where_dating_error_falls.png"
   },
-  "02_chronology_magnitude_acceptance": {
-    "title": "Achieved chronology errors and acceptance",
-    "caption": "Preparation diagnostics for chronology packages from each record/history block, paired across shapes and levels. Points show observed-center RMS, package member-to-truth RMS and whole-curve acceptance; short marks combine package errors as the square root of the mean squared package RMS, with equal package weights. The dashed black line in the member panel is the predefined target, not an expected center-error line. X/Y packages are independent within a history; standard Gaussian streams are reused across shapes and levels, and accepted packages are reused across process forms and pair assignments. RMS summaries use the fixed analysis interval and retain mean timing offsets. Order and coverage rejection can change achieved magnitudes and shape, so proposal normalization alone is insufficient to establish matching. These diagnostics do not use causal outcomes to select or repair chronologies. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "checks",
-    "pdf": "02_chronology_magnitude_acceptance.pdf",
-    "png": "02_chronology_magnitude_acceptance.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "02_which_records_are_paired": {
+    "title": "The experiments compare 11 pairs of uncertainty shapes against a shared reference in which both records are accurately dated.",
+    "caption": "The experiments compare 11 pairs of uncertainty shapes against a shared reference in which both records are accurately dated. Rows give the shape of uncertainty in X and columns give the shape in Y. Circles mark the five pairs used to compare shapes at a target root-mean-square (RMS) age error of 20 years per record. The same pairs are used to compare error magnitudes of 10, 20, 40 and 80 years RMS. JA and JB place three intervals of jitter at different ages. Diamonds compare pairs whose jitter intervals line up (JA/JA and JB/JB) with pairs whose intervals fall at different ages (JA/JB and JB/JA). Squares show which record has jitter when the other has constant uncertainty. A cell with two symbols enters both comparisons.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "02_which_records_are_paired.pdf",
+    "png": "02_which_records_are_paired.png"
   },
-  "03_chronology_layers": {
-    "title": "Observed centers and ordered chronology members",
-    "caption": "Chronology-layer examples for fixed history block 0 at level 2. Columns show independently generated X and Y packages; rows show C, L, E and the two J placements. The dotted black curve is the simulated uncertain observed center relative to the true ages. Grey curves are ordered accepted members generated around that center; the first accepted member is highlighted in the shape color. Members are not generated around the secretly known true ages. Positive error assigns an observation an older BP age. All panels share a vertical scale; concentration at matched overall magnitude produces larger local errors. Only the 29-1 kyr analysis interval is shown; generation and acceptance use the full support. Missing fixed packages: none. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "checks",
-    "pdf": "03_chronology_layers.pdf",
-    "png": "03_chronology_layers.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "03_are_shapes_matched": {
+    "title": "Across the shapes of uncertainty, the dates used in the causal experiment have RMS errors of 19.65 to 20.02 years.",
+    "caption": "Across the shapes of uncertainty, the dates used in the causal experiment have RMS errors of 19.65 to 20.02 years. The rows show four shapes of uncertainty, with the localized shape shown twice for window placements A and B. The dashed line marks the 20-year target per record. Each diamond summarizes the differences between assigned and true sample ages, squared and averaged over 29–1 kyr BP and across the age curves before taking the square root. The experiment uses 3 independent runs of each system. In each run we draw 10 chronologies for X and 10 for Y, giving 60 distinct chronologies per row. The linear, nonlinear and independent systems use the same dates for matching runs, so each chronology counts once.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "03_are_shapes_matched.pdf",
+    "png": "03_are_shapes_matched.png"
   },
-  "04_fixed_input_examples": {
-    "title": "Fixed generated and chronology-perturbed input examples",
-    "caption": "Fixed input examples from history 0, member 0 at level 2, with each system's accurate reference. The 15-10 kyr BP viewing interval and C-C, J A-A and J A-B cases were selected before inspecting causal outcomes; analysis still uses the full 29-1 kyr interval. Proxy values are unchanged at observation sites, and only their age coordinates and common-grid interpolation differ. X drives Y after one native 20-year step in the linear and nonlinear systems; the independent system has no cross-variable coupling. The same original 20-year observations are used in all cases, without preliminary thinning or measurement noise. The accompanying zero_error_identity.csv compares the saved accurate inputs with the cropped generated data. Generated records are read from data/processed/02_check_causal_pipeline/matched_shapes; case selection and input-file paths are recorded in the source directory's cases.csv. Missing saved example inputs: 0; no substitute case is chosen. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "checks",
-    "pdf": "04_fixed_input_examples.pdf",
-    "png": "04_fixed_input_examples.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "04_direct_age_offsets": {
+    "title": "Each curve shows how far one draw shifts the samples in X or Y from their true ages.",
+    "caption": "Each curve shows how far one draw shifts the samples in X or Y from their true ages. All accepted offset curves are shown for run 1. Each curve is a single smooth displacement added directly to the true dates. A positive value dates the sample too old. X and Y use independent random streams. Within a record, paired shape comparisons use the same sequence of proposed random curves; shape-specific rejection can change which proposals are accepted. Local peaks A and B occupy different windows. All panels use the same scale.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "04_direct_age_offsets.pdf",
+    "png": "04_direct_age_offsets.png"
   },
-  "05_pair_mismatch": {
-    "title": "Realized inter-record age mismatch and interpolation gaps",
-    "caption": "Finite-realization pair diagnostics at level 2. Each point represents one of 3 history/chronology blocks, combining 10 members. Repeated process-form rows are checked for exact agreement and counted only once, because the linear, nonlinear and independent systems reuse the same age packages. In panel a, each block's relative RMS is the square root of the mean squared member-wise inter-record error RMS. Black marks pool the blocks by the same root-mean-square operation, not by averaging their RMS values. Per-record population calibration and balanced A/B assignments do not force equal realized inter-record error in a small set of packages; these differences must remain visible when interpreting overlap and assignment contrasts. Panel b shows the largest saved interpolation gap across members separately for X and Y in each block. These are descriptive summaries of shared chronology draws, not independent-member error rates. The complete plotted values are saved in agent/figure_notes/02_check_causal_pipeline/pair_mismatch_summary.csv. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "checks",
-    "pdf": "05_pair_mismatch.pdf",
-    "png": "05_pair_mismatch.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "05_what_redating_does_to_a_record": {
+    "title": "Assigning new ages shifts the same X and Y observations horizontally along the time axis.",
+    "caption": "Assigning new ages shifts the same X and Y observations horizontally along the time axis. Panel (a) shows X and panel (b) shows Y in run 1 of the linear system, from 29 to 1 kyr BP. The black line connects the original sample values at their true ages. Each light blue line connects those same values at the ages assigned by one draw, before interpolation onto the common grid. Each panel includes all 10 chronology draws for that record. X and Y receive independent draws with the constant shape of uncertainty and a 20-year RMS target per record. The curves largely overlap because these shifts occupy a small part of the 28,000-year interval.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "05_what_redating_does_to_a_record.pdf",
+    "png": "05_what_redating_does_to_a_record.png"
   },
-  "06_shape_outcomes": {
-    "title": "Shape effects at matched overall chronology error",
-    "caption": "Matched-magnitude shape effects at level 2. Rows show linear, nonlinear and independent systems; columns show retained X-to-Y arrows, retained Y-to-X arrows and any unresolved evidence. Only X-to-Y is physically present in the coupled systems; neither direction is present in the independent system. An unresolved link can coexist with a retained arrow, so columns do not form mutually exclusive categories. Large points are equal-weight means across history blocks, small points are the block proportions, and bars span their range, not a confidence interval. Aligned J averages the A-A and B-B placements within each block before comparing histories. Methods retain their specified decision rules; CCM-LS includes the lag screen. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "paper",
-    "pdf": "06_shape_outcomes.pdf",
-    "png": "06_shape_outcomes.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "06_how_far_records_drift_apart": {
+    "title": "The two panels show how far apart X and Y date samples from the same year and how often that gap exceeds the causal lag.",
+    "caption": "The two panels show how far apart X and Y date samples from the same year and how often that gap exceeds the causal lag. Rows give the shape of uncertainty in X and Y. Localized A and B place three intervals of jitter at different ages. Panel (a) shows the root-mean-square (RMS) difference between assigned ages. With independent age errors of 20 years RMS per record, the expected gap is √(20² + 20²) ≈ 28.3 years (dashed line). Panel (b) shows the percentage of the 29–1 kyr BP interval for which the absolute age gap is greater than 20 years, the true X-to-Y lag in the coupled systems. We calculate this percentage for each paired chronology draw and average over draws and runs. The three simulated systems share these dates, so each draw counts once.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "06_how_far_records_drift_apart.pdf",
+    "png": "06_how_far_records_drift_apart.png"
   },
-  "07_all_pair_states": {
-    "title": "All pairings and decision components",
-    "caption": "Complete decision components for the accurate reference and all eleven level-2 pairings. Cell labels are percentages, rounded only for display; underlying tables retain exact counts and fractions. A/B denote the two J-envelope placements. X-to-Y and Y-to-X columns count retained arrows independently of unresolved evidence. Unresolved counts any unresolved link; unavailable counts inputs without a complete usable decision. Exact recovery requires only X-to-Y in coupled systems, neither direction in independent systems, and no unresolved or unavailable decision. The columns overlap and must not be summed. Blue intensity represents the numerical fraction, not desirability. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "supplement",
-    "pdf": "07_all_pair_states.pdf",
-    "png": "07_all_pair_states.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "07_shape_recovery": {
+    "title": "Each cell counts how often a method recovered exactly the simulated relationship between X and Y.",
+    "caption": "Each cell counts how often a method recovered exactly the simulated relationship between X and Y. Read each cell as exact recoveries divided by all cases requested for that method, row and simulated system. All three panels use the same color scale from blue (0% exact recovery) through light gray (50%) to red (100%). In (a) and (b), only X → Y is correct. In (c), the two records are independent, so neither arrow should appear. A fit failure or any unresolved link keeps the case in the denominator and out of the numerator. For example, with constant dating uncertainty in (a), PCMCI+ detects X → Y in 30/30 cases and recovers the exact graph in 8/30. Accurate dates give one case per run. The last row combines the A/A and B/B window placements. The comparison uses 3 independent runs of each system and 10 chronology draws per run and X/Y shape pair. Each perturbed record has a 20-year RMS age-error target.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "07_shape_recovery.pdf",
+    "png": "07_shape_recovery.png"
   },
-  "08_native_score_changes": {
-    "title": "Within-method native-score changes",
-    "caption": "Native-score changes at level 2, each relative to the same history/system's accurate-age reference. Points and bars show medians and interquartile ranges across finite paired member changes, not confidence intervals. Both component scores must be successful and finite; nonsignificant but successful scores remain included. A grey cross at zero indicates no usable score changes, not a zero effect. A/B placements are pooled within each labeled J family. Score magnitudes and panel scales differ across methods and must not be compared as common physical causal strengths. CCM shows the original Tp=0 reconstruction rho, not the maximum lagged skill or a screened score. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "supplement",
-    "pdf": "08_native_score_changes.pdf",
-    "png": "08_native_score_changes.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "08_experiment_workflow": {
+    "title": "Changing the dates repeatedly tests how often each method recovers the known relationship.",
+    "caption": "Changing the dates repeatedly tests how often each method recovers the known relationship. Each of the 3 runs generates X and Y anew. Within a run number, the systems share the same background fluctuations. A draw assigns a full set of dates to each record by adding one smooth error curve directly to its true ages. X and Y use independent curves with a target root-mean-square error of 20 years per record. X draw 1 is paired with Y draw 1, and so on through draw 10. The same dates are reused across systems for a given run and shape pair. C, L, E and J denote constant, linear, exponential and localized shapes of uncertainty. A and B place the localized intervals at different ages. Figure 07 pools JA/JA and JB/JB. A case counts as exact recovery only if both directions match the known system and the method reports neither an unresolved link nor a failed fit.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "08_experiment_workflow.pdf",
+    "png": "08_experiment_workflow.png"
   },
-  "09_ccm_stages": {
-    "title": "Raw CCM and CCM-LS decisions",
-    "caption": "CCM decision stages at level 2. Each pair has a hatched raw Tp=0 bar on the left and a solid CCM-LS bar on the right. Raw significance is determined by the existing cut-and-swap surrogate test. The lag screen can retain, reject or leave unresolved a raw significant arrow; it cannot upgrade a raw nonsignificant arrow. Unavailable includes failed or missing usable directional decisions. Fractions sum to 100% within each requested-direction bar. A/B specify J-envelope locations, not shared age errors. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "supplement",
-    "pdf": "09_ccm_stages.pdf",
-    "png": "09_ccm_stages.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "09_how_three_simulation_runs_are_generated": {
+    "title": "Each simulation run draws new background fluctuations for the same linear system.",
+    "caption": "Each simulation run draws new background fluctuations for the same linear system. Each column follows one run over the same 15.5–14.5 kyr BP interval on its true chronology. The upper row shows the random amount added to X and to Y at each 20-year step. These independent Gaussian innovations have mean zero and fixed standard deviations of 0.888 for X and 0.710 for Y. The seeds for the columns, from left to right, are 20261009, 20261301, 20261302. Each plotted innovation is recovered from the saved record by subtracting its known memory and forcing terms. The lower row shows the resulting X and Y values. Within each column, this one pair of simulated records supplies the values for all 10 chronology draws per shape pair. Figure 10 follows those date draws in the first run.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "09_how_three_simulation_runs_are_generated.pdf",
+    "png": "09_how_three_simulation_runs_are_generated.png"
   },
-  "10_ccm_lag_profiles": {
-    "title": "Fixed-case CCM lag profiles",
-    "caption": "Saved CCM lag profiles for fixed history 0, member 0 and level 2, plus accurate references. The same C-C, J A-A and J A-B cases are used in the record examples; selection does not depend on recovery or peak shape. Each line is the native mean across paired random reference libraries at each common-anchor target shift. X-to-Y denotes reconstruction of X from Y's embedding. Negative interior peaks are temporally compatible with that direction; the full CCM-LS rule additionally considers library-wise peak classifications and original significance. A curve maximum is neither the reported native Tp=0 score nor an estimate guaranteed to equal the imposed 20-year physical delay. Missing saved profiles: 0; blank lines are not replaced by other cases. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "checks",
-    "pdf": "10_ccm_lag_profiles.pdf",
-    "png": "10_ccm_lag_profiles.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
-  },
-  "11_paired_arrangements": {
-    "title": "Paired arrangement contrasts: exact graph recovery",
-    "caption": "Paired arrangement contrasts at level 2, using exact graph recovery. Top row: mean(A-A, B-B) minus mean(A-B, B-A), where A/B are positions of the same J envelope. Bottom row: mean(C-A, C-B) minus mean(A-C, B-C), with the physical X-to-Y direction held fixed. Each point is a contrast within one history/chronology block; the short horizontal line is their arithmetic mean. Positive values favor the first listed arrangement for this metric; an increase in unresolved or false-direction evidence is not an improvement. No confidence interval or member-independent significance test is implied. X and Y have different memories and signal composition, so assignment differences do not isolate a universal causal-role effect. Exact graph recovery requires the known directed graph and no unresolved or failed decision. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "paper",
-    "pdf": "11_paired_arrangements.pdf",
-    "png": "11_paired_arrangements.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
-  },
-  "12_x_to_y_contrasts": {
-    "title": "Paired arrangement contrasts: x \u2192 y retained",
-    "caption": "Paired arrangement contrasts at level 2, using x \u2192 y retained. Top row: mean(A-A, B-B) minus mean(A-B, B-A), where A/B are positions of the same J envelope. Bottom row: mean(C-A, C-B) minus mean(A-C, B-C), with the physical X-to-Y direction held fixed. Each point is a contrast within one history/chronology block; the short horizontal line is their arithmetic mean. Positive values favor the first listed arrangement for this metric; an increase in unresolved or false-direction evidence is not an improvement. No confidence interval or member-independent significance test is implied. X and Y have different memories and signal composition, so assignment differences do not isolate a universal causal-role effect. Exact graph recovery requires the known directed graph and no unresolved or failed decision. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "supplement",
-    "pdf": "12_x_to_y_contrasts.pdf",
-    "png": "12_x_to_y_contrasts.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
-  },
-  "13_y_to_x_contrasts": {
-    "title": "Paired arrangement contrasts: y \u2192 x retained",
-    "caption": "Paired arrangement contrasts at level 2, using y \u2192 x retained. Top row: mean(A-A, B-B) minus mean(A-B, B-A), where A/B are positions of the same J envelope. Bottom row: mean(C-A, C-B) minus mean(A-C, B-C), with the physical X-to-Y direction held fixed. Each point is a contrast within one history/chronology block; the short horizontal line is their arithmetic mean. Positive values favor the first listed arrangement for this metric; an increase in unresolved or false-direction evidence is not an improvement. No confidence interval or member-independent significance test is implied. X and Y have different memories and signal composition, so assignment differences do not isolate a universal causal-role effect. Exact graph recovery requires the known directed graph and no unresolved or failed decision. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "supplement",
-    "pdf": "13_y_to_x_contrasts.pdf",
-    "png": "13_y_to_x_contrasts.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
-  },
-  "14_unresolved_contrasts": {
-    "title": "Paired arrangement contrasts: unresolved evidence",
-    "caption": "Paired arrangement contrasts at level 2, using unresolved evidence. Top row: mean(A-A, B-B) minus mean(A-B, B-A), where A/B are positions of the same J envelope. Bottom row: mean(C-A, C-B) minus mean(A-C, B-C), with the physical X-to-Y direction held fixed. Each point is a contrast within one history/chronology block; the short horizontal line is their arithmetic mean. Positive values favor the first listed arrangement for this metric; an increase in unresolved or false-direction evidence is not an improvement. No confidence interval or member-independent significance test is implied. X and Y have different memories and signal composition, so assignment differences do not isolate a universal causal-role effect. Exact graph recovery requires the known directed graph and no unresolved or failed decision. Target chronology-error RMS is 20 years; these are population targets, not exact errors of each member. Each uncertain condition at a given level contains 3 simulation-history/chronology-center blocks and 10 requested members per block. Accurate-age references contain one input per history and system. Member repetitions share their history and observed center. Proportions use requested inputs, including failures; they are descriptive frequencies, not calibrated probabilities of causal correctness. Source tables: data/processed/02_check_causal_pipeline/matched_shapes.",
-    "tier": "supplement",
-    "pdf": "14_unresolved_contrasts.pdf",
-    "png": "14_unresolved_contrasts.png",
-    "figure_directory": "figures/02_check_causal_pipeline"
+  "10_how_ten_chronology_draws_are_generated": {
+    "title": "Each chronology draw gives the same simulated X and Y values a new pair of age scales.",
+    "caption": "Each chronology draw gives the same simulated X and Y values a new pair of age scales. The example uses run 1 of the linear X → Y system and the L/L shape pair. In (a), the linear shape sets the standard deviation of proposed age shifts at each age. For each record, draw a smooth Gaussian curve with unit standard deviation and multiply by the local standard deviation in (a). Panel (b) shows the resulting shifts for one paired draw. Add each shift directly to the true age. Positive shifts assign older ages. Keep each whole chronology that preserves sample order and covers 29–1 kyr BP. The dotted lines in (a) and (b) mark the sample examined in (c). In draw 1, a sample truly 20,000 years old is assigned 20,018 yr BP in X and 19,979 yr BP in Y. In (c), each row pairs the same numbered accepted X and Y draws. Each complete row supplies one full pair of time series for causal analysis. All 10 requested pairs are shown.",
+    "source_directory": "data/processed/02_check_causal_pipeline/shape_comparison",
+    "pdf": "10_how_ten_chronology_draws_are_generated.pdf",
+    "png": "10_how_ten_chronology_draws_are_generated.png"
   }
 }

@@ -1,0 +1,19 @@
+# Figure captions
+
+PDFs contain the plots. PNGs include the captions below.
+
+## 00_exact_recovery_along_memory_sweeps
+
+With constant uncertainty, linear X → Y recovery is 30/30 at reference memory, 29/30 with the shortest X memory, 2/30 with the shortest Y memory and 8/30 when both are shortest. An analysis counts when X → Y is the only detected arrow and neither direction has unresolved or failed evidence. In the last column each tick gives X memory followed by Y memory. The rightmost points in all columns reuse the same reference. Lines join tested settings and concentric symbols show coincident values. Each system has 3 independent runs. C/C assigns constant uncertainty to both records. JA/JA assigns localized uncertainty to the same three intervals in both. Each targets 20 years RMS per record with independently drawn X and Y dates. Each re-dated curve uses 10 draws per run and setting. In the independent control the empty graph was recovered for 812/819 inputs across all memory settings and dating conditions. The lowest recovery was 27/30 at X/Y memory 50/20 years with C/C.
+
+## 01_forward_reconstruction_and_reverse_timing
+
+In the linear system under C/C, shortening Y memory from 200 to 20 years changes forward CCM skill from 0.67 to 0.86 and unresolved reverse tests from 0/30 to 28/30. In the upper row, ρ is the zero-lag correlation between X and its reconstruction from the observed states of Y. The mean includes every finite, successful score, including scores below the surrogate-test threshold. In the lower row, the denominator is all requested analyses. A reverse test is unresolved if its raw evidence passes the surrogate test and the lag scan cannot classify its timing. For each input, a stable future peak in the reverse test (mean curve and at least 90% of the sampled-library peaks) excludes Y → X. The plotted percentage counts unresolved inputs. Each system has 3 independent runs. C/C assigns constant uncertainty to both records. JA/JA assigns localized uncertainty to the same three intervals in both. Each targets 20 years RMS per record with independently drawn X and Y dates. Each re-dated curve uses 10 draws per run and setting.
+
+## 02_redating_within_each_run_as_y_memory_changes
+
+Re-dating is compared against the accurate-date decision within each run as Y memory changes. X memory stays at 500 years. In each panel the black circle records one decision on accurate dates, so it is either 0% or 100%. The two colored curves give the percentage of re-datings of those same climate values that recover X → Y alone. A colored point below an accurate 100% indicates losses. A colored point above an accurate 0% indicates that some re-datings recovered the direction. The runs use different background fluctuations. Within a run, memory settings share the standardized disturbances and the assigned dates. Each system has 3 independent runs. C/C assigns constant uncertainty to both records. JA/JA assigns localized uncertainty to the same three intervals in both. Each targets 20 years RMS per record with independently drawn X and Y dates. Each re-dated curve uses 10 draws per run and setting.
+
+## 03_run2_individual_redating_draws
+
+The curves show how often CCM-LS recovers X → Y alone as Y memory changes. X memory is fixed at 500 years. At each Y memory, the black circle shows the single decision on accurate dates. Each colored marker gives the percentage of the 10 re-datings of that same simulated record pair that recover X → Y with the reverse direction excluded. Both records have constant uncertainty (C/C) or localized uncertainty in the same intervals (JA/JA), targeting 20 years RMS per record. The bars span the pointwise 95% Wilson intervals for repeated re-dating. When every draw recovers the graph, the marker is at 100% and the bar extends downward. When none does, it extends upward from 0%.

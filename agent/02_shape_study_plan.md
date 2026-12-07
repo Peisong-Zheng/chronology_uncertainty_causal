@@ -1,4 +1,6 @@
-# Bivariate chronology shape study
+# Historical two-stage chronology shape study
+
+The main 02 revision now uses the [single-stage experiment](02_one_step_plan.md). This specification records the earlier pilot and the deferred 02_3 design.
 
 Implementation decision: 23 November 2026. The user authorized rebuilding the
 bivariate main comparison and its magnitude experiment, including C-J versus
@@ -160,28 +162,11 @@ archives are written. Completed cases include explicit estimator failures; no
 selective retries of unfavorable evidence. Interrupted uncommitted cases may
 resume with matching scientific settings, packages, inputs and implementation.
 
-## Figure roles and ordering
+## Reading order of the figures
 
-Every figure has panel labels, a plot-only PDF and a PNG with its English caption
-below the plot. Keep informative axes, legends and numeric heatmap cells. Place
-long explanations in captions rather than text boxes inside result panels.
+The main comparison first shows what is dated and where the two records carry uncertainty. Figures 06–08 then address shape, overlap and assignment separately. Later figures explain which decisions contributed, how results vary across histories and how timing enters CCM. The magnitude study first shows how the actual dated inputs change with the target, then counts the available causal fits at each level. Its response curves require completed evidence for the requested levels.
 
-These are manuscript roles, not physical directories. The numbered inventory
-and detailed interpretations are in [the figure notes](figure_notes/README.md).
-
-| Role | Main comparison | Magnitude experiment |
-|---|---|---|
-| Paper | Shape-specific directional/undecided outcomes including accurate references; paired overlap and assignment contrasts. | Recovery versus target RMS with accurate references; overlap/assignment responses across magnitudes. |
-| Supplement | Envelope and J-placement design; all 11 conditions; within-method score changes; raw CCM versus CCM-LS; directional contrast components. | Forward/reverse/unresolved/failed components; native-score and screening details; directional contrast responses. |
-| Check | Achieved RMS and acceptance; center/member errors; source versus resampled values; zero-error identity; predefined CCM lag examples. | The same preparation diagnostics across all levels and fixed examples. |
-
-Captions state denominators, history/member dependence, contrast signs and the
-distinction between target and achieved RMS. The same pair/history data remain
-available for every tier. Figure membership is chosen by scientific purpose,
-not whether the result looks favorable. Caption catalogues and auxiliary files
-are saved in `agent/figure_notes/<script_stem>/`; figure directories contain only
-PDF/PNG pairs. Numbering follows design, calibration, realized inputs, outcomes
-and paired contrasts, independent of manuscript role.
+Every experiment exports numbered plot-only PDFs and captioned PNGs to its own figure directory. Captions, component counts, the reading guide and the earlier figure audit are in [the figure notes](figure_notes/README.md). The [pre-revision archive](../data/archives/shape_figures_before_reader_revision_20261203T174337790259Z/README.md) retains the earlier figure sequence and role proposals.
 
 ## Verification and preservation
 
@@ -201,10 +186,7 @@ redesign does not change their original scientific outputs.
 
 The main 999-input pilot completed with 3996 method results and 7992 successful
 directional rows, with no failed or pending method cases. Fitting took 2930.27 s
-using 32 workers; minimum sampled available memory was 2.486 GiB. The 15 figure
-pairs comprise two paper figures, seven supplements and six checks. Their
-English captions are also retained in
-[the maintained catalogue](figure_review/09_shape_study.md).
+using 32 workers; minimum sampled available memory was 2.486 GiB. The initial run exported 15 figure pairs. Its [original figure catalogue](../data/archives/shape_figures_before_reader_revision_20261203T174337790259Z/agent/figure_review/09_shape_study.md) records that version.
 See [the results](02_shape_study_results.md) for the three planned contrasts.
 
 All 3969 magnitude-study inputs passed preparation checks. Its 999 main cases

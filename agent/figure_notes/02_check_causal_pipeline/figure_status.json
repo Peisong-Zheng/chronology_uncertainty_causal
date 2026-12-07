@@ -1,17 +1,13 @@
 {
-  "03_chronology_layers": "complete",
-  "04_fixed_input_examples": "complete",
-  "01_calibration_validation": "complete",
-  "00_shape_design": "complete",
-  "02_chronology_magnitude_acceptance": "complete",
-  "05_pair_mismatch": "complete",
-  "10_ccm_lag_profiles": "complete",
-  "06_shape_outcomes": "complete",
-  "11_paired_arrangements": "complete",
-  "07_all_pair_states": "complete",
-  "08_native_score_changes": "complete",
-  "09_ccm_stages": "complete",
-  "12_x_to_y_contrasts": "complete",
-  "13_y_to_x_contrasts": "complete",
-  "14_unresolved_contrasts": "complete"
+  "00_model_truth": "complete",
+  "01_where_dating_error_falls": "complete",
+  "02_which_records_are_paired": "complete",
+  "03_are_shapes_matched": "complete",
+  "04_direct_age_offsets": "complete",
+  "05_what_redating_does_to_a_record": "complete",
+  "06_how_far_records_drift_apart": "complete",
+  "07_shape_recovery": "complete",
+  "08_experiment_workflow": "complete",
+  "09_how_three_simulation_runs_are_generated": "complete",
+  "10_how_ten_chronology_draws_are_generated": "complete"
 }

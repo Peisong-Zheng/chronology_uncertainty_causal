@@ -1,13 +1,3 @@
-case_id,input_path,available
-h0_linear_accurate,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_linear_accurate.csv,True
-h0_linear_l2_CC_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_linear_l2_CC_m00.csv,True
-h0_linear_l2_JAJA_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_linear_l2_JAJA_m00.csv,True
-h0_linear_l2_JAJB_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_linear_l2_JAJB_m00.csv,True
-h0_nonlinear_accurate,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_nonlinear_accurate.csv,True
-h0_nonlinear_l2_CC_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_nonlinear_l2_CC_m00.csv,True
-h0_nonlinear_l2_JAJA_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_nonlinear_l2_JAJA_m00.csv,True
-h0_nonlinear_l2_JAJB_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_nonlinear_l2_JAJB_m00.csv,True
-h0_independent_accurate,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_independent_accurate.csv,True
-h0_independent_l2_CC_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_independent_l2_CC_m00.csv,True
-h0_independent_l2_JAJA_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_independent_l2_JAJA_m00.csv,True
-h0_independent_l2_JAJB_m00,D:\VScode\chronology_uncertainty_causal\data\processed\02_check_causal_pipeline\matched_shapes\inputs\h0_independent_l2_JAJB_m00.csv,True
+history,record,level,shape,target_rms_years,signal_path,package_path,requested_members,accepted_members
+0,x,2,C,20.0,generated/h0_linear.csv,chronologies/h0_x_l2_C.npz,10,10
+0,y,2,C,20.0,generated/h0_linear.csv,chronologies/h0_y_l2_C.npz,10,10

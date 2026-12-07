@@ -1,0 +1,17 @@
+history,record,level,target_rms_years,shape,member,candidate_index,available,package_path
+0,x,4,80.0,C,0,0,True,levels/level_4/chronologies/h0_x_l4_C.npz
+0,x,3,40.0,C,0,0,True,levels/level_3/chronologies/h0_x_l3_C.npz
+0,x,2,20.0,C,0,0,True,levels/level_2/chronologies/h0_x_l2_C.npz
+0,x,1,10.0,C,0,0,True,levels/level_1/chronologies/h0_x_l1_C.npz
+0,x,4,80.0,L,0,0,True,levels/level_4/chronologies/h0_x_l4_L.npz
+0,x,3,40.0,L,0,0,True,levels/level_3/chronologies/h0_x_l3_L.npz
+0,x,2,20.0,L,0,0,True,levels/level_2/chronologies/h0_x_l2_L.npz
+0,x,1,10.0,L,0,0,True,levels/level_1/chronologies/h0_x_l1_L.npz
+0,x,4,80.0,E,0,0,True,levels/level_4/chronologies/h0_x_l4_E.npz
+0,x,3,40.0,E,0,0,True,levels/level_3/chronologies/h0_x_l3_E.npz
+0,x,2,20.0,E,0,0,True,levels/level_2/chronologies/h0_x_l2_E.npz
+0,x,1,10.0,E,0,0,True,levels/level_1/chronologies/h0_x_l1_E.npz
+0,x,4,80.0,JA,0,0,True,levels/level_4/chronologies/h0_x_l4_JA.npz
+0,x,3,40.0,JA,0,0,True,levels/level_3/chronologies/h0_x_l3_JA.npz
+0,x,2,20.0,JA,0,0,True,levels/level_2/chronologies/h0_x_l2_JA.npz
+0,x,1,10.0,JA,0,0,True,levels/level_1/chronologies/h0_x_l1_JA.npz

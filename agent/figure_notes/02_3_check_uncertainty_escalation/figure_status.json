@@ -1,8 +1,9 @@
 {
-  "03_chronology_layers": "complete",
-  "04_fixed_input_examples": "complete",
-  "01_calibration_validation": "complete",
-  "00_shape_design": "complete",
-  "02_chronology_magnitude_acceptance": "complete",
-  "05_pair_mismatch": "complete"
+  "00_shapes_across_levels": "complete",
+  "01_measured_age_errors": "complete",
+  "02_direct_age_shifts": "complete",
+  "03_fit_availability": "complete",
+  "04_linear_shape_response": "complete",
+  "05_nonlinear_shape_response": "complete",
+  "06_independent_shape_response": "complete"
 }
