@@ -2,7 +2,8 @@
 numpy==1.26.4
 scipy==1.15.3
 pandas==2.2.3
-matplotlib==3.10.0
+# Matplotlib and the PDF/PNG tools used when an experiment updates an article figure.
+-r ../Manuscript/requirements-figures.txt
 scikit-learn==1.6.1
 threadpoolctl==3.7.0
 statsmodels==0.14.5

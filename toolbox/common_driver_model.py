@@ -152,3 +152,42 @@ def plot_date_assignments(assignments, data_dir, figure_dir, notes_dir, *, bound
                "draw both systems and every applicable assignment use the same curve for a given record.")
     export_figure(fig, [design, shifts], figure_dir, "01_which_records_are_redated",
                   title, caption, data_dir, notes_dir)
+
+
+def plot_common_driver_networks(settings, data_dir, figure_dir, notes_dir):
+    """Show the two prescribed networks side by side for the manuscript."""
+    import matplotlib.pyplot as plt
+    from toolbox.shape_figure_export import export_figure
+
+    fig, axes = plt.subplots(1, 2, figsize=(9.4, 2.25))
+    fig.subplots_adjust(left=.05, right=.99, bottom=.05, top=.94, wspace=.12)
+    positions = {"z": (.5, .83), "x": (.20, .19), "y": (.80, .19)}
+    delay = 1000 * settings["dt_kyr"]
+    for graph, structure in zip(axes, STRUCTURES, strict=True):
+        graph.set(xlim=(0, 1), ylim=(0, 1))
+        graph.set_axis_off()
+        # Each edge carries its source, target, label position and long-run gain.
+        edges = [("z", "x", (.24, .53), settings["common_gain"]),
+                 ("z", "y", (.76, .53), settings["common_gain"])]
+        if structure == "common_driver_plus_direct":
+            edges.append(("x", "y", (.50, .32), settings["direct_gain"]))
+        else:
+            graph.text(.50, .19, "No direct X–Y link", ha="center", va="center", fontsize=10)
+        for source, target, (x, y), gain in edges:
+            color = "#555555" if source == "z" else "#0072B2"
+            graph.annotate("", xy=positions[target], xytext=positions[source],
+                           arrowprops={"arrowstyle": "-|>", "color": color, "lw": 1.9,
+                                       "shrinkA": 16, "shrinkB": 16, "mutation_scale": 12})
+            separator = "\n" if source == "z" else ", "
+            graph.text(x, y, f"K = {gain:g}{separator}{delay:g} yr", color=color,
+                       ha="center", va="center", fontsize=9)
+        for name, (x, y) in positions.items():
+            graph.scatter(x, y, s=800, facecolor="white", edgecolor="#333333", lw=1.4, zorder=3)
+            graph.text(x, y, name.upper(), fontsize=13, fontweight="bold", ha="center", va="center")
+
+    title = "Both networks share a forcing from Z, and only the second has a direct X → Y link."
+    caption = (f"{title} In (a), Z drives both X and Y. In (b), Y also receives input from X. "
+               f"Each arrow acts after one model step ({delay:g} years). K gives the equilibrium "
+               "response along that link to a sustained unit input with the other input held fixed.")
+    return export_figure(fig, axes, figure_dir, "04_common_driver_networks",
+                         title, caption, data_dir, notes_dir)

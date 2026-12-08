@@ -1,5 +1,7 @@
 # Chronology uncertainty and causal inference
 
+The [paper figure script](make_figures.py) assembles the article graphics in [figures/make_figures](figures/make_figures/). When an experiment re-exports a figure used in the article, the [synchronization script](sync_manuscript_figures.py) refreshes its manuscript PDF. See the [manuscript build instructions](Manuscript/README.md#rebuilding-the-article-figures).
+
 The active experiment asks how the **shape of uncertainty** affects causal inference when the overall age error is comparable. Here, the shape of uncertainty means how the size of the possible age error varies along a record, from younger to older samples. The experiment tests where the uncertainty concentrates, whether the reliably dated intervals overlap in X and Y, and which record has the localized uncertainty.
 
 The main comparison and the sensitivity tests below compare accurately dated records with records re-dated at a target of 20 years RMS per record. The magnitude comparison varies that target. [Design](agent/02_one_step_plan.md) · [Results](agent/02_one_step_results.md) · [Figure guide](agent/02_one_step_figures.md) · [System equations](SYSTEM_DESIGN.md)

@@ -1,5 +1,6 @@
 """Shared exports for the two matched-chronology experiments."""
 
+from io import BytesIO
 import json
 import string
 from pathlib import Path
@@ -8,6 +9,7 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
 
+from sync_manuscript_figures import sync_after_export, write_changed
 from toolbox.plotting import _save_captioned_png
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,7 +57,9 @@ def export_figure(fig, axes, output_dir, stem, title, caption, data_dir, metadat
              "pdf": f"{stem}.pdf", "png": f"{stem}.png"}
     try:
         with mpl.rc_context({"pdf.fonttype": 42, "ps.fonttype": 42}):
-            fig.savefig(output / entry["pdf"], bbox_inches="tight", pad_inches=.15, facecolor="white")
+            buffer = BytesIO()
+            fig.savefig(buffer, format="pdf", bbox_inches="tight", pad_inches=.15, facecolor="white")
+            write_changed(output / entry["pdf"], buffer.getvalue())
         _save_captioned_png(fig, output / entry["png"], entry)
     finally:
         plt.close(fig)
@@ -63,5 +67,6 @@ def export_figure(fig, axes, output_dir, stem, title, caption, data_dir, metadat
     entries = json.loads(catalog.read_text(encoding="utf-8")) if catalog.is_file() else {}
     entries[stem] = entry
     write_catalog(notes, entries)
+    sync_after_export(output / entry["pdf"])
     return stem
 

@@ -6,7 +6,7 @@ The figures are numbered in the order used in the [manuscript](main.pdf). Each l
 
 | Figure | Original project plot | What the figure contributes |
 | --- | --- | --- |
-| [1](figures/f01.pdf) | [Bivariate systems, 00](../figures/02_check_causal_pipeline/00_model_truth.pdf) and [Common driver, 00](../figures/03_check_common_driver/00_system_design.pdf) | Panels (a–c) show the known links in three bivariate systems. Panels (d–f) give the equilibrium response of Y to a held value of X. Panels (g,h) introduce the common driver with and without a direct X-to-Y influence, and (i,j) show accurately dated example records. |
+| [1](figures/f01.pdf) | [Bivariate systems, 00](../figures/02_check_causal_pipeline/00_model_truth.pdf) and [Common-driver networks, 04](../figures/03_check_common_driver/04_common_driver_networks.pdf) | Each of (a–c) pairs one bivariate system with its equilibrium response curve. The networks in (g,h) share a common driver, and only (h) includes a direct X-to-Y influence. |
 | [2](figures/f02.pdf) | [Bivariate main study, 01](../figures/02_check_causal_pipeline/01_where_dating_error_falls.pdf) and [Bivariate main study, 06](../figures/02_check_causal_pipeline/06_how_far_records_drift_apart.pdf) | The four shapes and two localized placements appear above the inter-record RMS age difference and fraction of the interval displaced by more than the planted 20-year lag. |
 | [3](figures/f03.pdf) | [Bivariate main study, 07](../figures/02_check_causal_pipeline/07_shape_recovery.pdf) | Counts exact recovery under matching X/Y shapes in the linear, saturating and independent systems. Accurate dates provide the reference for each system. |
 | [4](figures/f04.pdf) | [Localized uncertainty in the driver or response, 01](../figures/02_10_check_jitter_assignment/01_record_assignment.pdf) | Counts inferred reverse arrows when localized uncertainty falls on X versus Y. The other record has constant uncertainty, and both record targets stay fixed. |
@@ -31,12 +31,12 @@ The figures are numbered in the order used in the [manuscript](main.pdf). Each l
 
 ## Figure preparation and verification
 
-The [figure script](make_figures.py) reads the clean PDFs linked above. Source order in each row is top to bottom. Figure 1 gives both source plates the same width. Figure 2 centers both plates at their original widths and places the shape profiles above the inter-record age differences. Figure 2(e,f) correspond to panels (a,b) in the second source.
+The [figure script](../make_figures.py) reads the clean PDFs linked above. Source order in each row is top to bottom. Figure 1 gives both source plates the same width. The separate [03 check figure](../figures/03_check_common_driver/00_system_design.pdf) includes the simulated time series. Figure 2 centers its two plates at their original widths and places the shape profiles above the inter-record age differences. Figure 2(e,f) correspond to panels (a,b) in the second source.
 
-The script checks for a single source page and consecutive panel letters, then writes the parenthesized manuscript labels into the vector artwork. It updates the SHA-256 digests below when building to the manuscript directory.
+The script checks the source labels and writes the manuscript labels into the vector artwork. In Figure 1, each bivariate column has one label at its top and the common-driver networks retain (g,h). Canonical PDFs and captioned PNGs are in [the project figure directory](../figures/make_figures/). The [synchronization script](../sync_manuscript_figures.py) publishes the PDFs to the article and maintains the SHA-256 digests below.
 
 ~~~text
-f01.pdf  9f9ea3280c0bae2556cc03608b267b0168682b8785654216d7224fc1cc91efd4
+f01.pdf  b31d1ce19f59c5dce2fb4afe6816e244ce4be0d25cf3c96f27eedbded8bc7eef
 f02.pdf  ce83b85483702bdcccf98940d19824d2057f6543df81aec260e5c4809ab4e31c
 f03.pdf  066d805c6123d742c2080f2fd124cbaf81804288cf4ffb8a71a880b990fdd60d
 f04.pdf  c3c97702e8864d1e45c9535364a88c2b32203e27f8b1a5e03001f478d0d3d68c

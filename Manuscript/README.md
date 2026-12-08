@@ -4,7 +4,7 @@
 
 ## Editorial status
 
-The target is a regular Research Article in *Nonlinear Processes in Geophysics*. This is an internal working file for the authors, dated 7 December 2026. The scientific prose and interpretations originate in the earlier AI-generated draft. NPG allows assistive language editing and prohibits generating the manuscript text or interpretation with AI. Authors preparing a submission should return to the source results, develop their interpretation and write the submission text, including its abstract, captions and portal summary. The layout, vector figures, numbered evidence and bibliography are available here for that work. [NPG AI policy](https://www.nonlinear-processes-in-geophysics.net/policies/ai_policy.html)
+The target is a regular Research Article in *Nonlinear Processes in Geophysics*. This internal working draft for the authors was revised on 8 December 2026. The scientific prose and interpretations originate in an AI-generated draft. NPG allows assistive language editing and prohibits generating the manuscript text or interpretation with AI. Authors preparing a submission should return to the source results, develop their interpretation and write the submission text, including its abstract, captions and portal summary. The layout, vector figures, numbered evidence and bibliography are available here for that work. [NPG AI policy](https://www.nonlinear-processes-in-geophysics.net/policies/ai_policy.html)
 
 Lohmann et al. supply the editorial precedent for introducing the known system before assessing recovery, distinguishing different types of link decisions and placing specialist checks in article appendices. Our study assesses how redating changes the inferred relationship on otherwise identical records. Its independent controls, comparison of dating shapes and test of the common driver's dates remain the basis for the paper. [Reference article](https://npg.copernicus.org/articles/33/313/2026/) · [Section and evidence map](../agent/npg_lohmann_editorial_map.md)
 
@@ -23,14 +23,18 @@ Figure 1 introduces the three bivariate systems and then shows the two common-dr
 
 ## Rebuilding the article figures
 
-Run the following from the project root in PowerShell. The first command installs the figure dependencies in the project environment. The second builds all eight main and nine appendix figures from the existing experiment PDFs.
+Run the following from the project root in PowerShell. The first command installs the figure dependencies in the project environment. The second builds all eight main and nine appendix figures from the existing experiment PDFs and publishes them to the article.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r Manuscript/requirements-figures.txt
-.\.venv\Scripts\python.exe Manuscript/make_figures.py
+.\.venv\Scripts\python.exe make_figures.py
 ```
 
-For a single revision, append `--only f01 f02` to rebuild Figures 1 and 2, or pass one ID. The `FIGURES` table at the top of the [script](make_figures.py) lists each source in reading order. For a figure assembled from multiple sources, `stack_pages` places the complete vector pages, and `relabel_panels` assigns consecutive letters across them. The default output directory is [figures](figures/). Use `--output-dir` to preview a revision elsewhere. To see the changes in the article PDF, follow the [LaTeX build instructions](tex/README.md).
+The `FIGURES` table in the [root figure script](../make_figures.py) lists input PDFs in reading order. The script writes a clean PDF and a PNG with a short reading caption for every figure to [the project figure directory](../figures/make_figures/). It publishes an identical copy of each PDF to [the LaTeX figures directory](figures/). Append `--only f01 f02` to build selected figures, or `--output-dir` with a separate preview directory to try a layout locally.
+
+Exporting a mapped PDF from an experiment triggers the [synchronization script](../sync_manuscript_figures.py). For example, exporting the shape-recovery heatmap from 02 rebuilds Figure 3, while exporting either plate of Figure 2 rebuilds their composite. On a fresh workspace a composite waits for all its sources. For Figure 1, the 03 script provides a dedicated [network diagram](../figures/03_check_common_driver/04_common_driver_networks.pdf) alongside the [original visual check with time series](../figures/03_check_common_driver/00_system_design.pdf).
+
+Use `python sync_manuscript_figures.py` in the project environment to rebuild and synchronize after an external file replacement. Use `python sync_manuscript_figures.py --check` to compare the current inputs, PDFs, previews and recorded hashes. The manuscript includes the synchronized PDFs on its next [LaTeX build](tex/README.md).
 
 ## NPG submission requirements affecting this project
 
@@ -40,6 +44,8 @@ For a single revision, append `--only f01 f02` to rebuild Figures 1 and 2, or pa
 - The public archive accession, software and data citations and author declarations are pending. The local project already holds the case-level evidence. The authors should provide an appropriate persistent repository record and reviewer access as required and update the code and data availability statement accordingly. [NPG data policy](https://www.nonlinear-processes-in-geophysics.net/policies/data_policy.html)
 
 ## Evidence used in this draft
+
+The [Introduction reading notes and paragraph plan](../agent/introduction_evidence_map.md) document how the paleoclimate applications, chronology studies and causal-method papers support the two research questions.
 
 | Question | Saved evidence |
 | --- | --- |

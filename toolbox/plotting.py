@@ -68,8 +68,7 @@ def _caption_lines(text, draw, font, width):
 
 def _save_captioned_png(fig, path, entry, dpi=180):
     """Append an English reading caption below the untouched plot raster."""
-    from matplotlib.font_manager import FontProperties, findfont
-    from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
+    from PIL import Image
 
     buffer = BytesIO()
     fig.savefig(buffer, format="png", dpi=dpi, bbox_inches="tight", pad_inches=.13,
@@ -77,6 +76,14 @@ def _save_captioned_png(fig, path, entry, dpi=180):
     buffer.seek(0)
     with Image.open(buffer) as rendered:
         plot = rendered.convert("RGB")
+    save_captioned_raster(plot, path, entry, dpi)
+
+
+def save_captioned_raster(plot, path, entry, dpi):
+    """Write an RGB plot with its caption to a PNG path or binary stream."""
+    from matplotlib.font_manager import FontProperties, findfont
+    from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
+
     font_path = findfont(FontProperties(family="DejaVu Sans"))
     bold_path = findfont(FontProperties(family="DejaVu Sans", weight="bold"))
     body_font = ImageFont.truetype(font_path, round(10.5 * dpi / 72))
@@ -110,7 +117,7 @@ def _save_captioned_png(fig, path, entry, dpi=180):
     metadata.add_text("Title", entry["title"])
     metadata.add_text("Description", entry["caption"])
     metadata.add_text("PlotHeightPixels", str(plot.height))
-    canvas.save(path, pnginfo=metadata, dpi=(dpi, dpi))
+    canvas.save(path, format="PNG", pnginfo=metadata, dpi=(dpi, dpi))
 
 
 def add_panel_labels(axes, x=-0.10, y=1.04):

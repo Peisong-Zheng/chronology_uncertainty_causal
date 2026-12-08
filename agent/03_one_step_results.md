@@ -39,6 +39,7 @@ With no direct link, most Z-only decisions were correct under all four shapes. I
 ## How to read the design figures
 
 - [03 Figure 00](../figures/03_check_common_driver/00_system_design.png) shows the two generating networks and the corresponding records on accurate dates. Only the Y trajectory changes when the direct link is added.
+- [03 Figure 04](../figures/03_check_common_driver/04_common_driver_networks.png) shows just the networks for manuscript Figure 1. Compare the lower edge between X and Y to see which system has a direct effect.
 - [03 Figure 01](../figures/03_check_common_driver/01_which_records_are_redated.png) identifies the records that change dates and illustrates one actual chronology draw per record.
 - [03_1 Figure 00](../figures/03_1_check_driver_uncertainty_shape/00_z_uncertainty_shapes_and_realized_rms.png) shows how much date uncertainty is assigned to each age and how much the accepted Z ages moved. The pooled RMS was 20.31 years for C, 20.57 for L, 20.72 for E and 19.69 for JA. These targets apply across draws. Individual age curves have their own RMS errors and none was rescaled after generation.
 

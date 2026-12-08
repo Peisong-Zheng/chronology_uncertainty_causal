@@ -26,5 +26,12 @@
     "source_directory": "data/processed/03_check_common_driver/one_step",
     "pdf": "03_wrong_arrows_and_unresolved_decisions.pdf",
     "png": "03_wrong_arrows_and_unresolved_decisions.png"
+  },
+  "04_common_driver_networks": {
+    "title": "Both networks share a forcing from Z, and only the second has a direct X → Y link.",
+    "caption": "Both networks share a forcing from Z, and only the second has a direct X → Y link. In (a), Z drives both X and Y. In (b), Y also receives input from X. Each arrow acts after one model step (20 years). K gives the equilibrium response along that link to a sustained unit input with the other input held fixed.",
+    "source_directory": "data/processed/03_check_common_driver/one_step",
+    "pdf": "04_common_driver_networks.pdf",
+    "png": "04_common_driver_networks.png"
   }
 }

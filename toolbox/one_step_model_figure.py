@@ -48,7 +48,6 @@ def model_truth_figure(data_dir):
         if truth["edges"]:
             scheme.annotate("", xy=(.73, .56), xytext=(.27, .56),
                             arrowprops=dict(arrowstyle="-|>", color="black", lw=1.7, mutation_scale=14))
-            scheme.text(.5, .76, f"{1000 * truth['lag']:g}-year delay", ha="center", fontsize=10)
         else:
             scheme.text(.5, .56, "No X–Y link", va="center", ha="center", fontsize=10)
         scheme.text(.5, .12, rf"$c={truth['coupling']:.4g},\quad K={truth['coupling_gain']:g}$",
@@ -62,8 +61,6 @@ def model_truth_figure(data_dir):
             formula = rf"$g(X)=\tanh(2z)/{scale:.3f}$"
         response = truth["coupling_gain"] * driver
         limit = max(limit, np.max(np.abs(response)))
-        curve.axhline(0, color="#CCCCCC", lw=.8, zorder=0)
-        curve.axvline(0, color="#CCCCCC", lw=.8, zorder=0)
         curve.plot(z, response, color=TEAL if truth["edges"] else "#414141", lw=2.4)
         curve.set_title(formula if truth["edges"] else "No forced response", fontsize=12, pad=8)
         curve.set(xlim=(-3, 3), xticks=np.arange(-3, 4), xlabel=r"Held driver  $z=X/S_X$")
@@ -75,19 +72,20 @@ def model_truth_figure(data_dir):
     fig.text(.52, .042,
              r"$X_t=a_X X_{t-1}+u_t$" + "       " +
              r"$Y_t=a_Y Y_{t-1}+c\,g(X_{t-L})+v_t$" + "       " +
-             r"$K=c/(1-a_Y)$" + "       " + r"$\overline{Y}=K\,g(X)$",
+             r"$K=c/(1-a_Y)$" + "       " + rf"$\Delta t={1000 * reference['dt']:g}$ years",
              ha="center", va="center", fontsize=12)
 
     summary = "X drives Y in the linear and nonlinear systems, while the independent system has no link between X and Y."
-    caption = (f"{summary} Panels (a–c) show the prescribed links before any ages are perturbed. "
-               f"Each step spans {1000*reference['dt']:g} years. The delay L in the coupled systems is "
+    caption = (f"{summary} In each column the diagram shows the prescribed link and the curve below it "
+               "shows the long-run mean of Y when X is held at the indicated value. The horizontal axis "
+               "expresses X in units of its theoretical standard deviation. The response rises linearly "
+               "in (a), levels off for large positive or negative X in (b), and stays at zero in (c). "
+               f"The model time step Δt is {1000*reference['dt']:g} years. The delay L in the coupled systems is "
                f"{reference['lag_steps']} step{'s' if reference['lag_steps'] != 1 else ''}. "
                f"At each step X retains {100*reference['ar_x']:.1f}% of its previous value and Y retains "
                f"{100*reference['ar_y']:.1f}%, giving intrinsic memory times of "
                f"{1000*reference['x_ar_decay_time']:g} and {1000*reference['y_intrinsic_ar_decay_time']:g} years. "
                "The terms u and v are independent, zero-mean Gaussian disturbances. "
-               "Panels (d–f) show the long-run mean of Y when X is held at a fixed value. The horizontal axis "
-               "gives this X value in units of its theoretical standard deviation. "
-               "The per-step coupling c and Y’s memory determine the long-run gain K. The response rises "
-               "linearly in (d), levels off at large positive and negative X in (e), and stays at zero in (f).")
-    return "00_model_truth", fig, axes, summary, caption
+               "The per-step coupling c and Y’s memory determine the long-run gain K.")
+    # Each mechanism and its response curve share a single label at the top of the column.
+    return "00_model_truth", fig, axes[0], summary, caption

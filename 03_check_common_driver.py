@@ -10,7 +10,7 @@ from pathlib import Path
 
 core = import_module("02_check_causal_pipeline")  # Set Windows worker thread limits before NumPy.
 from toolbox.common_driver_inputs import prepare_inputs
-from toolbox.common_driver_model import plot_date_assignments, plot_system_design
+from toolbox.common_driver_model import plot_common_driver_networks, plot_date_assignments, plot_system_design
 
 
 MODEL = dict(duration_kyr=core.SCIENCE["duration_kyr"], dt_kyr=core.SCIENCE["dt_kyr"],
@@ -31,6 +31,7 @@ def main(*, prepare_only=False, figures_only=False):
     plot_date_assignments(ASSIGNMENTS, DATA, FIGURES, NOTES,
                           bounds=(core.SCIENCE["analysis_old"], core.SCIENCE["analysis_young"]),
                           target=core.SCIENCE["levels"][core.MAIN_LEVEL])
+    plot_common_driver_networks(MODEL, DATA, FIGURES, NOTES)
     if prepare_only:
         return
     from toolbox.common_driver_jobs import run_analyses

@@ -17,3 +17,7 @@ The same records can yield a different X–Y decision when the common driver is 
 ## 03_wrong_arrows_and_unresolved_decisions
 
 A wrong arrow, a missed direct effect and an unresolved direction have different meanings. All panels include Z. Each cell counts the specified outcome out of all requested cases. Darker cells indicate larger fractions. X → Y is false in the common-driver-only system. In the direct-effect system, a missed X → Y is a usable forward test that did not retain it. Y → X is false in both systems. An unresolved X–Y direction can coexist with a detected arrow, so the columns can overlap. The accurate-date reference has one decision in each of 3 independent runs per system. Each re-dated count includes every requested draw of those same runs.
+
+## 04_common_driver_networks
+
+Both networks share a forcing from Z, and only the second has a direct X → Y link. In (a), Z drives both X and Y. In (b), Y also receives input from X. Each arrow acts after one model step (20 years). K gives the equilibrium response along that link to a sustained unit input with the other input held fixed.
