@@ -27,6 +27,13 @@ __pycache__/
 /figures/02_check_causal_pipeline/
 /figures/02_3_check_uncertainty_escalation/
 
+# LaTeX build files generated alongside the manuscript or in its auxiliary directory.
+/Manuscript/**/*.aux
+/Manuscript/**/*.fdb_latexmk
+/Manuscript/**/*.fls
+/Manuscript/**/*.log
+/Manuscript/%AUXDIR%/
+
 # Local credentials and editor metadata are not project inputs.
 .env
 .env.*
