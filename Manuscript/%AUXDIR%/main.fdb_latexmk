@@ -1,0 +1,15 @@
+# Fdb version 4
+["pdflatex"] 1796768402.2815 "/Users/pz/VScode/chronology_uncertainty_causal/Manuscript/main.tex" "main.pdf" "main" 1796768402.4423 2
+  "%AUXDIR%/copernicus.cls" 0 -1 0 ""
+  "%AUXDIR%/main.aux" 1796765420.89304 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "/Users/pz/VScode/chronology_uncertainty_causal/Manuscript/main.tex" 1796768402.16229 70178 b27c8f045edb46ac285854898f4a2c4e ""
+  "/usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf" 1770478701 43630 e9fa012910491fe5ae08a72c3c2997a7 ""
+  "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1778509655 3636778 cda36ec2833bcb835c452b7c5babcf90 ""
+  "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
+  "copernicus.cls" 0 -1 0 ""
+  "main.tex" 1796768402.16229 70178 b27c8f045edb46ac285854898f4a2c4e ""
+  (generated)
+  "%AUXDIR%/main.aux"
+  "%AUXDIR%/main.log"
+  "main.pdf"
+  (rewritten before read)
