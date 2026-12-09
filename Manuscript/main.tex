@@ -31,6 +31,30 @@ Causal methods have provided new insights in paleoclimate research, where forcin
 In paleoclimate records, the temporal order from which causal direction is inferred is itself reconstructed\citep{rungeEarth2019}. An age model can assign a distribution of plausible ages to each sample of the original data axis (e.g., depth) \citep{mckay2021}. A response can appear to precede its driver if chronoloigy uncertainties shift it earlier relative to the driver by more than the physical lag. Thus, how reliable a causal method is when applied to records where some or all have chronology uncertainties, and what the tolerance threshold is, becomes an intriguing question.
 
 
+The most direct study of this question is that of \citet{smirnov2017}, who tested how dating errors affect Granger causality in a simple model of two coupled processes, one driving the other. They found that shifting an entire record in time does no harm. What matters is the timing error of one record relative to the other, and the damage is greatest when that error affects only part of the record. Once the relative error approaches the timescale over which each process retains memory of its past (its autocorrelation time), the method can no longer tell which process drives the other. They also showed that for short records, the limited number of data points can degrade the result more than dating errors do. However, their study covers only one causal method and one idealised linear system, and it imposes fixed dating errors instead of using the range of plausible chronologies that an age model provides. Beyond this study, chronological uncertainty in causal analysis has been treated as a caveat or a robustness check. \citet{rungeEarth2019} noted that uncertain measurement times challenge the time-order assumption for paleoclimate data. For convergent cross mapping and transfer entropy, the available remedy is Monte Carlo resampling \citep{hannisdal2018}, and individual applications report that results survive resampling of the time index within its stated uncertainty \citep{haaga2020} or an age-model uncertainty of about 500~yr \citep{baldovin2022}. To our knowledge, none of these studies establishes how much chronological uncertainty convergent cross mapping, information-flow or PCMCI estimates tolerate, whether the methods fail in the same way, or how the answer depends on where along the records the uncertainty is concentrated.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The most direct treatment of this question is that of \citet{smirnov2017}, who studied how dating errors affect Wiener--Granger causality. Their setting is a pair of identical first-order relaxation processes with unidirectional coupling whose direction is known in advance. Their diagnostic is a causality ratio: the lag-maximised Granger causality in the true direction divided by that in the reverse direction, which exceeds unity (about 1.6 at moderate coupling and sampling) when the series are undistorted. Three of their results bear on the present work. First, a dating error common to the whole record has no effect, because the ratio is maximised over lags. Only the relative error between the two series matters, and only where it varies along the record: an error confined to half of the record was the most damaging configuration, and errors confined to smaller or larger fractions were weaker. Second, the tolerance is set by the intrinsic timescale of the system. A half-record error of 0.2 relaxation times lowered the ratio by about 0.15, and one of 0.8 relaxation times or more brought it to unity, at which point the direction can no longer be identified; the peak of the correct-direction causality could also move to a physically implausible negative lag. Third, for a record of 400 points the sampling variability of the estimate outweighed both dating error and observational noise, so that for short records the length, not the dating, limits what can be inferred. Applied to a speleothem $\delta^{18}$O record and a $^{10}$Be-based solar irradiance reconstruction, the approach returned a ratio below unity and a negative lag, which the authors attributed to a dating error of about 20~yr in the solar record. The authors present the study as a first step: it considers one method, one linear system of identical processes, and prescribed dating errors, not the ensemble of chronologies that an age model provides. 
+
+Beyond this study, chronological uncertainty in causal analysis has been treated as a caveat or a robustness check. \citet{rungeEarth2019} noted that uncertain measurement times challenge the time-order assumption for paleoclimate data. For convergent cross mapping and transfer entropy, the available remedy is Monte Carlo resampling \citep{hannisdal2018}, and individual applications report that results survive resampling of the time index within its stated uncertainty \citep{haaga2020} or an age-model uncertainty of about 500~yr \citep{baldovin2022}. To our knowledge, none of these studies establishes how much chronological uncertainty convergent cross mapping, information-flow or PCMCI estimates tolerate, whether the methods fail in the same way, or how the answer depends on where along the records the uncertainty is concentrated.
 
 
 
